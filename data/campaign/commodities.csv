@@ -1,0 +1,5 @@
+name,id,demand class,base price,export value,price variability,utility,origin,tags,stack size,cargo space,icon,sound id,sound id drop,order,economyTier,econUnitOrigUnused,econUnit,baseRaidDanger,eU * base value,iconWidthMult,plugin,desc
+Colonial Deli Meats,loa_deli_meat,loa_deli_meat,100,500,3,1,,"exotic, luxury, expensive",1000,1,graphics/icons/cargo/lobster.png,ui_cargo_luxury,ui_cargo_luxury_drop,1.2,2.8,200,500,,,1,,
+Persean Media,loa_persean_media,loa_persean_media,50,300,3,1,,,1000,1,graphics/icons/cargo/lobster.png,ui_cargo_goods,ui_cargo_goods_drop,5.1,2.4,200,1000,,,1,,
+Arkaran Abductees,loa_abductees,loa_abductees,300,2000,3,1,,"medical, expensive",1000,1,graphics/icons/cargo/organs.png,ui_cargo_crew,ui_cargo_crew_drop,4,3,200,200,HIGH,60000,0.7,,
+Human Meat,loa_human_meat,loa_human_meat,300,2000,3,1,,"exotic, medical, expensive",1000,1,graphics/icons/cargo/lobster.png,ui_cargo_organs,ui_cargo_organs_drop,4.1,2.5,200,200,HIGH,,1,,

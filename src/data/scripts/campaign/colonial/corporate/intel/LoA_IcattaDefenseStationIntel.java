@@ -1,0 +1,10 @@
+package data.scripts.campaign.colonial.corporate.intel;
+
+import com.fs.starfarer.api.impl.campaign.intel.BaseIntelPlugin;
+
+/**
+ * Author: SafariJohn
+ */
+public class LoA_IcattaDefenseStationIntel extends BaseIntelPlugin {
+
+}

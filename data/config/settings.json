@@ -1,0 +1,95 @@
+{
+	"plugins":{
+		"loa_hyperspace_tracker_small":"data.scripts.plugins.loa_hyperspace_tracker_small",
+		"loa_hyperspace_tracker":"data.scripts.plugins.loa_hyperspace_tracker",
+		"loa_hyperspace_tracker_large":"data.scripts.plugins.loa_hyperspace_tracker_large",
+		"loa_warpshotparticles":"data.scripts.plugins.loa_warpshotparticles",
+		"loa_zapflakplugin":"data.scripts.plugins.loa_zapflakplugin",
+		"al_SpreadMortarSpecialBehavior":"data.scripts.plugins.al_SpreadMortarSpecialBehavior",
+		"al_PelletWeaponSpecialBehavior":"data.scripts.plugins.al_PelletWeaponSpecialBehavior",
+		"NicToyCustomTrailPlugin":"data.scripts.plugins.NicToyCustomTrailPlugin",
+		"al_ProjectileTrailHandlerPlugin":"data.scripts.plugins.al_ProjectileTrailHandlerPlugin",
+		"al_empcore_plugin":"data.scripts.plugins.al_empcore_plugin",
+		"loa_awacs_bonus_applier_plugin":"data.scripts.plugins.loa_awacs_bonus_applier_plugin",
+		"loa_awacsOrderManager":"data.scripts.plugins.loa_awacsordermanager",
+		"loa_shield_flicker_plugin":"data.scripts.plugins.loa_shield_flicker_plugin",
+		"loa_explosion_manager_plugin":"data.scripts.plugins.loa_explosion_manager_plugin",
+		"loa_deploy_anargaia_plugin":"data.scripts.plugins.loa_deploy_anargaia_plugin",
+		"loa_subspace_rift_manager":"data.scripts.plugins.loa_subspace_rift_manager",
+
+	},
+	
+	"ruleCommandPackages":[
+        "data.scripts.campaign.rulecmd"
+    ],
+	
+	"designTypeColors":{
+		"Exodus Initiative":[50,100,200,255],
+		"Anarakis Reparations Society":[50,100,200,255],
+		"Salvation Initiative":[180,190,200,255],
+		"Colonial Initiative":[75,200,175,255],
+	},
+		
+	"graphics":{
+		"loa_conditions":{
+			"loa_arkaran_mania":"graphics/arkleg/icons/markets/loa_mania.png",
+			"loa_arkaran_phobia":"graphics/arkleg/icons/markets/loa_raideconomy.png",
+			"loa_arkaran_reality":"graphics/arkleg/icons/markets/loa_raideconomy.png",
+		},
+		
+		"misc":{
+			"loa_enigma":"graphics/arkleg/portraits/loa_enigma.png",
+		},
+	
+		"loa_intel":{
+			"loa_raid":"graphics/arkleg/factions/al_ars_crest.png", # 20x20
+			"loa_champ":"graphics/arkleg/factions/al_arkgneinstate_crest.png", # 20x20
+		},
+		
+		"loa_combat":{
+			"loa_champion1_glow1":"graphics/arkleg/ships/champion/loa_champion_glow1.png",
+            "loa_champion1_glow2":"graphics/arkleg/ships/champion/loa_champion_glow2.png",
+			"loa_savior_glow1":"graphics/arkleg/ships/savior/loa_savior_glow1.png",
+			"loa_savior_glow2":"graphics/arkleg/ships/savior/loa_savior_glow2.png",
+			"loa_pingcircle":"graphics/arkleg/ships/edith/loa_pingcircle.png", # 1000x1000
+			"loa_qatol_glow00":"graphics/arkleg/ships/qatol/loa_qatol_glow00.png",
+			"loa_qatol_glow01":"graphics/arkleg/ships/qatol/loa_qatol_glow01.png",
+			"loa_qatol_glow02":"graphics/arkleg/ships/qatol/loa_qatol_glow02.png",
+			"loa_qatol_glow03":"graphics/arkleg/ships/qatol/loa_qatol_glow03.png",
+			"loa_qatol_glow04":"graphics/arkleg/ships/qatol/loa_qatol_glow04.png",
+			"loa_qatol_glow05":"graphics/arkleg/ships/qatol/loa_qatol_glow05.png",
+			"loa_qatol_glow06":"graphics/arkleg/ships/qatol/loa_qatol_glow06.png",
+			"loa_qatol_glow07":"graphics/arkleg/ships/qatol/loa_qatol_glow07.png",
+			"loa_qatol_glow08":"graphics/arkleg/ships/qatol/loa_qatol_glow08.png",
+			"loa_qatol_glow09":"graphics/arkleg/ships/qatol/loa_qatol_glow09.png",
+			"loa_qatol_glow10":"graphics/arkleg/ships/qatol/loa_qatol_glow10.png",
+			"loa_qatol_glow11":"graphics/arkleg/ships/qatol/loa_qatol_glow11.png",
+		},
+		
+		"al_fx":{
+			"al_particletrail":"graphics/arkleg/fx/al_particletrail.png",
+			"loa_electrontrail":"graphics/arkleg/fx/al_particletrail.png",
+			"al_smoketrail":"graphics/arkleg/fx/al_smoketrail.png",
+			"loa_warptrail":"graphics/arkleg/fx/loa_warptrail.png",
+		},
+		
+		"fx":{
+			"loa_trail_clean":"graphics/arkleg/fx/trails_clean.png",
+			"loa_trail_fuzzy":"graphics/arkleg/fx/trails_fuzzy.png",
+			"loa_trail_smooth":"graphics/arkleg/fx/trails_smooth.png",
+			"loa_trail_zappy":"graphics/arkleg/fx/trails_zappy.png",
+			"loa_trail_contrail":"graphics/arkleg/fx/trails_contrail.png",
+			"loa_trail_twin":"graphics/arkleg/fx/trails_twin.png",
+			"loa_trail_foggy":"graphics/arkleg/fx/trails_foggy.png",
+		},
+	
+	    "loa_hyperspace_visuals":{
+            "1":"graphics/arkleg/fx/loa_hyperparticle.png",
+            "2":"graphics/arkleg/fx/loa_hyperparticle.png",
+            "3":"graphics/arkleg/fx/loa_hyperparticle.png",
+        },
+		
+  }
+  
+
+}

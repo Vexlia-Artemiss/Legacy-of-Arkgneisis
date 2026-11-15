@@ -1,0 +1,6 @@
+name,id,planetary,decivRemove,script,desc,icon,order
+Raid Economy,loa_raid_economy,,TRUE,data.scripts.campaign.loa_raid_economy,"Raiding constitutes an appreciable portion of this station's economy, resulting in a lot of foreign equipment stocking its markets.",graphics/arkleg/icons/markets/loa_raideconomy.png,142
+,,,,,,,
+Arkaran Majority,loa_arkaran_majority,,TRUE,data.scripts.campaign.econ.LoA_ArkaranMajority,"Arkarans produce Deli Meats and Abductees, demand Persean Media and Human Meat",graphics/arkleg/icons/markets/loa_raideconomy.png,143
+Arkaran Reaction,loa_arkaran_reaction,,TRUE,data.scripts.campaign.econ.LoA_ArkaranReaction,Ppl react to Arkaran first contact,graphics/arkleg/icons/markets/loa_raideconomy.png,144
+Arkaran Contraband,loa_arkaran_contraband,,TRUE,data.scripts.campaign.econ.LoA_ArkaranContraband,Some Arkarans are humanitarians,graphics/arkleg/icons/markets/loa_raideconomy.png,145

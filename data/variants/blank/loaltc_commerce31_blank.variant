@@ -1,0 +1,14 @@
+{
+  "variantId": "loaltc_commerce31_blank",
+  "hullId": "loaltc_commerce31",
+  "displayName": "Blank",
+  "goalVariant": false,
+  "fluxCapacitors": 0,
+  "fluxVents": 0,
+  "quality": 1,
+  "permaMods": [],
+  "hullMods": [],
+  "weaponGroups": [],
+  "modules": [],
+  "wings": []
+}

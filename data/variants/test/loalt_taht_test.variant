@@ -1,0 +1,30 @@
+{
+    "displayName": "Test",
+    "fluxCapacitors": 7,
+    "fluxVents": 10,
+    "hullId": "loalt_taht",
+    "hullMods": ["hardened_subsystems"],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "loalt_taht_test",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {"WS0004": "tachyonlance"}
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {"WS0003": "sabotpod"}
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0001": "pdlaser",
+                "WS0002": "pdlaser"
+            }
+        }
+    ]
+}

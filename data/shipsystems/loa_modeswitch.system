@@ -1,0 +1,19 @@
+{
+	"id":"loa_modeswitch",
+	"type":"STAT_MOD",
+	"aiType":"CUSTOM",
+	
+	"statsScript":"data.scripts.shipsystems.loa_wing_mode_swap",
+	"aiScript":"data.scripts.ai.loa_wing_mode_swap_ai",
+	
+	#"canUseWhileRightClickSystemOn":true,
+	"runScriptWhileIdle":true,
+	#"fadeActivationSoundOnChargedown":true,
+	#"useSound":"loa_mode_switch",
+	"outOfUsesSound":"gun_out_of_ammo",
+	
+}
+
+
+
+

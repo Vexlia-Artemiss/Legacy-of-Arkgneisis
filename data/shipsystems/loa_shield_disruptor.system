@@ -1,0 +1,25 @@
+{
+	"id":"loa_shield_disruptor",
+	"type":"STAT_MOD",
+	"aiType":"CUSTOM",
+	
+	"statsScript":"data.scripts.shipsystems.loa_shield_destabilizer_system",
+	"aiScript":"data.scripts.ai.loa_shield_destabilizer_ai",
+	
+	#"canUseWhileRightClickSystemOn":true,
+	"runScriptWhileIdle":true,
+	#"fadeActivationSoundOnChargedown":true,
+	"useSound":"system_interdictor",
+	"outOfUsesSound":"gun_out_of_ammo",
+	
+	"aiHints":{
+		"threatRange":2000,
+		"threatAmount":20,
+		"threatAngle":360,
+		"threatArc":360,
+	}
+}
+
+
+
+

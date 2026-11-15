@@ -1,0 +1,22 @@
+{
+	# ships the faction gets access to when importing S&W out-of-faction
+	"shipsWhenImporting":{
+		"tags":["loa_arkp_bp"],
+	},
+			"knownShips":{
+		"tags":[loa_arkp_bp],
+	},
+		"knownFighters":{
+		"fighters":[
+			"monodrone_wing",
+		],
+	},
+	# multiplier for how often hulls show up in the faction's fleets
+	"hullFrequency":{
+		"tags":{
+			"loa_arkg_bp":0.5,
+		},
+		"hulls":{
+		},
+	},
+},	

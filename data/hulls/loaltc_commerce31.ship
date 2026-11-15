@@ -1,0 +1,183 @@
+{
+  "hullName": "Commerce - 31",
+  "hullId": "loaltc_commerce31",
+  "hullSize": "CAPITAL_SHIP",
+  "spriteName": "graphics/arkleg/ships/commerce31/loa_commerce31.png",
+  "style": "ARKGNEISIS_LOW",
+  "height": 503,
+  "width": 160,
+  "center": [80, 255],
+  "collisionRadius": 274,
+  "shieldCenter": [0, -0],
+  "shieldRadius": 272,
+  "viewOffset": 0,
+  "builtInMods": [
+    "civgrade"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS0001",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 140,
+      "angle": 135,
+      "locations": [-177, 25]
+    },
+    {
+      "id": "WS0002",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 140,
+      "angle": -135,
+      "locations": [-177, -25]
+    },
+    {
+      "id": "WS0003",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 220,
+      "angle": 45,
+      "locations": [216, 36]
+    },
+    {
+      "id": "WS0004",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 220,
+      "angle": -45,
+      "locations": [216, -36]
+    },
+    {
+      "id": "WS0005",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "TURRET",
+      "arc": 0,
+      "angle": 45,
+      "locations": [221.5, 41.5]
+    },
+    {
+      "id": "WS0006",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "TURRET",
+      "arc": 0,
+      "angle": -45,
+      "locations": [221.5, -41.5]
+    },
+    {
+      "id": "WS0007",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "TURRET",
+      "arc": 0,
+      "angle": 90,
+      "locations": [-53.5, 54]
+    },
+    {
+      "id": "WS0008",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "TURRET",
+      "arc": 0,
+      "angle": -90,
+      "locations": [-53.5, -54]
+    },
+    {
+      "id": "WS0009",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "TURRET",
+      "arc": 0,
+      "angle": 135,
+      "locations": [-173, 54]
+    },
+    {
+      "id": "WS0010",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "TURRET",
+      "arc": 0,
+      "angle": -135,
+      "locations": [-173, -54]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-220, 41],
+      "length": 42,
+      "width": 15,
+      "angle": 180,
+      "contrailSize": 15,
+      "style": "LOW_TECH"
+    },
+    {
+      "location": [-220, -41],
+      "length": 42,
+      "width": 15,
+      "angle": -180,
+      "contrailSize": 15,
+      "style": "LOW_TECH"
+    },
+    {
+      "location": [-253, -0],
+      "length": 136,
+      "width": 49,
+      "angle": 180,
+      "contrailSize": 49,
+      "style": "LOW_TECH"
+    }
+  ],
+  "bounds": [
+    -253.5, -15,
+    -233.5, -10,
+    -226, -13.5,
+    -236, -14,
+    -236, -31,
+    -208, -31,
+    -208, -36.5,
+    -220, -34,
+    -220, -47.5,
+    -210, -45,
+    -205, -52,
+    -171.5, -53,
+    -171.5, -58.5,
+    -66.5, -68,
+    -54.5, -53.5,
+    -44.5, -53.5,
+    -39, -47,
+    39.5, -46.5,
+    45.5, -42,
+    174.5, -40,
+    178, -43,
+    219, -42.5,
+    234.5, -28.5,
+    234.5, 28.5,
+    219, 42.5,
+    178, 43,
+    174.5, 40,
+    45.5, 42,
+    39.5, 46.5,
+    -39, 47,
+    -44.5, 53.5,
+    -54.5, 53.5,
+    -66.5, 68,
+    -171.5, 58.5,
+    -171.5, 53,
+    -205, 52,
+    -210, 45,
+    -220, 47.5,
+    -220, 34,
+    -208, 36.5,
+    -208, 31,
+    -236, 31,
+    -236, 14,
+    -226, 13.5,
+    -233.5, 10,
+    -253.5, 15
+  ]
+}

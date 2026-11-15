@@ -1,0 +1,172 @@
+{
+  "hullName": "Matron",
+  "hullId": "loaltp_matron",
+  "hullSize": "CRUISER",
+  "spriteName": "graphics/arkleg/ships/matron/loa_matron.png",
+  "style": "ARKGNEISIS_LOW",
+  "height": 278,
+  "width": 200,
+  "center": [100, 135],
+  "collisionRadius": 167.5,
+  "shieldCenter": [-6, -0],
+  "shieldRadius": 157.5,
+  "viewOffset": 0,
+  "builtInMods": [
+    "unstable_injector"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS0001",
+      "size": "MEDIUM",
+      "type": "MISSILE",
+      "mount": "TURRET",
+      "arc": 180,
+      "angle": 80,
+      "locations": [28, 13]
+    },
+    {
+      "id": "WS0002",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 281,
+      "angle": -11,
+      "locations": [106, -24]
+    },
+    {
+      "id": "WS0003",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 259,
+      "angle": -175,
+      "locations": [-46, -14]
+    },
+    {
+      "id": "WS0004",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 208,
+      "angle": 96.5,
+      "locations": [-30, 59]
+    },
+    {
+      "id": "WS0005",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "TURRET",
+      "arc": 0,
+      "angle": 90,
+      "locations": [-80.5, 36]
+    },
+    {
+      "id": "WS0006",
+      "size": "SMALL",
+      "type": "SYSTEM",
+      "mount": "TURRET",
+      "arc": 0,
+      "angle": -90,
+      "locations": [-80.5, -36]
+    },
+    {
+      "id": "LB 1",
+      "size": "LARGE",
+      "type": "LAUNCH_BAY",
+      "mount": "HIDDEN",
+      "arc": 360,
+      "angle": 0,
+      "locations": [
+        81, 25,
+        73.5, 28,
+        88.5, 28
+      ]
+    },
+    {
+      "id": "LB 2",
+      "size": "LARGE",
+      "type": "LAUNCH_BAY",
+      "mount": "HIDDEN",
+      "arc": 360,
+      "angle": 0,
+      "locations": [
+        46, 25,
+        38.5, 28,
+        53.5, 28
+      ]
+    },
+    {
+      "id": "LB 3",
+      "size": "LARGE",
+      "type": "LAUNCH_BAY",
+      "mount": "HIDDEN",
+      "arc": 360,
+      "angle": 0,
+      "locations": [
+        11, 25,
+        3.5, 28,
+        18.5, 28
+      ]
+    },
+    {
+      "id": "LB 4",
+      "size": "LARGE",
+      "type": "LAUNCH_BAY",
+      "mount": "HIDDEN",
+      "arc": 360,
+      "angle": 0,
+      "locations": [
+        -24, 25,
+        -31.5, 28,
+        -16.5, 28
+      ]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-133, -19],
+      "length": 90,
+      "width": 25,
+      "angle": 180,
+      "contrailSize": 25,
+      "style": "LOW_TECH"
+    },
+    {
+      "location": [-133, 19],
+      "length": 90,
+      "width": 25,
+      "angle": -180,
+      "contrailSize": 25,
+      "style": "LOW_TECH"
+    }
+  ],
+  "bounds": [
+    -67.5, 35,
+    -82.5, 35.5,
+    -90, 42.5,
+    -98.5, 34.5,
+    -133.5, 35,
+    -133.5, 5,
+    -116, 4.5,
+    -116, -4.5,
+    -133.5, -5,
+    -133.5, -35,
+    -98.5, -34.5,
+    -90, -42.5,
+    -82.5, -35.5,
+    -67.5, -35,
+    -47, -58,
+    21, -57.5,
+    27.5, -51.5,
+    106, -51.5,
+    122.5, -35.5,
+    112.5, -0,
+    101.5, 12,
+    101.5, 35,
+    89.5, 47,
+    -15.5, 56,
+    -20, 71,
+    -36.5, 71,
+    -42, 49.5
+  ]
+}

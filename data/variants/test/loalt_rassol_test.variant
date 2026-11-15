@@ -1,0 +1,35 @@
+{
+    "displayName": "Test",
+    "fluxCapacitors": 24,
+    "fluxVents": 0,
+    "hullId": "loalt_rassol",
+    "hullMods": ["unstable_injector"],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "loalt_rassol_test",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {"WS0001": "loa_er"}
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0014": "pilum",
+                "WS0015": "pilum"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0002": "pdlaser",
+                "WS0003": "pdlaser",
+                "WS0016": "pdlaser",
+                "WS0017": "pdlaser"
+            }
+        }
+    ]
+}

@@ -1,0 +1,183 @@
+{
+	id:"loa_anarakaad",
+	"color":[75,200,175,255],
+	"displayName":"Anarakaad",
+	"displayNameWithArticle":"The Colonial",
+	"displayNameLong":"Colony of Anarakaad",
+	"displayNameLongWithArticle":"The Colony of Anarakaad",
+	"entityNamePrefix":"ACA",
+	"personNamePrefix":"Colonial",
+	"personNamePrefixAOrAn":"a",
+	"displayNameIsOrAre":"is",
+	"showInIntelTab":false,
+	"logo":"graphics/arkleg/factions/loa_colonial_flag.png",
+	"crest":"graphics/arkleg/factions/loa_colonial_crest.png",
+	"shipNamePrefix":"CADS",
+	"shipNameSources":{
+		"GENERAL":1,
+	},
+	"description":"No description yet.",
+	"names":{
+		"modern":1,
+	},
+
+	"illegalCommodities":[
+		"drugs",
+	],
+	
+	"music":{
+		"theme":"loa_colonial_encounter_neutral",
+		"market_neutral":"loa_colonial_market_neutral",
+		"market_hostile":"loa_colonial_market_hostile",
+		"market_friendly":"loa_colonial_market_friendly",
+		"encounter_neutral":"loa_colonial_encounter_neutral",
+		"encounter_hostile":"loa_colonial_encounter_hostile",
+		"encounter_friendly":"loa_colonial_encounter_friendly",
+	},
+	
+	"portraits":{
+		"standard_male":[
+			"graphics/arkleg/portraits/loa_portrait_arkaran_1.png",
+		],
+		"standard_female":[
+			"graphics/arkleg/portraits/loa_portrait_arkaran_1.png",
+		],
+	},
+	"custom":{
+		"allowsTransponderOffTrade":false,
+		"offersCommissions":true,
+		"engagesInHostilities":true,
+		"buysAICores":true,
+		"AICoreValueMult":1.5,
+		"AICoreRepMult":1,
+		"buysSurveyData":true,
+		"hostilityImpactOnGrowth":true,
+		"caresAboutAtrocities":true,
+		"punitiveExpeditionData":{
+			"vsCompetitors":false,
+			"vsFreePort":false,
+			"canBombard":true,
+			"territorial":true,
+		},
+	},
+	# variantOverrides restricts hulls to listed variants and adjusts their probability
+	"variantOverrides":{
+	},
+	# multiplier for how often hulls show up in the faction's fleets
+	"hullFrequency":{
+		"tags":{
+		},
+		"hulls":{
+		},
+	},
+	# ships the faction gets access to when importing S&W out-of-faction
+	"shipsWhenImporting":{
+		"tags":["loa_colonialbp_1"],
+		"hulls":[
+		],
+	},
+	"knownShips":{
+		"tags":["loa_colonialbp_1"],
+		"hulls":[
+		],
+	},
+	# listing ships here will make the faction mostly use them even if other hulls become available
+	"priorityShips":{
+		"tags":["loa_colonialbp_1"],
+		"hulls":[
+		],
+	},
+	"knownFighters":{
+		"tags":["loa_ark1_bp", "loa_ark2_bp"],
+		"fighters":[
+		],
+	},
+	"priorityFighters":{
+		"tags":["loa_ark1_bp", "loa_ark2_bp"],
+		"fighters":[],
+	},
+	"knownWeapons":{
+		"tags":["base_bp", "lowtech_bp", "midline_bp", "missile_bp", "hightech_bp", "loa_arkmidw_bp", "loa_pelletcannon_bp", "loa_mk2bigram_bp"],
+		"weapons":[
+			"lightneedler",
+			"gauss",
+			"railgun",
+			"dualflak",
+			"hveldriver",
+			"heavymauler",
+			"heavyneedler",
+			"mjolnir",
+			"sabotpod",
+			"pdburst",
+			"amblaster",
+			"heavyblaster",
+			"heavyburst",
+			"ionbeam",
+			"tachyonlance",		
+		],
+	},
+	"priorityWeapons":{
+		"tags":[],
+		"weapons":[
+		"al_rod",
+		"al_string",
+		"loa_can_launcher",
+		"loa_needle",
+		"loa_mosaic_torpedo",
+		],
+	},
+	"knownHullMods":{
+		"tags":["base_bp"],
+		"hullMods":[
+			"loamt_tandemcore",
+			"loamt_suspendedmounts",
+			"loamt_shieldcoreupgrade",
+			"loamt_floodedinjectors",
+			"advancedshieldemitter", # accelerated
+			"turretgyros",
+			"armoredweapons",
+			"augmentedengines",
+			"autorepair",
+			"converted_hangar",
+			"eccm",
+			"ecm",
+			"expanded_deck_crew",
+			"magazines",
+			"missleracks",
+			"extendedshieldemitter",
+			"frontemitter",
+			"frontshield",  # makeshift
+			"hardenedshieldemitter",
+			"heavyarmor",
+			"insulatedengine",
+			"targetingunit",
+			"nav_relay",
+			"adaptiveshields", # omni
+			"operations_center",
+			"recovery_shuttles",
+			"fluxbreakers",
+			"stabilizedshieldemitter",
+			"surveying_equipment",
+			"hiressensors",
+			"efficiency_overhaul",
+		],
+	},
+	"factionDoctrine":{
+		"warships":4,
+		"carriers":2,
+		"phaseShips":1,
+		
+		"officerQuality":2,
+		"shipQuality":2,
+		"numShips":2,
+		"shipSize":4,
+		
+		"aggression":1,
+		
+		"combatFreighterProbability":0.5,     				# instead of some portion of the freighters in a fleet
+		"combatFreighterCombatUseFraction":0,				# as part of the normal combat lineup
+		"combatFreighterCombatUseFractionWhenPriority":0.25,   # as part of normal combat lineup, when marked as priority ship
+		"autofitRandomizeProbability":0.5,
+		},
+	
+},

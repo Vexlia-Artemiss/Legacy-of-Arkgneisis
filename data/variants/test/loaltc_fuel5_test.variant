@@ -1,0 +1,25 @@
+{
+    "displayName": "Test",
+    "fluxCapacitors": 12,
+    "fluxVents": 18,
+    "hullId": "loaltc_fuel5",
+    "hullMods": [
+        "auxiliary_fuel_tanks",
+        "efficiency_overhaul"
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "loaltc_fuel5_test",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {"WS0001": "al_lightplasmadriver"}
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {"WS0011": "loa_er"}
+        }
+    ]
+}

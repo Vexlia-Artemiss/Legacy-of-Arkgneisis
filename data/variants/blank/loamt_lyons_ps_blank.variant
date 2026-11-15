@@ -1,0 +1,20 @@
+{
+  "variantId": "loamt_lyons_ps_blank",
+  "hullId": "loamt_lyons_ps",
+  "displayName": "Blank",
+  "goalVariant": false,
+  "fluxCapacitors": 0,
+  "fluxVents": 0,
+  "quality": 1,
+  "permaMods": [],
+  "hullMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {}
+    }
+  ],
+  "modules": [],
+  "wings": []
+}

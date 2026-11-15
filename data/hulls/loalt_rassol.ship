@@ -1,0 +1,153 @@
+{
+  "hullName": "Rassol",
+  "hullId": "loalt_rassol",
+  "hullSize": "CRUISER",
+  "spriteName": "graphics/arkleg/ships/rassol/loa_rassol.png",
+  "style": "ARKGNEISIS_LOW",
+  "height": 232,
+  "width": 146,
+  "center": [73, 118],
+  "collisionRadius": 139,
+  "shieldCenter": [0, -0],
+  "shieldRadius": 138,
+  "viewOffset": 0,
+  "weaponSlots": [
+    {
+      "id": "WS0014",
+      "size": "MEDIUM",
+      "type": "SYNERGY",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": 0,
+      "locations": [96, 23]
+    },
+    {
+      "id": "WS0015",
+      "size": "MEDIUM",
+      "type": "SYNERGY",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": -0,
+      "locations": [96, -23]
+    },
+    {
+      "id": "WS0002",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": 45,
+      "locations": [101, 46]
+    },
+    {
+      "id": "WS0003",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 210,
+      "angle": -45,
+      "locations": [101, -46]
+    },
+    {
+      "id": "WS0016",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": 115,
+      "locations": [-14, 63]
+    },
+    {
+      "id": "WS0017",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": -115,
+      "locations": [-14, -63]
+    },
+    {
+      "id": "WS0001",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 360,
+      "angle": 0,
+      "locations": [14, -0]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-117, 30],
+      "length": 70,
+      "width": 17,
+      "angle": -172,
+      "contrailSize": 17,
+      "style": "LOW_TECH"
+    },
+    {
+      "location": [-117, -30],
+      "length": 70,
+      "width": 17,
+      "angle": 172,
+      "contrailSize": 17,
+      "style": "LOW_TECH"
+    },
+    {
+      "location": [-122, -0],
+      "length": 30,
+      "width": 30,
+      "angle": 180,
+      "contrailSize": 30,
+      "style": "ARKGNEISIS_LOW"
+    },
+    {
+      "location": [-122, -0],
+      "length": 70,
+      "width": 17,
+      "angle": 180,
+      "contrailSize": 17,
+      "style": "LOW_TECH"
+    },
+    {
+      "location": [-117, 30],
+      "length": 30,
+      "width": 30,
+      "angle": -172,
+      "contrailSize": 30,
+      "style": "ARKGNEISIS_LOW"
+    },
+    {
+      "location": [-117, -30],
+      "length": 30,
+      "width": 30,
+      "angle": 172,
+      "contrailSize": 30,
+      "style": "ARKGNEISIS_LOW"
+    }
+  ],
+  "bounds": [
+    -116.5, -11,
+    -97, -11.5,
+    -98.5, -24,
+    -112.5, -20,
+    -115, -42,
+    -99, -42.5,
+    -32.5, -58.5,
+    -26, -68.5,
+    16, -70,
+    75, -62,
+    107.5, -50.5,
+    107.5, 50.5,
+    75, 62,
+    16, 70,
+    -26, 68.5,
+    -32.5, 58.5,
+    -99, 42.5,
+    -115, 42,
+    -112.5, 20,
+    -98.5, 24,
+    -97, 11.5,
+    -116.5, 11
+  ]
+}

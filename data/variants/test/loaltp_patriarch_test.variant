@@ -1,0 +1,30 @@
+{
+    "displayName": "Patriarch",
+    "fluxCapacitors": 22,
+    "fluxVents": 30,
+    "hullId": "loaltp_patriarch",
+    "hullMods": [],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "loaltp_patriarch_test",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {"WS0003": "plasma"}
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0001": "locust",
+                "WS0002": "locust"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {"WS0004": "pdburst"}
+        }
+    ]
+}

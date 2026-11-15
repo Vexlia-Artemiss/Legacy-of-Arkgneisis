@@ -1,0 +1,18 @@
+{
+	"id":"loa_thlosshot",
+	"specClass":"projectile",
+	"spawnType":"BALLISTIC",
+	"collisionClass":"PROJECTILE_FF",
+	"collisionClassByFighter":"PROJECTILE_FIGHTER",
+	"onFireEffect":"data.scripts.weapons.loa_type3_shell_onfireeffect",
+	"length":125.0,
+	"hitGlowRadius":90,
+	"width":20,
+	"fadeTime":0.5,
+	"fringeColor":[100,100,255,255],
+	"coreColor":[225,255,255,255],
+	"textureScrollSpeed":64.0,
+	"pixelsPerTexel":5.0,
+	"passThroughMissiles":true,
+	"bulletSprite":"graphics/arkleg/missiles/loa_nickerod.png",
+}

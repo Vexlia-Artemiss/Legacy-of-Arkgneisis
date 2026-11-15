@@ -1,0 +1,144 @@
+{
+  "hullName": "Patron",
+  "hullId": "loaltp_patriarch",
+  "hullSize": "CRUISER",
+  "spriteName": "graphics/arkleg/ships/patriarch/loa_patriarch.png",
+  "style": "ARKGNEISIS_LOW",
+  "height": 245,
+  "width": 186,
+  "center": [93, 120],
+  "collisionRadius": 141,
+  "shieldCenter": [0, -0],
+  "shieldRadius": 140,
+  "viewOffset": 0,
+  "builtInMods": [
+    "unstable_injector"
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS0001",
+      "size": "LARGE",
+      "type": "MISSILE",
+      "mount": "TURRET",
+      "arc": 45,
+      "angle": 15,
+      "locations": [-9, 45]
+    },
+    {
+      "id": "WS0002",
+      "size": "LARGE",
+      "type": "MISSILE",
+      "mount": "TURRET",
+      "arc": 45,
+      "angle": -15,
+      "locations": [-9, -45]
+    },
+    {
+      "id": "WS0003",
+      "size": "LARGE",
+      "type": "ENERGY",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": 0,
+      "locations": [80, 0]
+    },
+    {
+      "id": "WS0004",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 360,
+      "angle": 0,
+      "locations": [12, 0]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-119.5, 30],
+      "length": 74.5,
+      "width": 17,
+      "angle": -173,
+      "contrailSize": 17,
+      "style": "LOW_TECH"
+    },
+    {
+      "location": [-119.5, -30],
+      "length": 74.5,
+      "width": 17,
+      "angle": 173,
+      "contrailSize": 17,
+      "style": "LOW_TECH"
+    },
+    {
+      "location": [-119.5, 30],
+      "length": 30,
+      "width": 30,
+      "angle": -173,
+      "contrailSize": 30,
+      "style": "CUSTOM",
+      "styleId": "ARKGNEISIS_LOW_PIRATE"
+    },
+    {
+      "location": [-119.5, -30],
+      "length": 30,
+      "width": 30,
+      "angle": 173,
+      "contrailSize": 30,
+      "style": "CUSTOM",
+      "styleId": "ARKGNEISIS_LOW_PIRATE"
+    },
+    {
+      "location": [-124, 0],
+      "length": 74.5,
+      "width": 17,
+      "angle": 180,
+      "contrailSize": 17,
+      "style": "LOW_TECH"
+    },
+    {
+      "location": [-124, 0],
+      "length": 30,
+      "width": 30,
+      "angle": 180,
+      "contrailSize": 30,
+      "style": "CUSTOM",
+      "styleId": "ARKGNEISIS_LOW_PIRATE"
+    }
+  ],
+  "bounds": [
+    -118.5, -11,
+    -101, -14.5,
+    -114.5, -21,
+    -117, -42,
+    -73, -50.5,
+    -62, -66,
+    -41.5, -68,
+    -38.5, -72.5,
+    -33, -69,
+    -21, -60,
+    -8.5, -61.5,
+    60, -56.5,
+    112.5, -41.5,
+    123, -25,
+    117, -1.5,
+    114, -1.5,
+    105, -10,
+    105, 10,
+    114, 1.5,
+    117, 1.5,
+    123, 25,
+    112.5, 41.5,
+    60, 56.5,
+    -8.5, 61.5,
+    -21, 60,
+    -33, 69,
+    -38.5, 72.5,
+    -41.5, 68,
+    -62, 66,
+    -73, 50.5,
+    -117, 42,
+    -114.5, 21,
+    -101, 14.5,
+    -118.5, 11
+  ]
+}

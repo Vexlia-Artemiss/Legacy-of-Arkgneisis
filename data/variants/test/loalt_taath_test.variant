@@ -1,0 +1,26 @@
+{
+    "displayName": "Test",
+    "fluxCapacitors": 6,
+    "fluxVents": 10,
+    "hullId": "loalt_taath",
+	"goalVariant": true,
+    "hullMods": ["targetingunit"],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "loalt_taath_test",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {"WS0003": "autopulse"}
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0001": "irpulse",
+                "WS0002": "irpulse"
+            }
+        }
+    ]
+}

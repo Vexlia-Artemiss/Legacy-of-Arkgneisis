@@ -1,0 +1,46 @@
+{
+    "displayName": "test",
+    "fluxCapacitors": 18,
+    "fluxVents": 20,
+    "hullId": "loalt_mudhak",
+    "hullMods": [
+        "targetingunit",
+        "hardenedshieldemitter"
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "loalt_mudhak_test",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {"WS0001": "pulselaser"}
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {"WS0002": "pulselaser"}
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0003": "irpulse",
+                "WS0004": "irpulse",
+                "WS0005": "ioncannon",
+                "WS0006": "ioncannon",
+                "WS0007": "irpulse",
+                "WS0008": "irpulse"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0009": "loa_needle",
+                "WS0010": "loa_needle",
+                "WS0011": "loa_needle"
+            }
+        }
+    ]
+}

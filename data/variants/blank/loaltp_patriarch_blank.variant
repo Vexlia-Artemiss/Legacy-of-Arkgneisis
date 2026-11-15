@@ -1,0 +1,14 @@
+{
+  "variantId": "loaltp_patriarch_blank",
+  "hullId": "loaltp_patriarch",
+  "displayName": "Patriarch",
+  "goalVariant": false,
+  "fluxCapacitors": 0,
+  "fluxVents": 0,
+  "quality": 1,
+  "permaMods": [],
+  "hullMods": [],
+  "weaponGroups": [],
+  "modules": [],
+  "wings": []
+}

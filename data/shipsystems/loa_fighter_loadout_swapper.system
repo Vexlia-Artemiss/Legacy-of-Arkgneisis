@@ -1,0 +1,14 @@
+{
+	"id":"loa_fighter_loadout_swapper",
+	"type":"STAT_MOD",
+	"aiType":"CUSTOM",
+	
+	"aiScript":"data.scripts.ai.loa_fighter_loadout_swapper_ai",
+	"statsScript":"data.scripts.shipsystems.loa_fighter_loadout_swapper",
+
+	"runScriptWhileIdle":true,
+
+	"useSound":"loa_quickchange_activate",
+	#"loopSound":"loa_moe_loop",
+	"outOfUsesSound":"gun_out_of_ammo",
+}

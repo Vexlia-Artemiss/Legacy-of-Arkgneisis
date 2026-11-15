@@ -1,0 +1,23 @@
+{
+  "variantId": "loalt_buquina_blank",
+  "hullId": "loalt_buquina",
+  "displayName": "Blank",
+  "goalVariant": false,
+  "fluxCapacitors": 0,
+  "fluxVents": 0,
+  "quality": 1,
+  "permaMods": [],
+  "hullMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS0008": "loa_type6",
+        "WS0009": "loa_type6"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": []
+}

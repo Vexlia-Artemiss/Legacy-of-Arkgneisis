@@ -1,0 +1,39 @@
+{
+	"LegacyOfArkgneisis":{
+	
+		# should be the primary entity's id, NOT the market
+		"xenomania_markets":[
+			"asharu",
+		],
+		"xenophobia_markets":[
+			"jangala",
+		],
+		"meat_markets":[
+			"jangala",
+			"nomios",
+		],
+		
+		"skailar_associates":[
+			"tritachyon",
+			"persean",
+			"hegemony",
+			"luddic_church",
+		],
+		"hammer_associates":[
+			"tritachyon",
+			"persean",
+			"hegemony",
+			"luddic_church",
+		],
+		
+		"pirate_associates":[
+			"pirates",
+		],
+		
+		"total_war_exclusions":[
+			"loa_anarakaad",
+			"loa_skailar",
+			"loa_sunrise",
+		],
+	}
+}

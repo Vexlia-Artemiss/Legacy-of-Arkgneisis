@@ -1,0 +1,33 @@
+{
+	"id":"loa_type6",  # this id must match what's in the spreadsheet
+	"specClass":"projectile",
+	"type":"BALLISTIC",
+	"size":"LARGE",
+	"everyFrameEffect": "data.scripts.weapons.loa_type6_flash",
+	"displayArcRadius":250,
+	"turretSprite":"graphics/arkleg/weapons/loa_type6_base.png",
+	"turretGunSprite":"graphics/arkleg/weapons/loa_type6_recoil.png",
+	#"turretGlowSprite":"graphics/arkleg/weapons/loa_type6_glow.png",
+	"hardpointSprite":"graphics/arkleg/weapons/loa_type6_base.png",
+	"hardpointGunSprite":"graphics/arkleg/weapons/loa_type6_recoil.png",
+	#"hardpointGlowSprite":"graphics/arkleg/weapons/loa_type6_glow.png",
+	"visualRecoil":75,  # the gun sprites are only used if this is non-0
+	"turretOffsets":[130, 0],
+	"turretAngleOffsets":[],
+	"hardpointOffsets":[130, 0],
+	"hardpointAngleOffsets":[],
+	"renderHints":[RENDER_BARREL_BELOW],
+	"barrelMode":"LINKED", # or LINKED.  whether barrels fire at the same time or alternate.
+	#"glowColor":[50,100,255,255],
+	"animationType":"MUZZLE_FLASH",  # NONE, GLOW, MUZZLE_FLASH, SMOKE
+	"muzzleFlashSpec":{"length":75.0,   # only used if animationType = MUZZLE_FLASH
+					   "spread":12.0,
+					   "particleSizeMin":5,
+					   "particleSizeRange":25.0,
+					   "particleDuration":0.5,
+					   "particleCount":30,
+					   "particleColor":[255,200,75,200]},
+	"projectileSpecId":"loa_type6shot",  # projectile that will be fired
+	#"fireSoundOne":"loa_nicke_gun_charge",
+	"fireSoundTwo":"loa_lgg_fire",
+}

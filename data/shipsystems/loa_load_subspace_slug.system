@@ -1,0 +1,17 @@
+{
+	"id":"loa_load_subspace_slug",
+	"type":"STAT_MOD",
+	"aiType":"WEAPON_BOOST",
+	
+	#"aiScript":"data.scripts.ai.loa_load_subspace_slug_ai",
+	"statsScript":"data.scripts.shipsystems.loa_load_subspace_slug",
+	
+	#"weaponGlowColor":[255,50,50,155],
+	#"weaponTypes":[BALLISTIC, ENERGY],
+	
+	"runScriptWhileIdle":true,
+	
+	"useSound":"loa_hyperslug_activate",
+	"loopSound":"loa_hyperslug_loop",
+	"outOfUsesSound":"gun_out_of_ammo",
+}

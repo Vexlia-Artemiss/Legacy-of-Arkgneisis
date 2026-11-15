@@ -1,0 +1,15 @@
+{
+	"id":"loa_fleet_interface",
+	"type":"STAT_MOD",
+	"aiType":"CUSTOM",
+	
+	"aiScript":"data.scripts.ai.loa_fleet_interface_ai",
+	"statsScript":"data.scripts.shipsystems.loa_fleet_interface",
+	
+	#"weaponGlowColor":[255,50,50,155],
+	#"weaponTypes":[BALLISTIC, ENERGY],
+	
+	"useSound":"loa_fleet_interface_activate",
+	#"loopSound":"loa_awacs_loop",
+	"outOfUsesSound":"gun_out_of_ammo",
+}

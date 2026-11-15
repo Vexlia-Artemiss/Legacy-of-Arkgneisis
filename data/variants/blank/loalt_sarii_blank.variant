@@ -1,0 +1,22 @@
+{
+  "variantId": "loalt_sarii_blank",
+  "hullId": "loalt_sarii",
+  "displayName": "Blank",
+  "goalVariant": false,
+  "fluxCapacitors": 0,
+  "fluxVents": 0,
+  "quality": 1,
+  "permaMods": [],
+  "hullMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS0012": "loa_tractorbeam"
+      }
+    }
+  ],
+  "modules": [],
+  "wings": []
+}

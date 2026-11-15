@@ -1,0 +1,191 @@
+{
+  "hullName": "Sarii",
+  "hullId": "loalt_sarii",
+  "hullSize": "CRUISER",
+  "spriteName": "graphics/arkleg/ships/sarii/loa_sarii.png",
+  "style": "ARKGNEISIS_LOW",
+  "height": 242,
+  "width": 110,
+  "center": [55, 120],
+  "collisionRadius": 141,
+  "shieldCenter": [0, -0],
+  "shieldRadius": 140,
+  "viewOffset": 0,
+  "builtInWeapons": {
+    "WS0012": "loa_tractorbeam"
+  },
+  "weaponSlots": [
+    {
+      "id": "WS0001",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": 80,
+      "locations": [19, 28]
+    },
+    {
+      "id": "WS0002",
+      "size": "MEDIUM",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 200,
+      "angle": -80,
+      "locations": [19, -28]
+    },
+    {
+      "id": "WS0003",
+      "size": "SMALL",
+      "type": "SYNERGY",
+      "mount": "TURRET",
+      "arc": 245,
+      "angle": 0,
+      "locations": [55, -0]
+    },
+    {
+      "id": "WS0004",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 150,
+      "angle": 130,
+      "locations": [-13, 12]
+    },
+    {
+      "id": "WS0005",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "TURRET",
+      "arc": 150,
+      "angle": -130,
+      "locations": [-13, -12]
+    },
+    {
+      "id": "WS0006",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": 0,
+      "locations": [58, 39]
+    },
+    {
+      "id": "WS0007",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": -0,
+      "locations": [58, -39]
+    },
+    {
+      "id": "WS0008",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": 0,
+      "locations": [78, 35]
+    },
+    {
+      "id": "WS0009",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": -0,
+      "locations": [78, -35]
+    },
+    {
+      "id": "WS0010",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": 0,
+      "locations": [98, 29]
+    },
+    {
+      "id": "WS0011",
+      "size": "SMALL",
+      "type": "ENERGY",
+      "mount": "HARDPOINT",
+      "arc": 5,
+      "angle": -0,
+      "locations": [98, -29]
+    },
+    {
+      "id": "WS0012",
+      "size": "LARGE",
+      "type": "BUILT_IN",
+      "mount": "HARDPOINT",
+      "arc": 0,
+      "angle": 0,
+      "locations": [108, -0]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-124, 14],
+      "length": 80,
+      "width": 18,
+      "angle": 180,
+      "contrailSize": 18,
+      "style": "LOW_TECH"
+    },
+    {
+      "location": [-124, -14],
+      "length": 80,
+      "width": 18,
+      "angle": -180,
+      "contrailSize": 18,
+      "style": "LOW_TECH"
+    },
+    {
+      "location": [-124, -14],
+      "length": 35,
+      "width": 35,
+      "angle": -180,
+      "contrailSize": 35,
+      "style": "ARKGNEISIS_LOW"
+    },
+    {
+      "location": [-124, 14],
+      "length": 35,
+      "width": 35,
+      "angle": 180,
+      "contrailSize": 35,
+      "style": "ARKGNEISIS_LOW"
+    }
+  ],
+  "bounds": [
+    -82, -2.5,
+    -87, -2.5,
+    -87, 0,
+    -93, 0,
+    -93, -2.5,
+    -119, -4,
+    -119.5, -24.5,
+    -65.5, -27.5,
+    -63.5, -36,
+    -43.5, -36.5,
+    -43.5, -42,
+    38.5, -46.5,
+    106, -32.5,
+    116.5, -23.5,
+    116.5, 23.5,
+    106, 32.5,
+    38.5, 46.5,
+    -43.5, 42,
+    -43.5, 36.5,
+    -63.5, 36,
+    -65.5, 27.5,
+    -119.5, 24.5,
+    -119, 4,
+    -93, 2.5,
+    -93, -0,
+    -87, -0,
+    -87, 2.5,
+    -82, 2.5
+  ]
+}
