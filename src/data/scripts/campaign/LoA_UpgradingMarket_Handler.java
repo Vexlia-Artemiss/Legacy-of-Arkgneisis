@@ -19,9 +19,9 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class loa_UpgradingMarketHandler implements FleetEventListener, EveryFrameScript {
+public class LoA_UpgradingMarket_Handler implements FleetEventListener, EveryFrameScript {
     //A debug logger to more easily track what the script is doing
-    public static Logger log = Global.getLogger(loa_UpgradingMarketHandler.class);
+    public static Logger log = Global.getLogger(LoA_UpgradingMarket_Handler.class);
 
     /*---------- CONFIGURATION START ----------*/
 
@@ -95,7 +95,7 @@ public class loa_UpgradingMarketHandler implements FleetEventListener, EveryFram
     }
 
     //The plugin instance that spawned us
-    private loa_spawnRandomMarketsPlugin plugin;
+    private LoA_SpawnRandomMarkets_Script plugin;
 
     //The "permanent" part of our name, which isn't adapted to match our size
     private String name;
@@ -116,7 +116,7 @@ public class loa_UpgradingMarketHandler implements FleetEventListener, EveryFram
 
 
     //Instantiator
-    public loa_UpgradingMarketHandler (SectorEntityToken stationEntity, MarketAPI market, loa_spawnRandomMarketsPlugin plugin, String name) {
+    public LoA_UpgradingMarket_Handler(SectorEntityToken stationEntity, MarketAPI market, LoA_SpawnRandomMarkets_Script plugin, String name) {
         this.stationEntity = stationEntity;
         this.market = market;
         this.plugin = plugin;
@@ -172,7 +172,7 @@ public class loa_UpgradingMarketHandler implements FleetEventListener, EveryFram
         }
 
         //Finally, check if we've been captured. If so, we need to self-destruct [salted earth anyone?]
-        if (!loa_spawnRandomMarketsPlugin.OUR_FACTION.equals(market.getFactionId()) && !isDone) {
+        if (!LoA_SpawnRandomMarkets_Script.OUR_FACTION.equals(market.getFactionId()) && !isDone) {
             reportFleetDespawnedToListener(addedListenerTo, null, null);
         }
     }

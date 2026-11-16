@@ -1,4 +1,4 @@
-package data.scripts.campaign;
+package data.scripts.campaign.terrain;
 
 import java.awt.Color;
 import java.util.ArrayList;
@@ -8,6 +8,7 @@ import java.util.List;
 import com.fs.starfarer.api.impl.campaign.ids.Abilities;
 import com.fs.starfarer.api.impl.campaign.terrain.*;
 import com.fs.starfarer.api.loading.Description;
+import data.scripts.campaign.managers.LoA_AnargaiaDeath_Manager;
 import org.lazywizard.lazylib.MathUtils;
 import org.lazywizard.lazylib.VectorUtils;
 import org.lwjgl.util.vector.Vector2f;
@@ -25,14 +26,14 @@ import com.fs.starfarer.api.ui.Alignment;
 import com.fs.starfarer.api.ui.TooltipMakerAPI;
 import com.fs.starfarer.api.util.Misc;
 
-import data.scripts.campaign.loa_AnargaiaDeathManager.DEATH_STAGE;
+import data.scripts.campaign.managers.LoA_AnargaiaDeath_Manager.DEATH_STAGE;
 
 /**
  * Handles the terrain for the Alcubierre Drive Boundary
  * Fair warning, this file is shock-full of settings I can't quite grasp. They're near the bottom, feel free to change to try and get a better visual look.
  * Almost everything shouldn't impact the terrain's function, only its looks
  */
-public class loa_new_alcubierre_ring_terrain extends BaseRingTerrain implements AuroraRendererDelegate, FlareManagerDelegate {
+public class LoA_New_Alcubierre_Ring_Terrain extends BaseRingTerrain implements AuroraRendererDelegate, FlareManagerDelegate {
 
     public static class AlcubierreParams extends RingParams {
         public float windBurnLevel;
@@ -120,8 +121,8 @@ public class loa_new_alcubierre_ring_terrain extends BaseRingTerrain implements 
         }
 
         //New addition: if Anargaia dies, we collapse in size and have different names and descriptions
-        if (Global.getSector().getMemoryWithoutUpdate().get(loa_AnargaiaDeathManager.DEATH_STAGE_MEMORY_KEY) instanceof DEATH_STAGE) {
-            DEATH_STAGE deathStage = (DEATH_STAGE)Global.getSector().getMemoryWithoutUpdate().get(loa_AnargaiaDeathManager.DEATH_STAGE_MEMORY_KEY);
+        if (Global.getSector().getMemoryWithoutUpdate().get(LoA_AnargaiaDeath_Manager.DEATH_STAGE_MEMORY_KEY) instanceof DEATH_STAGE) {
+            DEATH_STAGE deathStage = (DEATH_STAGE)Global.getSector().getMemoryWithoutUpdate().get(LoA_AnargaiaDeath_Manager.DEATH_STAGE_MEMORY_KEY);
             if (deathStage == DEATH_STAGE.FIRST) {
                 float outerRadius = params.middleRadius+(params.bandWidthInEngine/2f);
                 float plannedInnerRadius = (params.middleRadius-(params.bandWidthInEngine/2f)) * (float)Math.pow(0.55f,amount); // Shrinks 45% per second, should be fast but not instant
@@ -210,8 +211,8 @@ public class loa_new_alcubierre_ring_terrain extends BaseRingTerrain implements 
             //Modifies speed based on just how far away the distance is
             //  Note that this is partially ignored for the death sequence: there, we cap it so it's at least 50% of the effect all the time (unless we emergency burn)
             DEATH_STAGE deathStage = DEATH_STAGE.NOT_STARTED;
-            if (Global.getSector().getMemoryWithoutUpdate().get(loa_AnargaiaDeathManager.DEATH_STAGE_MEMORY_KEY) instanceof DEATH_STAGE) {
-                deathStage = (DEATH_STAGE) Global.getSector().getMemoryWithoutUpdate().get(loa_AnargaiaDeathManager.DEATH_STAGE_MEMORY_KEY);
+            if (Global.getSector().getMemoryWithoutUpdate().get(LoA_AnargaiaDeath_Manager.DEATH_STAGE_MEMORY_KEY) instanceof DEATH_STAGE) {
+                deathStage = (DEATH_STAGE) Global.getSector().getMemoryWithoutUpdate().get(LoA_AnargaiaDeath_Manager.DEATH_STAGE_MEMORY_KEY);
             }
             float speedMultForDistance = 1f - MathUtils.clamp((distanceToCenter - (this.params.middleRadius - this.params.bandWidthInEngine*0.5f))/(this.params.bandWidthInEngine),0f, 1f);
             if (deathStage != DEATH_STAGE.NOT_STARTED) {
@@ -255,8 +256,8 @@ public class loa_new_alcubierre_ring_terrain extends BaseRingTerrain implements 
 
         //Our description varies depending on if we're collapsing yet or not
         DEATH_STAGE deathStage = DEATH_STAGE.NOT_STARTED;
-        if (Global.getSector().getMemoryWithoutUpdate().get(loa_AnargaiaDeathManager.DEATH_STAGE_MEMORY_KEY) instanceof DEATH_STAGE) {
-            deathStage = (DEATH_STAGE) Global.getSector().getMemoryWithoutUpdate().get(loa_AnargaiaDeathManager.DEATH_STAGE_MEMORY_KEY);
+        if (Global.getSector().getMemoryWithoutUpdate().get(LoA_AnargaiaDeath_Manager.DEATH_STAGE_MEMORY_KEY) instanceof DEATH_STAGE) {
+            deathStage = (DEATH_STAGE) Global.getSector().getMemoryWithoutUpdate().get(LoA_AnargaiaDeath_Manager.DEATH_STAGE_MEMORY_KEY);
         }
         if (deathStage == DEATH_STAGE.NOT_STARTED) {
             tooltip.addPara(Global.getSettings().getDescription(getTerrainId(), Description.Type.TERRAIN).getText1(), pad);

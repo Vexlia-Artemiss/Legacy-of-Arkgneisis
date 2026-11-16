@@ -1,4 +1,4 @@
-package data.scripts.campaign;
+package data.scripts.campaign.renderers;
 
 import java.awt.Color;
 
@@ -16,7 +16,7 @@ import com.fs.starfarer.api.util.Misc;
  *      I just copied this thing pretty much wholesale: no reason to change what works, aye?
  * @author Nicke535
  */
-public class loa_AlcubierreRenderer {
+public class LoA_AlcubierreRenderer {
     public interface AlcubierreRendererDelegate {
         float getAuroraInnerRadius();
         float getAuroraOuterRadius();
@@ -40,7 +40,7 @@ public class loa_AlcubierreRenderer {
 
     private AlcubierreRendererDelegate delegate;
     private float phaseAngle;
-    public loa_AlcubierreRenderer(AlcubierreRendererDelegate delegate) {
+    public LoA_AlcubierreRenderer(AlcubierreRendererDelegate delegate) {
         this.delegate = delegate;
         phaseAngle = MathUtils.getRandomNumberInRange(0f, 360f);
     }

@@ -1,4 +1,4 @@
-package data.scripts.campaign;
+package data.scripts.campaign.listeners;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.BaseCampaignEventListener;
@@ -9,7 +9,7 @@ import java.io.IOException;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-public class loa_PersistentUnlocker extends BaseCampaignEventListener
+public class LoA_PersistentUnlocker_Listener extends BaseCampaignEventListener
 {
     public static final String FILENAME = "loa_persistent_data";
     public static boolean knowDerelicts = false;
@@ -51,11 +51,11 @@ public class loa_PersistentUnlocker extends BaseCampaignEventListener
         }
         catch (IOException ex)
         {
-            Global.getLogger(loa_PersistentUnlocker.class).warn("Failed to write common file: " + ex);
+            Global.getLogger(LoA_PersistentUnlocker_Listener.class).warn("Failed to write common file: " + ex);
         }
     }
 
-    public loa_PersistentUnlocker()
+    public LoA_PersistentUnlocker_Listener()
     {
         super(false);
     }

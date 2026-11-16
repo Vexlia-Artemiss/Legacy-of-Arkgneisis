@@ -15,7 +15,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class loa_adjust_markets_plugin implements EveryFrameScript {
+public class LoA_Adjust_Markets_Script implements EveryFrameScript {
 
     //The ID for the faction that has their markets adjusted
     private static final String FACTION = "al_ars";

@@ -11,7 +11,7 @@ import com.fs.starfarer.api.combat.ShipVariantAPI;
 import com.fs.starfarer.api.loading.FighterWingSpecAPI;
 import com.fs.starfarer.api.ui.TooltipMakerAPI;
 import com.fs.starfarer.api.util.Misc;
-import data.scripts.campaign.loa_closeairsupportmanager;
+import data.scripts.campaign.managers.LoA_CloseAirSupport_Manager;
 
 import java.awt.*;
 import java.util.ArrayList;
@@ -30,7 +30,7 @@ public class LoA_CloseAirSupport extends BaseHullMod {
     @Override
     public void applyEffectsAfterShipCreation(ShipAPI ship, String id) {
         if (getSupportBonus(ship.getVariant()) <= 0) {
-            ship.getVariant().removeMod(loa_closeairsupportmanager.HULLMOD_ID);
+            ship.getVariant().removeMod(LoA_CloseAirSupport_Manager.HULLMOD_ID);
         }
 
 

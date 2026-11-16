@@ -1,4 +1,4 @@
-package data.scripts.campaign;
+package data.scripts.campaign.managers;
 
 import com.fs.starfarer.api.EveryFrameScript;
 import com.fs.starfarer.api.Global;
@@ -21,9 +21,9 @@ import java.util.List;
  * Handles most of the effects of Anargaia "dying"
  * @author Nicke535
  */
-public class loa_AnargaiaDeathManager implements FleetEventListener, EveryFrameScript {
+public class LoA_AnargaiaDeath_Manager implements FleetEventListener, EveryFrameScript {
     //A debug logger to more easily track what the script is doing
-    public static Logger log = Global.getLogger(loa_AnargaiaDeathManager.class);
+    public static Logger log = Global.getLogger(LoA_AnargaiaDeath_Manager.class);
 
     /*---------- CONFIGURATION START ----------*/
 
@@ -106,7 +106,7 @@ public class loa_AnargaiaDeathManager implements FleetEventListener, EveryFrameS
 
 
     //Instantiator
-    public loa_AnargaiaDeathManager(SectorEntityToken stationEntity, MarketAPI market, SectorEntityToken bombTerrain) {
+    public LoA_AnargaiaDeath_Manager(SectorEntityToken stationEntity, MarketAPI market, SectorEntityToken bombTerrain) {
         this.stationEntity = stationEntity;
         this.market = market;
         this.system = stationEntity.getStarSystem();

@@ -1,4 +1,4 @@
-package data.scripts.campaign;
+package data.scripts.campaign.terrain;
 
 import java.awt.Color;
 
@@ -22,7 +22,7 @@ import org.lwjgl.util.vector.Vector2f;
  * @author Nicke535
  *         adapted from the Asteroid Ring Terrain plugin from the base game
  */
-public class loa_anargaia_bombardment_terrain extends BaseRingTerrain {
+public class LoA_Anargaia_Bombardment_Terrain extends BaseRingTerrain {
 
 	//How fast ships lose CR, relative to how fast the ship normally regenerates CR. At 0.5f, flying in this area for
 	//4 days will take 2 days worth of repair. Specified both at near and far range

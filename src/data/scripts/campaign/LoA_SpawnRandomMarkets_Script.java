@@ -26,9 +26,9 @@ import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 
-public class loa_spawnRandomMarketsPlugin implements EveryFrameScript {
+public class LoA_SpawnRandomMarkets_Script implements EveryFrameScript {
     //A debug logger to more easily track what the script is doing
-    public static Logger log = Global.getLogger(loa_spawnRandomMarketsPlugin.class);
+    public static Logger log = Global.getLogger(LoA_SpawnRandomMarkets_Script.class);
 
     //The faction which gets new markets added for them
     static final public String OUR_FACTION = "al_ars";
@@ -162,7 +162,7 @@ public class loa_spawnRandomMarketsPlugin implements EveryFrameScript {
 
     //  --- Internal script variables below: don't touch! ---
     //Stores all our existing markets (or rather, their upgrade handlers), so we can check when we need new ones
-    public List<loa_UpgradingMarketHandler> existingMarkets = new ArrayList<>();
+    public List<LoA_UpgradingMarket_Handler> existingMarkets = new ArrayList<>();
 
     //The current headquarters we have. If null, we don't have a headquarters at the moment and can't spawn markets
     private MarketAPI headquarters = null;
@@ -184,7 +184,7 @@ public class loa_spawnRandomMarketsPlugin implements EveryFrameScript {
 
 
     //Initializer; just reads a headquarters
-    public loa_spawnRandomMarketsPlugin (MarketAPI headquarters) {
+    public LoA_SpawnRandomMarkets_Script(MarketAPI headquarters) {
         this.headquarters = headquarters;
         log.info(String.format("Successfully added the market spawner script; our headquarters is [%s]", headquarters.getName()));
     }
@@ -213,8 +213,8 @@ public class loa_spawnRandomMarketsPlugin implements EveryFrameScript {
             //Once our cooldown for getting a new HQ is up, select the biggest market we have to be the new one
             if (cooldownLeftForNewHeadquarters <= 0f) {
                 cooldownLeftForNewHeadquarters = COOLDOWN_AFTER_HEADQUARTER_LOSS;
-                loa_UpgradingMarketHandler newHQ = null;
-                for (loa_UpgradingMarketHandler potentialHQ : existingMarkets) {
+                LoA_UpgradingMarket_Handler newHQ = null;
+                for (LoA_UpgradingMarket_Handler potentialHQ : existingMarkets) {
                     if (newHQ == null) {
                         newHQ = potentialHQ;
                     } else if (newHQ.getCurrentTier() < potentialHQ.getCurrentTier()) {
@@ -240,7 +240,7 @@ public class loa_spawnRandomMarketsPlugin implements EveryFrameScript {
             for (MarketAPI market : factionMarkets) {
                 if (headquarters != market) {
                     boolean existing = false;
-                    for (loa_UpgradingMarketHandler entry : existingMarkets) {
+                    for (LoA_UpgradingMarket_Handler entry : existingMarkets) {
                         if (entry.getMarket() == market) {
                             existing = true;
                             break;
@@ -263,7 +263,7 @@ public class loa_spawnRandomMarketsPlugin implements EveryFrameScript {
 
                 //Now that we have a list of valid systems, pick one at random to try and spawn in.
                 //  Run this up to 10 times, or until the spawning is successful
-                loa_UpgradingMarketHandler resultingHandler = null;
+                LoA_UpgradingMarket_Handler resultingHandler = null;
                 for (int i = 0; i < 10; i++) {
                     resultingHandler = spawnMarket(validSystems.get(MathUtils.getRandomNumberInRange(0, validSystems.size()-1)));
                     if (resultingHandler != null) {
@@ -336,7 +336,7 @@ public class loa_spawnRandomMarketsPlugin implements EveryFrameScript {
 
             //Now that we have a list of valid systems, pick one at random to try and spawn in.
             //  Run this up to 10 times, or until the spawning is successful
-            loa_UpgradingMarketHandler resultingHandler = null;
+            LoA_UpgradingMarket_Handler resultingHandler = null;
             for (int i = 0; i < 10; i++) {
                 resultingHandler = spawnMarket(validSystems.get(MathUtils.getRandomNumberInRange(0, validSystems.size()-1)));
                 if (resultingHandler != null) {
@@ -416,13 +416,13 @@ public class loa_spawnRandomMarketsPlugin implements EveryFrameScript {
 
 
     //Spawns a market in a designated system. Returns the upgrade handler for the market, or Null if the market creation failed
-    private loa_UpgradingMarketHandler spawnMarket(StarSystemAPI system) {
+    private LoA_UpgradingMarket_Handler spawnMarket(StarSystemAPI system) {
         //Generates a name for the market/entity (it'll get a suffix from its upgrader script later)
         String name = null;
         List<String> unusedNames = new ArrayList<>();
         for (String potName : POSSIBLE_NAMES) {
             boolean isUsed = false;
-            for (loa_UpgradingMarketHandler otherMarket : existingMarkets) {
+            for (LoA_UpgradingMarket_Handler otherMarket : existingMarkets) {
                 if (otherMarket.getBaseName().equals(potName)) {
                     isUsed = true;
                     break;
@@ -505,7 +505,7 @@ public class loa_spawnRandomMarketsPlugin implements EveryFrameScript {
         Global.getSector().getEconomy().addMarket(market, true);
 
         //Creates the upgrade handler and adds it to the sector
-        loa_UpgradingMarketHandler handler = new loa_UpgradingMarketHandler(entity, market, this, name);
+        LoA_UpgradingMarket_Handler handler = new LoA_UpgradingMarket_Handler(entity, market, this, name);
 
         //Adds an economy fixer to the economy to handle imports of our markets
         Global.getSector().getEconomy().addUpdateListener(new EconomyFixer(market));
@@ -530,7 +530,7 @@ public class loa_spawnRandomMarketsPlugin implements EveryFrameScript {
         //Checks how many tier 2/3 markets we have
         int tier2Markets = 0;
         int tier3Markets = 0;
-        for (loa_UpgradingMarketHandler otherMarket : existingMarkets) {
+        for (LoA_UpgradingMarket_Handler otherMarket : existingMarkets) {
             if (otherMarket.getCurrentTier() == 2) {
                 tier2Markets++;
             } else if (otherMarket.getCurrentTier() == 3) {

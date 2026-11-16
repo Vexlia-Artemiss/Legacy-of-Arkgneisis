@@ -1,4 +1,4 @@
-package data.scripts.campaign;
+package data.scripts.campaign.managers;
 
 import com.fs.starfarer.api.EveryFrameScript;
 import com.fs.starfarer.api.GameState;
@@ -15,7 +15,7 @@ import java.util.List;
 /**
  * Manages adding and removing the Close Air Support hullmod from ships with LoA's CAS fighters
  */
-public class loa_closeairsupportmanager implements EveryFrameScript {
+public class LoA_CloseAirSupport_Manager implements EveryFrameScript {
     //How often the game should verify the player fleet has the right hullmods when not in refit. Counted in seconds
     private IntervalUtil longTimer = new IntervalUtil(9f, 11f);
 

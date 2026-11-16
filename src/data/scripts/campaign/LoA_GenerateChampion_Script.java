@@ -23,7 +23,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
-public class loa_generatechampionscript {
+public class LoA_GenerateChampion_Script {
     // --------------These are some constant settings for the entire file, which were deemed unnecessary to put in the functions themselves--------------
     //How many of our randomly-spawned derelicts (for the champion's belt) use Gaussian distribution (more appear closer to the Champion)?
     //0.3f represents 30% of the derelicts. Set to 0f to make derelicts spawn entirely uniformly

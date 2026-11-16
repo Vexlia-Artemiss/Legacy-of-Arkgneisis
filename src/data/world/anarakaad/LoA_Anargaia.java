@@ -14,10 +14,10 @@ import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.Pair;
 import data.ids.LoA_Ids.LoA_Conditions;
 import data.ids.LoA_Ids.LoA_Factions;
-import data.scripts.campaign.loa_AnargaiaDeathManager;
-import data.scripts.campaign.loa_anargaia_bombardment_terrain;
-import data.scripts.campaign.loa_fake_alcubierre_ring_terrain;
-import data.scripts.campaign.loa_new_alcubierre_ring_terrain;
+import data.scripts.campaign.managers.LoA_AnargaiaDeath_Manager;
+import data.scripts.campaign.terrain.LoA_Anargaia_Bombardment_Terrain;
+import data.scripts.campaign.terrain.LoA_Fake_Alcubierre_Ring_Terrain;
+import data.scripts.campaign.terrain.LoA_New_Alcubierre_Ring_Terrain;
 import org.lazywizard.lazylib.MathUtils;
 import org.lazywizard.lazylib.VectorUtils;
 import org.lwjgl.util.vector.Vector2f;
@@ -152,7 +152,7 @@ public class LoA_Anargaia {
 //                6, // size of the market
 //                new ArrayList<>(
 //                        Arrays.asList( // list of market conditions
-//                                Conditions.POPULATION_6, Conditions.OUTPOST, Conditions.FREE_PORT, Conditions.FRONTIER, "loa_raid_economy",
+//                                Conditions.POPULATION_6, Conditions.OUTPOST, Conditions.FREE_PORT, Conditions.FRONTIER, "LoA_RaidEconomy",
 //                                Industries.POPULATION, Industries.MEGAPORT, Industries.ORBITALWORKS, Industries.WAYSTATION,
 //                                Industries.HEAVYBATTERIES,"loa_anargaia_station", Industries.HIGHCOMMAND, Industries.FUELPROD)),
 //                new ArrayList<>(
@@ -166,7 +166,7 @@ public class LoA_Anargaia {
         anargaia_market.getMemoryWithoutUpdate().set("$nex_unbuyable", true);
 
         // Adds a bombardment area surrounding Anargaia
-        SectorEntityToken bombZone = system.addTerrain("loa_bombardment_zone", new loa_anargaia_bombardment_terrain.BombardmentAreaParams(
+        SectorEntityToken bombZone = system.addTerrain("loa_bombardment_zone", new LoA_Anargaia_Bombardment_Terrain.BombardmentAreaParams(
                 anargaia_market,        // Market the terrain belongs to
                 FLAK_SIZE_INNER,           // Size of the "near" effect area (direct hits)
                 FLAK_SIZE_OUTER,          // Size of the "far" effect area
@@ -174,10 +174,10 @@ public class LoA_Anargaia {
         ));
 
         //Adds our death manager, so we can keep track of when we are going to DIE
-        Global.getSector().addScript(new loa_AnargaiaDeathManager(anargaia, anargaia_market, bombZone));
+        Global.getSector().addScript(new LoA_AnargaiaDeath_Manager(anargaia, anargaia_market, bombZone));
 
         // Adds the Alcubierre Drive's outer ring
-        SectorEntityToken alcubierre_zone = system.addTerrain("loa_alcubierre_zone", new loa_new_alcubierre_ring_terrain.AlcubierreParams(
+        SectorEntityToken alcubierre_zone = system.addTerrain("loa_alcubierre_zone", new LoA_New_Alcubierre_Ring_Terrain.AlcubierreParams(
                 ALCUBIERRE_SIZE_OUTER-ALCUBIERRE_SIZE_INNER,
                 (ALCUBIERRE_SIZE_INNER+ ALCUBIERRE_SIZE_OUTER)/2f,
                 anargaia,
@@ -187,7 +187,7 @@ public class LoA_Anargaia {
         ));
         //Adds the additional visual alcubierre rings
         for (Pair<Float, Float> pair : ALCUBIERRE_ADDITIONAL_VISUAL_AREAS) {
-            SectorEntityToken visual_alcubierre = system.addTerrain("loa_fake_alcubierre_zone", new loa_fake_alcubierre_ring_terrain.AlcubierreParams(
+            SectorEntityToken visual_alcubierre = system.addTerrain("loa_fake_alcubierre_zone", new LoA_Fake_Alcubierre_Ring_Terrain.AlcubierreParams(
                     pair.two-pair.one,
                     (pair.one+pair.two)/2f,
                     anargaia,
@@ -263,11 +263,11 @@ public class LoA_Anargaia {
         @Override
         public void advance(float amount) {
             //Our behaviour is stopped if we are currently dying, and we remove ourselves from the engine
-            loa_AnargaiaDeathManager.DEATH_STAGE deathStage = loa_AnargaiaDeathManager.DEATH_STAGE.NOT_STARTED;
-            if (Global.getSector().getMemoryWithoutUpdate().get(loa_AnargaiaDeathManager.DEATH_STAGE_MEMORY_KEY) instanceof loa_AnargaiaDeathManager.DEATH_STAGE) {
-                deathStage = (loa_AnargaiaDeathManager.DEATH_STAGE) Global.getSector().getMemoryWithoutUpdate().get(loa_AnargaiaDeathManager.DEATH_STAGE_MEMORY_KEY);
+            LoA_AnargaiaDeath_Manager.DEATH_STAGE deathStage = LoA_AnargaiaDeath_Manager.DEATH_STAGE.NOT_STARTED;
+            if (Global.getSector().getMemoryWithoutUpdate().get(LoA_AnargaiaDeath_Manager.DEATH_STAGE_MEMORY_KEY) instanceof LoA_AnargaiaDeath_Manager.DEATH_STAGE) {
+                deathStage = (LoA_AnargaiaDeath_Manager.DEATH_STAGE) Global.getSector().getMemoryWithoutUpdate().get(LoA_AnargaiaDeath_Manager.DEATH_STAGE_MEMORY_KEY);
             }
-            if (deathStage != loa_AnargaiaDeathManager.DEATH_STAGE.NOT_STARTED) {
+            if (deathStage != LoA_AnargaiaDeath_Manager.DEATH_STAGE.NOT_STARTED) {
                 orbiter.getStarSystem().removeScript(this);
                 return;
             }
@@ -335,11 +335,11 @@ public class LoA_Anargaia {
             }
 
             //Our behaviour is stopped if we are currently dying, and we remove ourselves from the engine
-            loa_AnargaiaDeathManager.DEATH_STAGE deathStage = loa_AnargaiaDeathManager.DEATH_STAGE.NOT_STARTED;
-            if (Global.getSector().getMemoryWithoutUpdate().get(loa_AnargaiaDeathManager.DEATH_STAGE_MEMORY_KEY) instanceof loa_AnargaiaDeathManager.DEATH_STAGE) {
-                deathStage = (loa_AnargaiaDeathManager.DEATH_STAGE) Global.getSector().getMemoryWithoutUpdate().get(loa_AnargaiaDeathManager.DEATH_STAGE_MEMORY_KEY);
+            LoA_AnargaiaDeath_Manager.DEATH_STAGE deathStage = LoA_AnargaiaDeath_Manager.DEATH_STAGE.NOT_STARTED;
+            if (Global.getSector().getMemoryWithoutUpdate().get(LoA_AnargaiaDeath_Manager.DEATH_STAGE_MEMORY_KEY) instanceof LoA_AnargaiaDeath_Manager.DEATH_STAGE) {
+                deathStage = (LoA_AnargaiaDeath_Manager.DEATH_STAGE) Global.getSector().getMemoryWithoutUpdate().get(LoA_AnargaiaDeath_Manager.DEATH_STAGE_MEMORY_KEY);
             }
-            if (deathStage != loa_AnargaiaDeathManager.DEATH_STAGE.NOT_STARTED) {
+            if (deathStage != LoA_AnargaiaDeath_Manager.DEATH_STAGE.NOT_STARTED) {
                 Global.getSector().removeScript(this);
                 return;
             }

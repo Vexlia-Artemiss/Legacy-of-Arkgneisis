@@ -1,4 +1,4 @@
-package data.scripts.campaign;
+package data.scripts.campaign.intel;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.*;
@@ -8,13 +8,14 @@ import com.fs.starfarer.api.impl.campaign.intel.BaseIntelPlugin;
 import com.fs.starfarer.api.ui.SectorMapAPI;
 import com.fs.starfarer.api.ui.TooltipMakerAPI;
 import com.fs.starfarer.api.util.Misc;
+import data.scripts.campaign.LoA_ChampBlueprint_Script;
 
 import java.awt.*;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-public class loa_champblueprintintel extends BaseIntelPlugin {
+public class LoA_ChampBlueprint_Intel extends BaseIntelPlugin {
 
     //List of all the event stages we can be at
     public static enum QUEST_STAGE {
@@ -33,13 +34,13 @@ public class loa_champblueprintintel extends BaseIntelPlugin {
     }
 
     //Keep the script that spawned us in memory; we might need it later
-    private loa_champblueprintscript script;
+    private LoA_ChampBlueprint_Script script;
 
     //The stage of the event we are currently at
     protected QUEST_STAGE stage;
 
     //Initializer function
-    public loa_champblueprintintel(loa_champblueprintscript script) {
+    public LoA_ChampBlueprint_Intel(LoA_ChampBlueprint_Script script) {
         this.script = script;
 
         stage = QUEST_STAGE.FIRST_BLUEPRINT;

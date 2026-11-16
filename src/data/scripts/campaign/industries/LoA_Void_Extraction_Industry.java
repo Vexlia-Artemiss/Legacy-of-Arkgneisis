@@ -16,7 +16,7 @@ import java.awt.*;
  *      Fairly uniquely among industries, it scales at less than linear rate with market size
  * @author Nicke535
  */
-public class loa_void_extraction extends BaseIndustry {
+public class LoA_Void_Extraction_Industry extends BaseIndustry {
 
     //The various amounts of resources that are produced per population (so at 0.5f, a size 4 colony would generate 2 of the material)
     //  Rounded down, so 0.3f would give a size 3 colony 0 bonus production and a size 4 colony 1 bonus production

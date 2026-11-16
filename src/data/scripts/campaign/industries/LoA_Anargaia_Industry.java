@@ -17,7 +17,7 @@ import data.world.anarakaad.LoA_Anargaia;
 /**
  * Anargaias special industry script. Prevents it from being built, adds a custom commander, and provides good defense bonuses
  */
-public class loa_anargaia_industry extends OrbitalStation {
+public class LoA_Anargaia_Industry extends OrbitalStation {
     //The defense bonus provided by the industry: 0.5f = 50% bonus (Station level), 2f = 200% bonus (Star Fortress level) etc.
     private static final float DEFENSE_BONUS = 4f;
 

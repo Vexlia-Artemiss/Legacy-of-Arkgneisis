@@ -1,11 +1,11 @@
-package data.scripts.campaign.econ;
+package data.scripts.campaign.industries;
 
 import com.fs.starfarer.api.impl.campaign.econ.impl.MilitaryBase;
 
 /**
  * Author: SafariJohn
  */
-public class LoA_CorewardBase extends MilitaryBase {
+public class LoA_CorewardBase_Industry extends MilitaryBase {
 
     @Override
     public boolean isAvailableToBuild() {

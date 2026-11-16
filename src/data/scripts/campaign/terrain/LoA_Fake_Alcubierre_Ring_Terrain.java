@@ -1,4 +1,4 @@
-package data.scripts.campaign;
+package data.scripts.campaign.terrain;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.*;
@@ -10,6 +10,8 @@ import com.fs.starfarer.api.impl.campaign.terrain.FlareManager.FlareManagerDeleg
 import com.fs.starfarer.api.impl.campaign.terrain.RangeBlockerUtil;
 import com.fs.starfarer.api.ui.TooltipMakerAPI;
 import com.fs.starfarer.api.util.Misc;
+import data.scripts.campaign.managers.LoA_AnargaiaDeath_Manager;
+import data.scripts.campaign.renderers.LoA_AlcubierreRenderer;
 import org.lwjgl.util.vector.Vector2f;
 
 import java.awt.*;
@@ -21,7 +23,7 @@ import java.util.List;
  * Handles the extra visual terrain for the Alcubierre Drive Boundary. Has no gameplay effects
  * Fair warning, this file is shock-full of settings I can't quite grasp. They're near the bottom, feel free to change to try and get a better visual look.
  */
-public class loa_fake_alcubierre_ring_terrain extends BaseRingTerrain implements loa_AlcubierreRenderer.AlcubierreRendererDelegate, FlareManagerDelegate {
+public class LoA_Fake_Alcubierre_Ring_Terrain extends BaseRingTerrain implements LoA_AlcubierreRenderer.AlcubierreRendererDelegate, FlareManagerDelegate {
 
     public static class AlcubierreParams extends RingParams {
         public float windBurnLevel;
@@ -41,7 +43,7 @@ public class loa_fake_alcubierre_ring_terrain extends BaseRingTerrain implements
     transient protected SpriteAPI texture = null;
     transient protected Color color;
 
-    protected loa_AlcubierreRenderer renderer;
+    protected LoA_AlcubierreRenderer renderer;
     protected FlareManager flareManager;
     protected AlcubierreParams params;
 
@@ -60,7 +62,7 @@ public class loa_fake_alcubierre_ring_terrain extends BaseRingTerrain implements
         texture = Global.getSettings().getSprite("terrain", "aurora");
         layers = EnumSet.of(CampaignEngineLayers.TERRAIN_7);
         if (renderer == null) {
-            renderer = new loa_AlcubierreRenderer(this);
+            renderer = new LoA_AlcubierreRenderer(this);
         }
         if (flareManager == null) {
             flareManager = new FlareManager(this);
@@ -99,9 +101,9 @@ public class loa_fake_alcubierre_ring_terrain extends BaseRingTerrain implements
         flareManager.advance(amount);
 
         //New addition: if Anargaia dies, we collapse in size and have different names and descriptions
-        if (Global.getSector().getMemoryWithoutUpdate().get(loa_AnargaiaDeathManager.DEATH_STAGE_MEMORY_KEY) instanceof loa_AnargaiaDeathManager.DEATH_STAGE) {
-            loa_AnargaiaDeathManager.DEATH_STAGE deathStage = (loa_AnargaiaDeathManager.DEATH_STAGE)Global.getSector().getMemoryWithoutUpdate().get(loa_AnargaiaDeathManager.DEATH_STAGE_MEMORY_KEY);
-            if (deathStage == loa_AnargaiaDeathManager.DEATH_STAGE.FIRST) {
+        if (Global.getSector().getMemoryWithoutUpdate().get(LoA_AnargaiaDeath_Manager.DEATH_STAGE_MEMORY_KEY) instanceof LoA_AnargaiaDeath_Manager.DEATH_STAGE) {
+            LoA_AnargaiaDeath_Manager.DEATH_STAGE deathStage = (LoA_AnargaiaDeath_Manager.DEATH_STAGE)Global.getSector().getMemoryWithoutUpdate().get(LoA_AnargaiaDeath_Manager.DEATH_STAGE_MEMORY_KEY);
+            if (deathStage == LoA_AnargaiaDeath_Manager.DEATH_STAGE.FIRST) {
                 float outerRadius = params.middleRadius+(params.bandWidthInEngine/2f);
                 float plannedInnerRadius = (params.middleRadius-(params.bandWidthInEngine/2f)) * (float)Math.pow(0.55f,amount); // Shrinks 45% per second, should be fast but not instant
                 this.params.middleRadius = (outerRadius+plannedInnerRadius)/2f;

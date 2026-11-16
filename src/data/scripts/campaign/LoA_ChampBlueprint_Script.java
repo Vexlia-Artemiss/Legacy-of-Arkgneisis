@@ -10,13 +10,14 @@ import com.fs.starfarer.api.fleet.FleetMemberAPI;
 import com.fs.starfarer.api.impl.campaign.ids.Skills;
 import com.fs.starfarer.api.util.IntervalUtil;
 import com.fs.starfarer.api.util.Misc;
+import data.scripts.campaign.intel.LoA_ChampBlueprint_Intel;
 
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class loa_champblueprintscript implements EveryFrameScript {
+public class LoA_ChampBlueprint_Script implements EveryFrameScript {
     //This is the hull ID string the ship has to contain to trigger the script
     private final static String HULL_ID = "loaht_champion1";
 
@@ -78,7 +79,7 @@ public class loa_champblueprintscript implements EveryFrameScript {
     private List<String> alreadyFoundWeapons = new ArrayList<>();
 
     //Keeps track of our Intel
-    private loa_champblueprintintel intel = null;
+    private LoA_ChampBlueprint_Intel intel = null;
 
     @Override
     public void advance(float amount) {
@@ -204,7 +205,7 @@ public class loa_champblueprintscript implements EveryFrameScript {
     //Function for doing anything that needs to be done after getting the ship the first time
     private void getShipFirstTime () {
         //Adds our intel
-        loa_champblueprintintel intel = new loa_champblueprintintel(this);
+        LoA_ChampBlueprint_Intel intel = new LoA_ChampBlueprint_Intel(this);
         if (!intel.isDone()) {
             this.intel = intel;
             Global.getSector().getIntelManager().addIntel(intel, true);

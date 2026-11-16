@@ -1,4 +1,4 @@
-package data.scripts.campaign;
+package data.scripts.campaign.econ.conditions;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.ModSpecAPI;
@@ -19,6 +19,7 @@ import com.fs.starfarer.api.impl.campaign.ids.Tags;
 import com.fs.starfarer.api.loading.FighterWingSpecAPI;
 import com.fs.starfarer.api.loading.WeaponSpecAPI;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
+import data.scripts.campaign.listeners.LoA_RaidEconomy_MarketOpening_Listener;
 import org.apache.log4j.Logger;
 import org.json.JSONArray;
 import org.json.JSONException;
@@ -36,9 +37,9 @@ import java.util.*;
  *
  * @author Nicke535
  */
-public class loa_raid_economy extends BaseMarketConditionPlugin {
+public class LoA_RaidEconomy extends BaseMarketConditionPlugin {
     //A debug logger to more easily track what the script is doing
-    private static Logger log = Global.getLogger(loa_raid_economy.class);
+    private static Logger log = Global.getLogger(LoA_RaidEconomy.class);
 
     //Sets the maximum tier of equipment sold on the open market: for comparison, the Sabot or Tac-Laser is tier 1 and Tachyon Lance is tier 3
     private static final int MAXIMUM_OPEN_MARKET_TIER = 4;
@@ -69,14 +70,14 @@ public class loa_raid_economy extends BaseMarketConditionPlugin {
             Factions.DIKTAT, Factions.INDEPENDENT, Factions.LUDDIC_CHURCH, Factions.LUDDIC_PATH, Factions.LIONS_GUARD));
 
     private MarketAPI market;
-    private loa_raid_economy_market_opening_listener listener;
+    private LoA_RaidEconomy_MarketOpening_Listener listener;
 
     @Override
     public void init(MarketAPI market, MarketConditionAPI condition) {
         super.init(market, condition);
         this.market = market;
         if (listener == null) {
-            listener = new loa_raid_economy_market_opening_listener(market, this);
+            listener = new LoA_RaidEconomy_MarketOpening_Listener(market, this);
         } else {
             listener.ourMarket = market;
             listener.ourCondition = this;

@@ -1,4 +1,4 @@
-package data.scripts.campaign;
+package data.scripts.campaign.intel;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.FactionAPI;
@@ -17,7 +17,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-public class loa_campaign_relations_intel extends BaseIntelPlugin {
+public class LoA_Campaign_Relations_Intel extends BaseIntelPlugin {
     //The ID for the Anarakis
     private static final String MAIN_FACTION = "al_ars";
 
@@ -56,7 +56,7 @@ public class loa_campaign_relations_intel extends BaseIntelPlugin {
     }
 
     //Initializer function
-    public loa_campaign_relations_intel(FactionAPI factionToBeAngryAt, FactionAPI factionThatHired) {
+    public LoA_Campaign_Relations_Intel(FactionAPI factionToBeAngryAt, FactionAPI factionThatHired) {
         this.factionToBeAngryAt = factionToBeAngryAt;
         this.factionThatHired = factionThatHired;
     }

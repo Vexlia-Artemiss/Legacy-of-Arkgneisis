@@ -1,4 +1,4 @@
-package data.scripts.campaign.econ;
+package data.scripts.campaign.econ.conditions;
 
 import com.fs.starfarer.api.campaign.econ.MarketAPI;
 import com.fs.starfarer.api.combat.MutableStat;

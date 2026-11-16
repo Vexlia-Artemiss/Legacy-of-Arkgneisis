@@ -9,6 +9,8 @@ import com.fs.starfarer.api.impl.campaign.ids.Factions;
 import com.fs.starfarer.api.util.IntervalUtil;
 import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
+import data.scripts.campaign.intel.LoA_Anargaia_Reveal_Intel;
+import data.scripts.campaign.intel.LoA_RandomMarketReveal_Intel;
 import org.apache.log4j.Logger;
 import org.jetbrains.annotations.Nullable;
 
@@ -18,9 +20,9 @@ import java.util.*;
  * A script managing all the revealing behaviour of all Anarakis markets
  * @author Nicke535
  */
-public class loa_MarketRevealHandler implements EveryFrameScript, DiscoverEntityListener {
+public class LoA_MarketReveal_Handler implements EveryFrameScript, DiscoverEntityListener {
     //A debug logger to more easily track what the script is doing
-    public static Logger log = Global.getLogger(loa_MarketRevealHandler.class);
+    public static Logger log = Global.getLogger(LoA_MarketReveal_Handler.class);
 
     //The reputation needed to get all random markets to be revealed to the player, regardless of where they are
     //      Sorted by market size: anything below or above the listed sizes will use the lowest/highest listed size respectively
@@ -46,19 +48,19 @@ public class loa_MarketRevealHandler implements EveryFrameScript, DiscoverEntity
     private Set<MarketAPI> revealedMarkets = new HashSet<>();
 
     //Holds the intel handling anargaia's tracking, if it currently exists
-    private loa_anargaia_reveal_intel anargaiaIntel = null;
+    private LoA_Anargaia_Reveal_Intel anargaiaIntel = null;
 
     //The name of Anargaia's market: make sure it is the actual ID of anargaia's market [at the time of writing, the value I've added is correct]
     private static final String ANARGAIA_ID = "loa_anargaia_station_market";
 
     //ID for storing the this script in an easy-to-reach location in the sector's memory
-    private static final String MEMORY_KEY = "$"+loa_MarketRevealHandler.class.getName()+"_storage_key";
+    private static final String MEMORY_KEY = "$"+ LoA_MarketReveal_Handler.class.getName()+"_storage_key";
 
     private IntervalUtil timer = new IntervalUtil(1f, 2f);
     private boolean hasUnrevealedMarket = true;
 
     //Instantiator
-    public loa_MarketRevealHandler() {
+    public LoA_MarketReveal_Handler() {
         Global.getSector().getListenerManager().addListener(this);
     }
 
@@ -70,7 +72,7 @@ public class loa_MarketRevealHandler implements EveryFrameScript, DiscoverEntity
             && !entity.getMarket().getId().equals(ANARGAIA_ID)
             && !revealedMarkets.contains(entity.getMarket())) {
             revealedMarkets.add(entity.getMarket());
-            Global.getSector().getIntelManager().addIntel(new loa_random_market_reveal_intel(entity.getMarket(), FACTION_ID));
+            Global.getSector().getIntelManager().addIntel(new LoA_RandomMarketReveal_Intel(entity.getMarket(), FACTION_ID));
         }
     }
 
@@ -100,7 +102,7 @@ public class loa_MarketRevealHandler implements EveryFrameScript, DiscoverEntity
                     //It is also "forgotten" due to moving around, so revealing it once isn't enough
                     if (FACTION_ID.equals(Misc.getCommissionFactionId()) || faction.isAtWorst(Factions.PLAYER, REQUIRED_REP_FOR_ANARGAIA)) {
                         if (anargaiaIntel == null) {
-                            anargaiaIntel = new loa_anargaia_reveal_intel(market, FACTION_ID);
+                            anargaiaIntel = new LoA_Anargaia_Reveal_Intel(market, FACTION_ID);
                             Global.getSector().getIntelManager().addIntel(anargaiaIntel);
                         }
                     } else {
@@ -114,7 +116,7 @@ public class loa_MarketRevealHandler implements EveryFrameScript, DiscoverEntity
                     if (FACTION_ID.equals(Misc.getCommissionFactionId())
                         || faction.isAtWorst(Factions.PLAYER, getRequiredRelationsForReveal(market.getSize()))) {
                         revealedMarkets.add(market);
-                        Global.getSector().getIntelManager().addIntel(new loa_random_market_reveal_intel(market, FACTION_ID));
+                        Global.getSector().getIntelManager().addIntel(new LoA_RandomMarketReveal_Intel(market, FACTION_ID));
                     }
                 }
             }
@@ -144,8 +146,8 @@ public class loa_MarketRevealHandler implements EveryFrameScript, DiscoverEntity
     //      Also returns the market that was revealed, or null if none was revealed for some reason
     public static MarketAPI revealRandomMarket(int marketSize, @Nullable TextPanelAPI dialogueTextToPrintIn) {
         Object obj = Global.getSector().getMemoryWithoutUpdate().get(MEMORY_KEY);
-        if (obj instanceof loa_MarketRevealHandler) {
-            loa_MarketRevealHandler handler = (loa_MarketRevealHandler) obj;
+        if (obj instanceof LoA_MarketReveal_Handler) {
+            LoA_MarketReveal_Handler handler = (LoA_MarketReveal_Handler) obj;
             FactionAPI faction = Global.getSector().getFaction(FACTION_ID);
             WeightedRandomPicker<MarketAPI> picker = new WeightedRandomPicker<>();
             int closestMarketSize = -2;
@@ -170,7 +172,7 @@ public class loa_MarketRevealHandler implements EveryFrameScript, DiscoverEntity
             } else {
                 MarketAPI marketToReveal = picker.pick();
                 handler.revealedMarkets.add(marketToReveal);
-                loa_random_market_reveal_intel intel = new loa_random_market_reveal_intel(marketToReveal, FACTION_ID);
+                LoA_RandomMarketReveal_Intel intel = new LoA_RandomMarketReveal_Intel(marketToReveal, FACTION_ID);
                 if (dialogueTextToPrintIn != null) {
                     Global.getSector().getIntelManager().addIntel(intel, false, dialogueTextToPrintIn);
                 } else {
@@ -187,8 +189,8 @@ public class loa_MarketRevealHandler implements EveryFrameScript, DiscoverEntity
     //Checks if there are any markets available to reveal: mostly used to determine whether our random event spawns or not
     public static boolean canRevealAMarket() {
         Object obj = Global.getSector().getMemoryWithoutUpdate().get(MEMORY_KEY);
-        if (obj instanceof loa_MarketRevealHandler) {
-            return ((loa_MarketRevealHandler) obj).hasUnrevealedMarket;
+        if (obj instanceof LoA_MarketReveal_Handler) {
+            return ((LoA_MarketReveal_Handler) obj).hasUnrevealedMarket;
         } else {
             //Safety check if we haven't been initialized yet
             return false;

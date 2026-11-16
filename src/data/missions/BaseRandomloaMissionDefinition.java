@@ -22,7 +22,7 @@ import com.fs.starfarer.api.plugins.AutofitPlugin;
 import com.fs.starfarer.api.plugins.impl.CoreAutofitPlugin;
 import com.fs.starfarer.api.util.Misc;
 import data.missions.loaMissionStationDefs.AvailableStation;
-import data.scripts.campaign.loa_PersistentUnlocker;
+import data.scripts.campaign.listeners.LoA_PersistentUnlocker_Listener;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
@@ -701,11 +701,11 @@ public class BaseRandomloaMissionDefinition implements MissionDefinitionPlugin
         acceptableFactions.add(Global.getSector().getFaction(Factions.PIRATES));
         acceptableFactions.add(Global.getSector().getFaction(Factions.TRITACHYON));
 
-        if (testMode || loa_PersistentUnlocker.knowDerelicts)
+        if (testMode || LoA_PersistentUnlocker_Listener.knowDerelicts)
         {
             acceptableFactions.add(Global.getSector().getFaction(Factions.DERELICT));
         }
-        if (testMode || loa_PersistentUnlocker.knowRemnants)
+        if (testMode || LoA_PersistentUnlocker_Listener.knowRemnants)
         {
             acceptableFactions.add(Global.getSector().getFaction(Factions.REMNANTS));
         }

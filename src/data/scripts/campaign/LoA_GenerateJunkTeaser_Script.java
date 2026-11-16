@@ -23,8 +23,8 @@ import java.util.*;
 /**
  * Script to generate a whole bunch of teaser ships in random orbits throughout the sector
  */
-public class loa_generatejunkteaserscript {
-    public static final Logger LOGGER = Global.getLogger(loa_generatejunkteaserscript.class);
+public class LoA_GenerateJunkTeaser_Script {
+    public static final Logger LOGGER = Global.getLogger(LoA_GenerateJunkTeaser_Script.class);
     // --- Settings --- //
 
     //List of teaser ships to spawn and their count

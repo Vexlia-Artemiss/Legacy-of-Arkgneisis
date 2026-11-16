@@ -1,4 +1,4 @@
-package data.scripts.campaign;
+package data.scripts.campaign.intel;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.FactionAPI;
@@ -16,12 +16,12 @@ import java.util.Set;
  * A small intel script for pointing out a market on the map. Specifically designed for Anargaia
  * @author Nicke535
  */
-public class loa_anargaia_reveal_intel extends BaseIntelPlugin {
+public class LoA_Anargaia_Reveal_Intel extends BaseIntelPlugin {
     //In-script variables
     private MarketAPI target;
     private String intendedFaction;
 
-    public loa_anargaia_reveal_intel(MarketAPI target, String intendedFaction) {
+    public LoA_Anargaia_Reveal_Intel(MarketAPI target, String intendedFaction) {
         this.target = target;
         this.intendedFaction = intendedFaction;
     }

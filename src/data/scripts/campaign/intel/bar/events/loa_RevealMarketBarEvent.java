@@ -10,7 +10,7 @@ import com.fs.starfarer.api.impl.campaign.intel.bar.events.BarEventManager;
 import com.fs.starfarer.api.impl.campaign.intel.bar.events.BaseBarEventWithPerson;
 import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
-import data.scripts.campaign.loa_MarketRevealHandler;
+import data.scripts.campaign.LoA_MarketReveal_Handler;
 import org.lazywizard.lazylib.MathUtils;
 
 import java.awt.*;
@@ -184,7 +184,7 @@ public class loa_RevealMarketBarEvent extends BaseBarEventWithPerson {
                 text.setFontInsignia();
 
                 if (gotInfo) {
-                    loa_MarketRevealHandler.revealRandomMarket(MathUtils.getRandomNumberInRange(3, 5), dialog.getTextPanel());
+                    LoA_MarketReveal_Handler.revealRandomMarket(MathUtils.getRandomNumberInRange(3, 5), dialog.getTextPanel());
                 }
 
                 BarEventManager.getInstance().notifyWasInteractedWith(this);
@@ -217,10 +217,10 @@ public class loa_RevealMarketBarEvent extends BaseBarEventWithPerson {
                     Global.getSector().getPlayerFleet().getCargo().getCredits().add(-1 * BRIBE_PRICE);
                     text.setFontInsignia();
 
-                    loa_MarketRevealHandler.revealRandomMarket(6, dialog.getTextPanel());
-                    loa_MarketRevealHandler.revealRandomMarket(MathUtils.getRandomNumberInRange(3, 5), dialog.getTextPanel());
+                    LoA_MarketReveal_Handler.revealRandomMarket(6, dialog.getTextPanel());
+                    LoA_MarketReveal_Handler.revealRandomMarket(MathUtils.getRandomNumberInRange(3, 5), dialog.getTextPanel());
                     if (Math.random() < BONUS_BRIBERY_REVEAL_CHANCE) {
-                        loa_MarketRevealHandler.revealRandomMarket(MathUtils.getRandomNumberInRange(3, 5), dialog.getTextPanel());
+                        LoA_MarketReveal_Handler.revealRandomMarket(MathUtils.getRandomNumberInRange(3, 5), dialog.getTextPanel());
                     }
 
                     options.addOption("'Pleasure doing business with you'", OptionId.LEAVE);
@@ -237,7 +237,7 @@ public class loa_RevealMarketBarEvent extends BaseBarEventWithPerson {
     public boolean shouldShowAtMarket(MarketAPI market) {
         if (!super.shouldShowAtMarket(market)) {return false;}
 
-        return loa_MarketRevealHandler.canRevealAMarket(); //We don't want to have the event if the player knows of every single market
+        return LoA_MarketReveal_Handler.canRevealAMarket(); //We don't want to have the event if the player knows of every single market
     }
 
     @Override

@@ -1,4 +1,4 @@
-package data.scripts.campaign.econ;
+package data.scripts.campaign.econ.conditions;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.impl.campaign.econ.BaseMarketConditionPlugin;

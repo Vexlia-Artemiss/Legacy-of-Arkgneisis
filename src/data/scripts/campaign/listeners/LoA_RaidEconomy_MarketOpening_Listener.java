@@ -1,20 +1,21 @@
-package data.scripts.campaign;
+package data.scripts.campaign.listeners;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.BaseCampaignEventListener;
 import com.fs.starfarer.api.campaign.econ.MarketAPI;
+import data.scripts.campaign.econ.conditions.LoA_RaidEconomy;
 import org.apache.log4j.Logger;
 
-public class loa_raid_economy_market_opening_listener extends BaseCampaignEventListener {
+public class LoA_RaidEconomy_MarketOpening_Listener extends BaseCampaignEventListener {
     //A debug logger to more easily track what the script is doing
-    private static Logger log = Global.getLogger(loa_raid_economy_market_opening_listener.class);
+    private static Logger log = Global.getLogger(LoA_RaidEconomy_MarketOpening_Listener.class);
 
-    MarketAPI ourMarket;
-    loa_raid_economy ourCondition;
+    public MarketAPI ourMarket;
+    public LoA_RaidEconomy ourCondition;
 
     private boolean hasAddedContentThisMonth = false;
 
-    public loa_raid_economy_market_opening_listener(MarketAPI market, loa_raid_economy condition) {
+    public LoA_RaidEconomy_MarketOpening_Listener(MarketAPI market, LoA_RaidEconomy condition) {
         super(true);
         ourMarket = market;
         ourCondition = condition;

@@ -35,17 +35,17 @@ import data.scripts.campaign.anarakaadIntroduction.LoA_ColonialFirstContactScrip
 import data.scripts.campaign.colonial.LoA_ColonialXenoDerelict;
 import data.scripts.campaign.colonial.LoA_ColonialDevelopmentTracker;
 import data.scripts.campaign.colonial.LoA_ColonialXenoFleet;
+import data.scripts.campaign.econ.conditions.LoA_RaidEconomy;
 import data.scripts.campaign.intel.bar.events.ChampionBarEventCreator;
 import data.scripts.campaign.intel.bar.events.loa_RevealMarketBarEventCreator;
+import data.scripts.campaign.listeners.LoA_PersistentUnlocker_Listener;
+import data.scripts.campaign.managers.LoA_CloseAirSupport_Manager;
 import data.world.anarakaad.LoA_AnarakaadConstellation;
 import data.world.anarakaad.LoA_AnarakaadConstellation.LoA_SystemLoc;
 import data.world.anarakaad.LoA_AnarsalnSystem;
 import data.world.anarakaad.LoA_AytanseggSystem;
 import data.world.anarakaad.LoA_GatewaySystem;
 import data.world.anarakaad.LoA_ModrakkaSystem;
-import data.world.al_magec;
-import data.world.al_mayasura;
-import data.world.al_yma;
 import data.world.anarakaad.LoA_AnarakaadFactionsRelations;
 import data.world.anarakaad.LoA_Anargaia;
 import org.dark.shaders.light.LightData;
@@ -113,7 +113,7 @@ public class LoA_ModPlugin extends BaseModPlugin
         }
 
         try {
-            loa_raid_economy.setupBlackAndWhitelist();
+            LoA_RaidEconomy.setupBlackAndWhitelist();
         } catch (JSONException e) {
             throw new RuntimeException(e);
         }
@@ -163,7 +163,7 @@ public class LoA_ModPlugin extends BaseModPlugin
     //We want to do this slightly after normal new game, to be sure all systems have had time to update their tags and such
     @Override
     public void onNewGameAfterTimePass() {
-        loa_generatejunkteaserscript.spawnJunkTeasers(Global.getSector());
+        LoA_GenerateJunkTeaser_Script.spawnJunkTeasers(Global.getSector());
     }
 
     //To give Anargaia the correct administrator, it has to be added after economy startup, it seems
@@ -192,7 +192,7 @@ public class LoA_ModPlugin extends BaseModPlugin
     public void onGameLoad(boolean newGame) {
         SectorAPI sector = Global.getSector();
 
-        sector.addTransientListener(new loa_PersistentUnlocker());
+        sector.addTransientListener(new LoA_PersistentUnlocker_Listener());
         addBarEvents();
 
         //On game load, we also remove all orbital junk in Anargaia: kessler syndrome begone!
@@ -204,7 +204,7 @@ public class LoA_ModPlugin extends BaseModPlugin
         }
 
         //Also, add a transient script to handle our Close Air Support fighters
-        sector.addTransientScript(new loa_closeairsupportmanager());
+        sector.addTransientScript(new LoA_CloseAirSupport_Manager());
 
         // For Xeno Work Environment hullmod
         sector.addTransientScript(new LoA_ColonialXenoFleet());
@@ -253,9 +253,9 @@ public class LoA_ModPlugin extends BaseModPlugin
     private static void initAnarakis()
     {
         //Always add in our scripts
-        Global.getSector().addScript(new loa_champblueprintscript());
-        Global.getSector().addScript(new loa_campaign_relations_plugin());
-        Global.getSector().addScript(new loa_adjust_markets_plugin());
+        Global.getSector().addScript(new LoA_ChampBlueprint_Script());
+        Global.getSector().addScript(new LoA_Campaign_Relations_Script());
+        Global.getSector().addScript(new LoA_Adjust_Markets_Script());
 
         // Is this a standard game, or Nexerelin *not* Corvus mode?
         boolean hasNexerelin = Global.getSettings().getModManager().isModEnabled("nexerelin");
@@ -272,8 +272,8 @@ public class LoA_ModPlugin extends BaseModPlugin
 
         //Also add in our special station generation and the Capitol
         MarketAPI anarGaia = new LoA_Anargaia().generate(Global.getSector());
-        Global.getSector().addScript(new loa_spawnRandomMarketsPlugin(anarGaia));
-        Global.getSector().addScript(new loa_MarketRevealHandler());
+        Global.getSector().addScript(new LoA_SpawnRandomMarkets_Script(anarGaia));
+        Global.getSector().addScript(new LoA_MarketReveal_Handler());
     }
 
     public static void setSectorAge(StarAge sectorAge) {

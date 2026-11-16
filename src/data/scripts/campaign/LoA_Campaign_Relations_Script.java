@@ -10,6 +10,7 @@ import com.fs.starfarer.api.campaign.econ.MarketAPI;
 import com.fs.starfarer.api.impl.campaign.ids.Factions;
 import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
+import data.scripts.campaign.intel.LoA_Campaign_Relations_Intel;
 import org.jetbrains.annotations.NotNull;
 import org.lazywizard.lazylib.MathUtils;
 import data.scripts.LoA_ModPlugin;
@@ -20,7 +21,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class loa_campaign_relations_plugin implements EveryFrameScript {
+public class LoA_Campaign_Relations_Script implements EveryFrameScript {
 
     //The ID for the faction that gets their relations adjusted (sorry, couldn't remember your faction ID off the top of my head)
     private static final String MAIN_FACTION = "al_ars";
@@ -232,7 +233,7 @@ public class loa_campaign_relations_plugin implements EveryFrameScript {
         anarkasisFaction.setRelationship(factionForRaid.getId(), RepLevel.HOSTILE);
 
         //Create our Intel to the intel screen
-        loa_campaign_relations_intel intel = new loa_campaign_relations_intel(factionForRaid, factionThatHiredRaid);
+        LoA_Campaign_Relations_Intel intel = new LoA_Campaign_Relations_Intel(factionForRaid, factionThatHiredRaid);
         if (!intel.isDone()) {
             Global.getSector().getIntelManager().addIntel(intel, false);
             Global.getSector().addScript(intel);
@@ -322,11 +323,11 @@ public class loa_campaign_relations_plugin implements EveryFrameScript {
 
     //Class for storing raid information compactly
     private class CustomRaidDataPacket {
-        private loa_campaign_relations_intel intel;
+        private LoA_Campaign_Relations_Intel intel;
         private float repLevelBefore;
         private float raidDurationLeft;
 
-        CustomRaidDataPacket (loa_campaign_relations_intel intel, float repLevelBefore, float raidDurationLeft) {
+        CustomRaidDataPacket (LoA_Campaign_Relations_Intel intel, float repLevelBefore, float raidDurationLeft) {
             this.intel = intel;
             this.repLevelBefore = repLevelBefore;
             this.raidDurationLeft = raidDurationLeft;
