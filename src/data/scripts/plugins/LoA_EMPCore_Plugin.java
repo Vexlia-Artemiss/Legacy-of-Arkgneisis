@@ -19,7 +19,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class al_empcore_plugin extends BaseEveryFrameCombatPlugin {
+public class LoA_EMPCore_Plugin extends BaseEveryFrameCombatPlugin {
     //------------------------------------CHANGE THESE VARIABLES FOR BALANCE/VISUALS------------------------------------
     //The maximum amount of lightning bolts any individual target can recieve (this can be set on a hullsize basis)
     private final static Map<HullSize, Integer> MAX_BOLTS_PER_TARGET = new HashMap<HullSize, Integer>();
@@ -134,13 +134,13 @@ public class al_empcore_plugin extends BaseEveryFrameCombatPlugin {
     //Function for adding a new projectile to be tracked
     public static void startTrackingProjectile (DamagingProjectileAPI proj, ShipAPI target, float topSpeed) {
         //Only run if we have a stored plugin in our engine
-        if (Global.getCombatEngine().getCustomData().get("al_empcore_plugin") instanceof al_empcore_plugin) {
+        if (Global.getCombatEngine().getCustomData().get("loa_empcore_plugin") instanceof LoA_EMPCore_Plugin) {
             //Creates a data storage for later use
             DataStorage data = new DataStorage(target, -1f, topSpeed);
 
             //Add the projectile so it's tracked properly (don't add it if we have already added it)
-            if (!((al_empcore_plugin) Global.getCombatEngine().getCustomData().get("al_empcore_plugin")).projectiles.containsKey(proj)) {
-                ((al_empcore_plugin)Global.getCombatEngine().getCustomData().get("al_empcore_plugin")).projectiles.put(proj, data);
+            if (!((LoA_EMPCore_Plugin) Global.getCombatEngine().getCustomData().get("loa_empcore_plugin")).projectiles.containsKey(proj)) {
+                ((LoA_EMPCore_Plugin)Global.getCombatEngine().getCustomData().get("loa_empcore_plugin")).projectiles.put(proj, data);
             }
         }
     }
@@ -152,7 +152,7 @@ public class al_empcore_plugin extends BaseEveryFrameCombatPlugin {
         projectiles.clear();
 
         //Puts the plugin in the right spot in our combat engine, this is necessary so we don't use static variable saving unnecessarily
-        engine.getCustomData().put("al_empcore_plugin", this);
+        engine.getCustomData().put("loa_empcore_plugin", this);
     }
 
     //Main advance loop

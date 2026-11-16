@@ -20,20 +20,20 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class loa_hyperspace_tracker_large extends BaseEveryFrameCombatPlugin {
+public class LoA_HyperspaceTracker extends BaseEveryFrameCombatPlugin {
 
     //-------------------------Settings for hole explosions, lightning bolts and/or charge-up---------------------------
     //Size of the AoE damage area
-    private static final float DAMAGE_RADIUS = 45f;
+    private static final float DAMAGE_RADIUS = 25f;
 
     //The color of any decorative lightning bolts
     private static final Color LIGHTNING_COLOR = new Color (100f/255f, 255f/255f, 255f/255f, 255f/255f);
 
     //How far away from the explosion a decorative lightning bolt can spawn
-    private static final float MAX_LIGHTNING_RANGE = 125f;
+    private static final float MAX_LIGHTNING_RANGE = 50f;
 
     //How close to the explosion a decorative lightning bolt can spawn
-    private static final float MIN_LIGHTNING_RANGE = 40f;
+    private static final float MIN_LIGHTNING_RANGE = 25f;
 
     //The color of the charge-up effect
     private static final Color CHARGE_UP_COLOR = new Color (100f/255f, 50f/255f, 255f/255f, 255f/255f);
@@ -44,36 +44,33 @@ public class loa_hyperspace_tracker_large extends BaseEveryFrameCombatPlugin {
     //The color of the first "overlay" hit particle
     private static final Color HIT_COLOR_1 = new Color (100f/255f, 0f/255f, 255f/255f, 255f/255f);
 //    //The color of the second "overlay" hit particle
-    private static final Color HIT_COLOR_2 = new Color (255f/255f, 255f/255f, 255f/255f, 255f/255f);
-    private static final Color HIT_COLOR_3 = new Color (255f/255f, 255f/255f, 255f/255f, 255f/255f);
+//    private static final Color HIT_COLOR_2 = new Color (110f/255f, 0f/255f, 250f/255f, 255f/255f);
 //
     //The size of the first "overlay" hit particle
-    private static final float HIT_SIZE_1 = 150f;
+    private static final float HIT_SIZE_1 = 75f;
 //    //The size of the second "overlay" hit particle
-    private static final float HIT_SIZE_2 = 150f;
-    private static final float HIT_SIZE_3 = 75f;
+//    private static final float HIT_SIZE_2 = 100f;
 //
     //The duration of the first "overlay" hit particle
     private static final float HIT_DURATION_1 = 0.5f;
 //    //The duration of the second "overlay" hit particle
-    private static final float HIT_DURATION_2 = 0.2f;
-    private static final float HIT_DURATION_3 = 0.1f;
+//    private static final float HIT_DURATION_2 = 0.4f;
 
     //The sound the hole makes upon exploding
-    private static final String SOUND_EFFECT = "loa_warprift_explode_large";
+    private static final String SOUND_EFFECT = "loa_warprift_explode";
 
     //--------------Explosion visuals use maps; each extra entry means an additional explosion particle is layered on-top of the other ones. All maps must have equal amount of entries----------------
     //How big the explosions are initially
     private static final Map<Integer, Vector2f> EXPLOSION_SIZES_START = new HashMap<Integer, Vector2f>();
     static {
-        EXPLOSION_SIZES_START.put(1, new Vector2f(30f, 30f));
-        EXPLOSION_SIZES_START.put(2, new Vector2f(30f, 30f));
+        EXPLOSION_SIZES_START.put(1, new Vector2f(25f, 25f));
+        EXPLOSION_SIZES_START.put(2, new Vector2f(25f, 25f));
     }
     //How much the explosions grows in size
     private static final Map<Integer, Vector2f> EXPLOSION_SIZES_GROWTH = new HashMap<Integer, Vector2f>();
     static {
-        EXPLOSION_SIZES_GROWTH.put(1, new Vector2f(650f, 650f));
-        EXPLOSION_SIZES_GROWTH.put(2, new Vector2f(650f, 650f));
+        EXPLOSION_SIZES_GROWTH.put(1, new Vector2f(450f, 450f));
+        EXPLOSION_SIZES_GROWTH.put(2, new Vector2f(450f, 450f));
     }
     //The color of each explosion
     private static final Map<Integer, Color> EXPLOSION_COLORS = new HashMap<Integer, Color>();
@@ -276,11 +273,10 @@ public class loa_hyperspace_tracker_large extends BaseEveryFrameCombatPlugin {
 
                 //Visuals; "overlay" hit particles
                 Global.getCombatEngine().addHitParticle(explosionPos, new Vector2f(0f, 0f), HIT_SIZE_1, 1f, HIT_DURATION_1, HIT_COLOR_1);
-                Global.getCombatEngine().addHitParticle(explosionPos, new Vector2f(0f, 0f), HIT_SIZE_2, 1f, HIT_DURATION_2, HIT_COLOR_2);
-                Global.getCombatEngine().addHitParticle(explosionPos, new Vector2f(0f, 0f), HIT_SIZE_3, 1f, HIT_DURATION_3, HIT_COLOR_3);
+                //Global.getCombatEngine().addHitParticle(explosionPos, new Vector2f(0f, 0f), HIT_SIZE_2, 1f, HIT_DURATION_2, HIT_COLOR_2);
 
                 //Visuals: random EMP arcs
-                for (int i = MathUtils.getRandomNumberInRange(1, 3); i > 0; i--) {
+                for (int i = MathUtils.getRandomNumberInRange(1, 1); i > 0; i--) {
                     //Picks a random nearby point
                     Vector2f targetPoint = MathUtils.getPointOnCircumference(explosionPos, MathUtils.getRandomNumberInRange(MIN_LIGHTNING_RANGE, MAX_LIGHTNING_RANGE), MathUtils.getRandomNumberInRange(0f, 360f));
 

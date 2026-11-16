@@ -13,7 +13,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class loa_warpshotparticles extends BaseEveryFrameCombatPlugin {
+public class LoA_WarpShotParticles extends BaseEveryFrameCombatPlugin {
     //--------------------------------------THESE ARE ALL MAPS FOR DIFFERENT VISUAL STATS FOR THE PARTICLES: THEIR NAMES ARE FAIRLY SELF-EXPLANATORY---------------------------------------------------
     //Valid types: SMOKE, BRIGHT, SMOOTH
     private static final Map<String, String> PARTICLE_TYPES = new HashMap<>();

@@ -15,7 +15,7 @@ import java.util.List;
  * Simple script that deploys Anargaia into battle should it somehow end up in reserves
  * @author Nicke535
  */
-public class loa_deploy_anargaia_plugin extends BaseEveryFrameCombatPlugin {
+public class LoA_Deploy_Anargaia_Plugin extends BaseEveryFrameCombatPlugin {
     @Override
     public void advance(float amount, List<InputEventAPI> events) {
         CombatEngineAPI engine = Global.getCombatEngine();

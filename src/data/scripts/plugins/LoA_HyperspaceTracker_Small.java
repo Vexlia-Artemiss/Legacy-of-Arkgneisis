@@ -20,7 +20,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class loa_hyperspace_tracker_small extends BaseEveryFrameCombatPlugin {
+public class LoA_HyperspaceTracker_Small extends BaseEveryFrameCombatPlugin {
 
     //-------------------------Settings for hole explosions, lightning bolts and/or charge-up---------------------------
     //Size of the AoE damage area

@@ -4,7 +4,7 @@ package data.scripts.weapons;
 
 import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.combat.listeners.ApplyDamageResultAPI;
-import data.scripts.plugins.al_HyperspaceShotTracker;
+import data.scripts.plugins.LoA_HyperspaceShotTracker_Plugin;
 import org.lwjgl.util.vector.Vector2f;
 
 import java.awt.*;
@@ -71,7 +71,7 @@ public class al_ephcbehavior implements OnHitEffectPlugin {
             armorValue /= 15f;
 
             //Then, we add our huperspace hole to the tracker
-            al_HyperspaceShotTracker.addHyperspaceHole(HOLE_DURATION, point, BASE_ARC_COUNT + (int)(BONUS_ARCS_FROM_ARMOR*armorValue), HOLE_COLOR,
+            LoA_HyperspaceShotTracker_Plugin.addHyperspaceHole(HOLE_DURATION, point, BASE_ARC_COUNT + (int)(BONUS_ARCS_FROM_ARMOR*armorValue), HOLE_COLOR,
                     EXPLOSION_SIZE, HOLE_COLOR,PARTICLE_SIZE,PARTICLE_DURATION,LIGHTNING_MAX_RANGE, LIGHTNING_MIN_RANGE, LIGHTNING_DAMAGE_PERCENT*projectile.getDamageAmount(),
                     LIGHTNING_EMP_PERCENT * projectile.getDamageAmount(), (ShipAPI)target);
         }

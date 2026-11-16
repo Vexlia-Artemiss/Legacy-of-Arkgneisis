@@ -30,8 +30,8 @@ import org.apache.log4j.Logger;
  * @author Thaago with some functions based on Gwyvern/Blothorn code.
  * Help and cleaning from Nick, thanks!
  */
-public class loa_awacsordermanager extends BaseEveryFrameCombatPlugin{
-    private final static Logger LOGGER = Global.getLogger(loa_awacsordermanager.class);
+public class LoA_AWACS_OrderManager_Plugin extends BaseEveryFrameCombatPlugin{
+    private final static Logger LOGGER = Global.getLogger(LoA_AWACS_OrderManager_Plugin.class);
     
     //base time interval for checking and reapplying lists and orders
     private final static float CHECK_TIME = 1.0f;

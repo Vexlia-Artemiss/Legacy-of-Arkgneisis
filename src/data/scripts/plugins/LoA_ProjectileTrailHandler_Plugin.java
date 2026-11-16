@@ -17,7 +17,7 @@ import static org.lwjgl.opengl.GL11.GL_SRC_ALPHA;
 
 import org.lwjgl.util.vector.Vector2f;
 
-public class al_ProjectileTrailHandlerPlugin extends BaseEveryFrameCombatPlugin {
+public class LoA_ProjectileTrailHandler_Plugin extends BaseEveryFrameCombatPlugin {
 
     //A map of all the trail sprites used (note that all the sprites must be under SRD_fx): ensure this one has the same keys as the other maps
     private static final Map<String, String> TRAIL_SPRITES = new HashMap<String, String>();

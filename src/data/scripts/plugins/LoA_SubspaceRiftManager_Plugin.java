@@ -17,7 +17,7 @@ import java.util.List;
  * Tracks all aspects of the LoA Subspace Rifts
  * @author Nicke535
  */
-public class loa_subspace_rift_manager extends BaseEveryFrameCombatPlugin {
+public class LoA_SubspaceRiftManager_Plugin extends BaseEveryFrameCombatPlugin {
     /* --- CONFIG START --- */
     //// --- RIFT CONFIG --- ////
     // The over- and under-color of the subspace rift "clouds"
@@ -230,10 +230,10 @@ public class loa_subspace_rift_manager extends BaseEveryFrameCombatPlugin {
     public static void spawnRift(Vector2f loc, ShipAPI source, float lifetime, float sizeMult, float damageMult) {
         //Does our instance exist? If not, do nothing
         if (Global.getCombatEngine() == null ||
-                !(Global.getCombatEngine().getCustomData().get("loa_subspace_rift_manager") instanceof loa_subspace_rift_manager)) {
+                !(Global.getCombatEngine().getCustomData().get("loa_subspace_rift_manager") instanceof LoA_SubspaceRiftManager_Plugin)) {
             return;
         }
-        loa_subspace_rift_manager inst = (loa_subspace_rift_manager)Global.getCombatEngine().getCustomData().get("loa_subspace_rift_manager");
+        LoA_SubspaceRiftManager_Plugin inst = (LoA_SubspaceRiftManager_Plugin)Global.getCombatEngine().getCustomData().get("loa_subspace_rift_manager");
 
         inst.allRifts.add(new Rift(loc, source, lifetime, sizeMult, damageMult));
     }
@@ -252,10 +252,10 @@ public class loa_subspace_rift_manager extends BaseEveryFrameCombatPlugin {
     public static void spawnLinearRift(Vector2f loc, float facing, ShipAPI source, float lifetime, float length, float sizeMult, float damageMult) {
         //Does our instance exist? If not, do nothing
         if (Global.getCombatEngine() == null ||
-            !(Global.getCombatEngine().getCustomData().get("loa_subspace_rift_manager") instanceof loa_subspace_rift_manager)) {
+            !(Global.getCombatEngine().getCustomData().get("loa_subspace_rift_manager") instanceof LoA_SubspaceRiftManager_Plugin)) {
             return;
         }
-        loa_subspace_rift_manager inst = (loa_subspace_rift_manager)Global.getCombatEngine().getCustomData().get("loa_subspace_rift_manager");
+        LoA_SubspaceRiftManager_Plugin inst = (LoA_SubspaceRiftManager_Plugin)Global.getCombatEngine().getCustomData().get("loa_subspace_rift_manager");
 
         inst.allRifts.add(new LinearRift(loc, facing, source, lifetime, length, sizeMult, damageMult));
     }
@@ -274,10 +274,10 @@ public class loa_subspace_rift_manager extends BaseEveryFrameCombatPlugin {
     public static void spawnRiftDetonation(Vector2f loc, ShipAPI source, float lifetime, float riftCount, float explosionRadius, float riftSizeMult, float damageMult) {
         //Does our instance exist? If not, do nothing
         if (Global.getCombatEngine() == null ||
-                !(Global.getCombatEngine().getCustomData().get("loa_subspace_rift_manager") instanceof loa_subspace_rift_manager)) {
+                !(Global.getCombatEngine().getCustomData().get("loa_subspace_rift_manager") instanceof LoA_SubspaceRiftManager_Plugin)) {
             return;
         }
-        loa_subspace_rift_manager inst = (loa_subspace_rift_manager)Global.getCombatEngine().getCustomData().get("loa_subspace_rift_manager");
+        LoA_SubspaceRiftManager_Plugin inst = (LoA_SubspaceRiftManager_Plugin)Global.getCombatEngine().getCustomData().get("loa_subspace_rift_manager");
 
         inst.ongoingDetonations.add(new Detonation(loc, source, lifetime, riftCount, explosionRadius, riftSizeMult, damageMult));
     }
@@ -390,7 +390,7 @@ public class loa_subspace_rift_manager extends BaseEveryFrameCombatPlugin {
                 cloudsThisFrame--;
                 Vector2f spawnLoc = MathUtils.getRandomPointInCircle(loc, BASE_CLOUD_SIZE*0.25f);
 
-                loa_subspace_rift_manager.spawnCloud(spawnLoc, sizeMult*BASE_CLOUD_SIZE*MathUtils.getRandomNumberInRange(0.9f, 1.1f),
+                LoA_SubspaceRiftManager_Plugin.spawnCloud(spawnLoc, sizeMult*BASE_CLOUD_SIZE*MathUtils.getRandomNumberInRange(0.9f, 1.1f),
                         1f, MathUtils.getRandomNumberInRange(MIN_RIFT_CLOUD_LIFETIME, MAX_RIFT_CLOUD_LIFETIME), new Vector2f(0f, 0f));
             }
 
@@ -490,7 +490,7 @@ public class loa_subspace_rift_manager extends BaseEveryFrameCombatPlugin {
                     }
                 }
 
-                loa_subspace_rift_manager.spawnCloud(spawnLoc, sizeMult*BASE_CLOUD_SIZE*MathUtils.getRandomNumberInRange(0.9f, 1.1f),
+                LoA_SubspaceRiftManager_Plugin.spawnCloud(spawnLoc, sizeMult*BASE_CLOUD_SIZE*MathUtils.getRandomNumberInRange(0.9f, 1.1f),
                         1f, MathUtils.getRandomNumberInRange(MIN_RIFT_CLOUD_LIFETIME, MAX_RIFT_CLOUD_LIFETIME), extraDispersal);
             }
 

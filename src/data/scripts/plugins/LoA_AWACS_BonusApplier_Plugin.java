@@ -11,7 +11,7 @@ import org.lazywizard.lazylib.combat.AIUtils;
 import java.util.*;
 import java.util.List;
 
-public class loa_awacs_bonus_applier_plugin extends BaseEveryFrameCombatPlugin {
+public class LoA_AWACS_BonusApplier_Plugin extends BaseEveryFrameCombatPlugin {
 
     @Override
     public void advance(float amount, List<InputEventAPI> events) {

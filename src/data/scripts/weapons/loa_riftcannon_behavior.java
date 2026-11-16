@@ -2,7 +2,7 @@ package data.scripts.weapons;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.*;
-import data.scripts.plugins.loa_hyperspace_tracker_large;
+import data.scripts.plugins.LoA_HyperspaceTracker_Large;
 import org.lazywizard.lazylib.MathUtils;
 import org.lwjgl.util.vector.Vector2f;
 
@@ -63,7 +63,7 @@ public class loa_riftcannon_behavior implements BeamEffectPlugin {
                 //Only spawn a hole if we have a damage target, and we didn't hit shields
                 if (beam.didDamageThisFrame() && beam.getDamageTarget() instanceof ShipAPI) {
                     if (beam.getDamageTarget().getShield() == null || !beam.getDamageTarget().getShield().isWithinArc(beam.getTo())) {
-                        loa_hyperspace_tracker_large.addHyperspaceHole(HYPERHOLE_EXPLOSION_DELAY, beam.getTo(), DAMAGE_MULT*beam.getDamage().computeDamageDealt(1f), (ShipAPI)beam.getDamageTarget());
+                        LoA_HyperspaceTracker_Large.addHyperspaceHole(HYPERHOLE_EXPLOSION_DELAY, beam.getTo(), DAMAGE_MULT*beam.getDamage().computeDamageDealt(1f), (ShipAPI)beam.getDamageTarget());
                         counter = MathUtils.getRandomNumberInRange(MIN_EXPLOSION_DELAY, MAX_EXPLOSION_DELAY);
                     }
                 }
@@ -74,7 +74,7 @@ public class loa_riftcannon_behavior implements BeamEffectPlugin {
                 //Only spawn a hole if we have a damage target, and we didn't hit shields
                 if (beam.didDamageThisFrame() && beam.getDamageTarget() instanceof ShipAPI) {
                     if (beam.getDamageTarget().getShield() == null || !beam.getDamageTarget().getShield().isWithinArc(beam.getTo())) {
-                        loa_hyperspace_tracker_large.addHyperspaceHole(HYPERHOLE_EXPLOSION_DELAY, beam.getTo(), DAMAGE_MULT*beam.getDamage().computeDamageDealt(1f), (ShipAPI)beam.getDamageTarget());
+                        LoA_HyperspaceTracker_Large.addHyperspaceHole(HYPERHOLE_EXPLOSION_DELAY, beam.getTo(), DAMAGE_MULT*beam.getDamage().computeDamageDealt(1f), (ShipAPI)beam.getDamageTarget());
                         counter = MathUtils.getRandomNumberInRange(MIN_EXPLOSION_DELAY, MAX_EXPLOSION_DELAY);
                     }
                 }

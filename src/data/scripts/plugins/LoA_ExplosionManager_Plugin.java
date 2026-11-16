@@ -23,8 +23,8 @@ import java.util.List;
  * Handles special explosion behaviour for Loa-Hightech ships
  * @author Nicke535
  */
-public class loa_explosion_manager_plugin extends BaseEveryFrameCombatPlugin{
-    private final static Logger LOGGER = Global.getLogger(loa_explosion_manager_plugin.class);
+public class LoA_ExplosionManager_Plugin extends BaseEveryFrameCombatPlugin{
+    private final static Logger LOGGER = Global.getLogger(LoA_ExplosionManager_Plugin.class);
 
     // --- Premature/harmless explosion settings --- //
 

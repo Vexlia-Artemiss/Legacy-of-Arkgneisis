@@ -5,7 +5,7 @@ package data.scripts.weapons;
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.combat.listeners.ApplyDamageResultAPI;
-import data.scripts.plugins.loa_hyperspace_tracker_small;
+import data.scripts.plugins.LoA_HyperspaceTracker_Small;
 import org.lwjgl.util.vector.Vector2f;
 
 public class loa_hypercannon_onhit implements OnHitEffectPlugin {
@@ -29,7 +29,7 @@ public class loa_hypercannon_onhit implements OnHitEffectPlugin {
             Global.getSoundPlayer().playSound(SOUND_EFFECT, 1f, 1f, point, ship.getVelocity());
 
             //Otherwise, we add our hyperspace hole to the tracker with damage
-            loa_hyperspace_tracker_small.addHyperspaceHole(HOLE_DURATION, point, projectile.getDamageAmount() * DAMAGE_MULT, (ShipAPI)target);
+            LoA_HyperspaceTracker_Small.addHyperspaceHole(HOLE_DURATION, point, projectile.getDamageAmount() * DAMAGE_MULT, (ShipAPI)target);
         }
     }
 }

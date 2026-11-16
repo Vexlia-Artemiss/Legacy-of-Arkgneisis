@@ -206,7 +206,7 @@ public class loa_awacs extends BaseShipSystemScript {
             pingRenderData = null;
         }
 
-        //Give ourselves a tracker stat telling our plugin (loa_awacs_bonus_applier_plugin) what level we've reached
+        //Give ourselves a tracker stat telling our plugin (LoA_AWACS_BonusApplier_Plugin) what level we've reached
         ship.getMutableStats().getDynamic().getStat(TRACKER_STAT_ID + "_1").modifyFlat(id, 500f);
         if (highestStageReached >= 2) {
             ship.getMutableStats().getDynamic().getStat(TRACKER_STAT_ID + "_2").modifyFlat(id, 500f);

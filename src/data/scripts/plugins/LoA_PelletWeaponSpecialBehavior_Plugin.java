@@ -12,7 +12,7 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 
-public class al_PelletWeaponSpecialBehavior extends BaseEveryFrameCombatPlugin
+public class LoA_PelletWeaponSpecialBehavior_Plugin extends BaseEveryFrameCombatPlugin
 {
     // Dummy projectile ID -> String array of weapon IDs that fire actual projectiles
     private static final Map DUMMY_PROJS = new HashMap();

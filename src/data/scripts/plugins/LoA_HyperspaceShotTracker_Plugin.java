@@ -17,7 +17,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class al_HyperspaceShotTracker extends BaseEveryFrameCombatPlugin {
+public class LoA_HyperspaceShotTracker_Plugin extends BaseEveryFrameCombatPlugin {
 
     //HYPERHOLES and SHIPS are the core of the script, storing all holes' different attributes and which ship each hole belongs to
     //A HYPERHOLES Map, when added, contains:

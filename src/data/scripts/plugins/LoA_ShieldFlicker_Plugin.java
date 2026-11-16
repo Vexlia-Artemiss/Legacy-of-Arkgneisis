@@ -13,7 +13,7 @@ import java.awt.*;
 import java.util.ArrayList;
 import java.util.List;
 
-public class loa_shield_flicker_plugin extends BaseEveryFrameCombatPlugin {
+public class LoA_ShieldFlicker_Plugin extends BaseEveryFrameCombatPlugin {
     //What prefixes can our ships start with to get the shield-flicker effect?
     private static final List<String> VALID_PREFIXES = new ArrayList<>();
     static {

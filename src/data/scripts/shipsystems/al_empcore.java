@@ -5,7 +5,7 @@ import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.impl.combat.BaseShipSystemScript;
 import com.fs.starfarer.api.loading.WeaponSlotAPI;
-import data.scripts.plugins.al_empcore_plugin;
+import data.scripts.plugins.LoA_EMPCore_Plugin;
 import org.lazywizard.lazylib.MathUtils;
 import org.lazywizard.lazylib.combat.entities.SimpleEntity;
 import com.fs.starfarer.api.util.Misc;
@@ -166,7 +166,7 @@ public class al_empcore extends BaseShipSystemScript {
 
                 //Spawns a projectile at said point, and adds it to our plugin
                 DamagingProjectileAPI newProj = (DamagingProjectileAPI)Global.getCombatEngine().spawnProjectile(ship, null, weaponID, spawnPoint, target.getFacing(), target.getVelocity());
-                al_empcore_plugin.startTrackingProjectile(newProj, target, target.getMutableStats().getMaxSpeed().getModifiedValue()*PROJ_SPEED_PERCENTAGES.get(target.getHullSize()));
+                LoA_EMPCore_Plugin.startTrackingProjectile(newProj, target, target.getMutableStats().getMaxSpeed().getModifiedValue()*PROJ_SPEED_PERCENTAGES.get(target.getHullSize()));
 
                 //Stores the projectile, so we know if it disappears
                 proj = newProj;

@@ -4,7 +4,7 @@ import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.input.InputEventAPI;
 import com.fs.starfarer.api.util.Misc;
-import data.scripts.plugins.loa_subspace_rift_manager;
+import data.scripts.plugins.LoA_SubspaceRiftManager_Plugin;
 import org.lazywizard.lazylib.CollisionUtils;
 import org.lazywizard.lazylib.MathUtils;
 import org.lazywizard.lazylib.VectorUtils;
@@ -131,7 +131,7 @@ public class loa_subspace_slug_onfireeffect implements OnFireEffectPlugin {
             while (distanceForSpawning > SPAWN_DISTANCE_INTERVAL * Math.random()) {
                 Vector2f spawnLoc = Misc.interpolateVector(lastFramePos, new Vector2f(proj.getLocation()), (float)Math.random());
                 float spawnDirection = VectorUtils.getAngle(lastFramePos, new Vector2f(proj.getLocation()));
-                loa_subspace_rift_manager.spawnLinearRift(spawnLoc, spawnDirection, proj.getSource(), TRAIL_LIFETIME,
+                LoA_SubspaceRiftManager_Plugin.spawnLinearRift(spawnLoc, spawnDirection, proj.getSource(), TRAIL_LIFETIME,
                         TRAIL_LENGTH_PER_PIECE, TRAILS_RIFT_SIZE_MULT*fadeMult, TRAILS_RIFT_DAMAGE_MULT*fadeMult);
                 distanceForSpawning -= SPAWN_DISTANCE_INTERVAL;
             }
@@ -305,7 +305,7 @@ public class loa_subspace_slug_onfireeffect implements OnFireEffectPlugin {
 
                     // The shield is hit, so we break immediately and start to trigger a subspace rift detonation
                     hitShield(this, entity, speed, amount);
-                    loa_subspace_rift_manager.spawnRiftDetonation(new Vector2f(proj.getLocation()), null, DETONATION_LIFETIME,
+                    LoA_SubspaceRiftManager_Plugin.spawnRiftDetonation(new Vector2f(proj.getLocation()), null, DETONATION_LIFETIME,
                             DETONATION_RIFT_COUNT, DETONATION_RADIUS, DETONATION_SIZE_MULT, DETONATION_DAMAGE_MULT);
                     endPiercingShot();
                     return;

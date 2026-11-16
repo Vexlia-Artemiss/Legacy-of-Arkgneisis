@@ -1,5 +1,4 @@
-//By Nicke535, causes a set list of projectiles to act as "EMP flak", detonating at a certain range from missiles and ships while firing an EMP arc at them
-//Any projectile which exists in all "stat maps" will have this behaviour enabled
+
 package data.scripts.plugins;
 
 import com.fs.starfarer.api.Global;
@@ -18,7 +17,9 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class loa_zapflakplugin extends BaseEveryFrameCombatPlugin {
+// By Nicke535, causes a set list of projectiles to act as "EMP flak", detonating at a certain range from missiles and ships while firing an EMP arc at them
+// Any projectile which exists in all "stat maps" will have this behaviour enabled
+public class LoA_ZapFlak_Plugin extends BaseEveryFrameCombatPlugin {
 
     /*
         All these maps correspond to different stats that can be modified

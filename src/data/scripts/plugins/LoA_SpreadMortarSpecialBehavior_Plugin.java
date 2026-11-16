@@ -10,7 +10,7 @@ import java.util.Set;
 import org.lazywizard.lazylib.MathUtils;
 import org.lwjgl.util.vector.Vector2f;
 
-public class al_SpreadMortarSpecialBehavior extends BaseEveryFrameCombatPlugin {
+public class LoA_SpreadMortarSpecialBehavior_Plugin extends BaseEveryFrameCombatPlugin {
 
     private static final Set<String> CHEMOSPRAY_ID = new HashSet<>(2);
 
