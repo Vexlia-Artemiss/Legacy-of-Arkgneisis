@@ -75,7 +75,8 @@ Increases the cooldown after deactivating phase by %s.",,graphics/arkleg/hullmod
 ,,,,,,,,,,,,,,,,,,
 Xeno Work Environment,loa_xenoEnviro,,,,dmod,,,,TRUE,,0,0,0,0,data.hullmods.LoA_XenoEnvironment,"This hull is configured for arkarans. Everything is a little off for humans. Minimum crew required is increased to maximum or %s of minimum, whichever is lower.",,graphics/hullmods/degraded_life_support.png
 ,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,
+Restore Hull,loa_restore_hull,,,,,,,,TRUE,,0,0,0,0,data.hullmods.loa_restore_hull,"You shouldn't see this in game.
+Hidden hullmod to perform now removed restore functionality. Make sure ship has basehull to restore to.",,graphics/hullmods/generic_mod.png
 ,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,

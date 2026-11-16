@@ -34,7 +34,7 @@ public class ChampionAddShip extends BaseCommandPlugin
 
         FleetMemberAPI member = Global.getFactory().createFleetMember(FleetMemberType.SHIP, "loaht_champion1_d_wreck");
         playerFleet.getFleetData().addFleetMember(member);
-        DModManager.addDMods(member, true, 7, random);
+        //DModManager.addDMods(member, true, 7, random);
         AddRemoveCommodity.addFleetMemberGainText(member, dialog.getTextPanel());
         for (int i = 0; i < 12; i++) {
             member.getStatus().applyDamage(1000000f);

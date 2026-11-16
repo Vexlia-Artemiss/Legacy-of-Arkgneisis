@@ -2,7 +2,7 @@
 	"baseHullId":"loaht_champion1",
 	"skinHullId":"loaht_champion1_d",
 	"hullName":"Lancer (D)",
-	"restoreToBaseHull":true,
+	#"restoreToBaseHull":true, #bugged
 	"fleetPoints":9,
 	"ordnancePoints":115,
 	"systemId":"flarelauncher",
@@ -15,7 +15,8 @@
 	"removeEngineSlots":[1, 3], 			# indices, as engine slots have no id in the .ship file
 	"removeBuiltInMods":["loa_spatiallensing","phasefield"], 	# hullmod ids
 	"removeBuiltInWeapons":["WS0001","WS0004"], 			# weapon slot ids
-	"builtInMods":["reinforcedhull","comp_armor","comp_hull","comp_structure","degraded_engines","faulty_grid","glitched_sensors","fragile_subsystems","destroyed_mounts"],
+	"builtInMods":["loa_restore_hull", "reinforcedhull",
+	"comp_armor", "comp_hull", "comp_structure", "degraded_engines", "faulty_grid", "glitched_sensors", "fragile_subsystems", "destroyed_mounts"],
 	"builtInWeapons":{
     },
 }
