@@ -17,7 +17,7 @@ import java.awt.*;
 import java.util.ArrayList;
 import java.util.List;
 
-public class loa_closeairsupport extends BaseHullMod {
+public class LoA_CloseAirSupport extends BaseHullMod {
 
     //IDs, displayed names and ground support bonuses of the fighters that gives bonuses.
     private static final List<CASData> CAS_DATA = new ArrayList<>();

@@ -8,7 +8,7 @@ import com.fs.starfarer.api.combat.ShipVariantAPI;
 import com.fs.starfarer.api.fleet.FleetMemberAPI;
 import com.fs.starfarer.api.loading.FighterWingSpecAPI;
 import com.fs.starfarer.api.util.IntervalUtil;
-import data.hullmods.loa_closeairsupport;
+import data.hullmods.LoA_CloseAirSupport;
 
 import java.util.List;
 
@@ -63,7 +63,7 @@ public class loa_closeairsupportmanager implements EveryFrameScript {
                     for (int i = 0; i < wings.size(); i++) {
                         FighterWingSpecAPI wing = variant.getWing(i);
                         if (wing != null && //One-frame issue with how refit works
-                                loa_closeairsupport.wingHasSupportBonus(wing.getId())) {
+                                LoA_CloseAirSupport.wingHasSupportBonus(wing.getId())) {
                             hasSupportWing = true;
                             break;
                         }

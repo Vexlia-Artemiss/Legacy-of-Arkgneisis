@@ -5,8 +5,6 @@ import com.fs.starfarer.api.combat.BaseHullMod;
 import com.fs.starfarer.api.combat.MutableShipStatsAPI;
 import com.fs.starfarer.api.combat.ShipAPI;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
-import org.lazywizard.lazylib.MathUtils;
-import org.lwjgl.util.vector.Vector2f;
 
 import java.util.*;
 
@@ -15,7 +13,7 @@ import java.util.*;
  * Also has an additional overload chance when suffering a lot of flux in a short time
  * @author Nicke535
  */
-public class loamt_fluxfilling extends BaseHullMod {
+public class LoAMT_TandemCore extends BaseHullMod {
     //How long we "remember" flux increases for the purpose of triggering overloads
     private static final float FLUX_REMEMBER_TIME = 3f;
 

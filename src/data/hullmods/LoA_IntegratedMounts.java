@@ -8,7 +8,7 @@ import com.fs.starfarer.api.impl.campaign.ids.Stats;
 /**
  * Author: SafariJohn
  */
-public class loa_integratedmounts extends BaseHullMod {
+public class LoA_IntegratedMounts extends BaseHullMod {
 
 	public static final float COST_MOD = 5;
 

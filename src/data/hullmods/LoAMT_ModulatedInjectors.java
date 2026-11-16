@@ -4,13 +4,8 @@ import com.fs.starfarer.api.combat.BaseHullMod;
 import com.fs.starfarer.api.combat.MutableShipStatsAPI;
 import com.fs.starfarer.api.combat.ShipAPI;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
 
-public class loamt_modulatedinjectors extends BaseHullMod {
+public class LoAMT_ModulatedInjectors extends BaseHullMod {
 
     public static final float SPEED_BONUS = 10f;
     public static final float ZEROFLUX_BONUS = 20f;

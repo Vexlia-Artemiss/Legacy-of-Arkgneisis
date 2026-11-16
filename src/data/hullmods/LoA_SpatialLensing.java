@@ -17,9 +17,9 @@ import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 
-public class loa_spatiallensing extends BaseHullMod {
+public class LoA_SpatialLensing extends BaseHullMod {
 
-    private final String ERROR = "al_errormod";
+    private final String ERROR = "loa_errormod";
     public static final float SHIELD_BONUS_TURN = 100f;
 
     //This determines which non-energy hybrid weapon types the range bonus applies to

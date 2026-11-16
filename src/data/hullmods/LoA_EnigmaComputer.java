@@ -4,7 +4,7 @@ import com.fs.starfarer.api.combat.BaseHullMod;
 import com.fs.starfarer.api.combat.MutableShipStatsAPI;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
 
-public class loa_enigmacomputer extends BaseHullMod {
+public class LoA_EnigmaComputer extends BaseHullMod {
 
 	public static final float RECOIL_BONUS = 25f;
 	public static final float PROJ_SPEED_BONUS = 50f;

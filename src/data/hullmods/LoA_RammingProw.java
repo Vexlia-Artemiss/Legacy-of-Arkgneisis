@@ -1,7 +1,6 @@
 package data.hullmods;
 
 import com.fs.starfarer.api.combat.BaseHullMod;
-import com.fs.starfarer.api.combat.MutableShipStatsAPI;
 import com.fs.starfarer.api.combat.ShipAPI;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
 
@@ -9,7 +8,7 @@ import com.fs.starfarer.api.combat.ShipAPI.HullSize;
  * Gives resistance to kinetic [including collision!] damage while the module's parent has an active shipsystem
  * @author Nicke535
  */
-public class loa_rammingprow extends BaseHullMod {
+public class LoA_RammingProw extends BaseHullMod {
 
     private static final float DAMAGE_MULT = 0.01f;
 

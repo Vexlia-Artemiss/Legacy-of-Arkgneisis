@@ -14,7 +14,7 @@ import java.util.Collection;
 //@author Vexlia - based on Mayasure system changer
 //Hullmod to "restore" ship when it has no dmods
 //Created to fix 0.98.5 changes to dmods which essentially removed restore functionality
-public class loa_restore_hull extends BaseHullMod {
+public class LoA_RestoreHull extends BaseHullMod {
 
     //Aaaaaaalex, why ship updates while you planning on removing dmods?? :persea_real~1:
     @Override

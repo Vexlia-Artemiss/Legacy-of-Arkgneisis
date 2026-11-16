@@ -1,10 +1,8 @@
 package data.hullmods;
 
 import com.fs.starfarer.api.combat.BaseHullMod;
-import com.fs.starfarer.api.combat.MutableShipStatsAPI;
 import com.fs.starfarer.api.combat.ShipAPI;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
-import com.fs.starfarer.api.plugins.ShipSystemStatsScript;
 
 import java.awt.*;
 
@@ -12,7 +10,7 @@ import java.awt.*;
  * Gives resistance to kinetic [including collision!] damage while the module's parent has an active shipsystem
  * @author Nicke535
  */
-public class loa_supermassiveram extends BaseHullMod {
+public class LoA_SupermassiveRam extends BaseHullMod {
 
     private static final float DAMAGE_MULT = 0.01f;
     private static final Color JITTER_COLOR = new Color(75,35,0, 50);

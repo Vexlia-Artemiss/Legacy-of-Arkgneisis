@@ -6,7 +6,7 @@ import com.fs.starfarer.api.combat.ShipAPI.HullSize;
 import java.util.HashMap;
 import java.util.Map;
 
-public class loa_monkeymodel extends BaseHullMod {
+public class LoA_MonkeyModel extends BaseHullMod {
 
 	private static Map mag = new HashMap();
 	static {

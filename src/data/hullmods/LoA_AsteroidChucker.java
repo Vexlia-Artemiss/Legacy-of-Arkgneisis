@@ -4,7 +4,6 @@ package data.hullmods;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Random;
 
 import org.lwjgl.util.vector.Vector2f;
 
@@ -18,7 +17,7 @@ import com.fs.starfarer.api.util.IntervalUtil;
 import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
 
-public class loa_AsteroidChucker extends BaseHullMod {
+public class LoA_AsteroidChucker extends BaseHullMod {
 	//We don't allow asteroids to spawn closer to a ship than this
 	private static float SAFETY_DISTANCE = 10000f;
 	

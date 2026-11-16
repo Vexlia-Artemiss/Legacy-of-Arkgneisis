@@ -5,7 +5,7 @@ import com.fs.starfarer.api.combat.MutableShipStatsAPI;
 import com.fs.starfarer.api.combat.ShipAPI;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
 
-public class loa_phasering extends BaseHullMod {
+public class LoA_PhaseRing extends BaseHullMod {
 
 	public static final float DEGRADE_INCREASE_PERCENT = 33f;
         public static final float COOLDOWN_INCREASE = 2f;

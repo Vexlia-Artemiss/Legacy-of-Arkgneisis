@@ -8,9 +8,9 @@ import java.util.Set;
 
 import com.fs.starfarer.api.combat.BaseHullMod;
 
-public class al_microgravmast extends BaseHullMod {
+public class LoA_MicroGravMast extends BaseHullMod {
     
-        private final String ERROR = "al_errormod";
+        private final String ERROR = "loa_errormod";
 
         public static final float RANGE_BONUS = 40f;
         public static final float TURRET_SPEED_BONUS = 50f;

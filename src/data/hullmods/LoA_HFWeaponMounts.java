@@ -1,14 +1,10 @@
 package data.hullmods;
 
-import java.util.HashMap;
-import java.util.Map;
-
 import com.fs.starfarer.api.combat.BaseHullMod;
 import com.fs.starfarer.api.combat.MutableShipStatsAPI;
-import com.fs.starfarer.api.combat.ShipAPI;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
 
-public class al_hfweaponmounts extends BaseHullMod {
+public class LoA_HFWeaponMounts extends BaseHullMod {
     
 //	private static Map mag = new HashMap();
 //	static {

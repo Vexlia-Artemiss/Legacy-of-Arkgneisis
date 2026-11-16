@@ -6,11 +6,10 @@ import com.fs.starfarer.api.combat.BaseHullMod;
 import com.fs.starfarer.api.combat.MutableShipStatsAPI;
 import com.fs.starfarer.api.combat.ShipAPI;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
-import com.fs.starfarer.api.impl.campaign.ids.Factions;
 //import com.fs.starfarer.api.impl.campaign.ids.Stats;
-import com.fs.starfarer.api.util.Misc;
 
-public class loa_societyriggers extends BaseHullMod {
+
+public class LoA_SocietyRiggers extends BaseHullMod {
 
     public static final float REPAIR_BONUS = 25f;
     public static final float MALFUNCTION_MOD = 25f;

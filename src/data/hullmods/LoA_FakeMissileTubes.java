@@ -5,9 +5,7 @@ import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.util.IntervalUtil;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
 
-import java.awt.*;
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.List;
 
 /**
@@ -16,7 +14,7 @@ import java.util.List;
  *
  * @author Nicke535
  */
-public class loa_fakemissiletubes extends BaseHullMod {
+public class LoA_FakeMissileTubes extends BaseHullMod {
     //Name of the slot IDs we are to look for: all weapons that contain this ID string will be affected.
     //      For simplicity: we now only allow one weapon per ship (that seems to be the setup anyhow)
     private static final String WEAPON_SLOT_ID = "LOA_SWITCH";

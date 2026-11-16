@@ -4,30 +4,21 @@ import com.fs.starfarer.api.combat.BaseHullMod;
 import com.fs.starfarer.api.combat.MutableShipStatsAPI;
 import com.fs.starfarer.api.combat.ShipAPI;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
 
-public class loamt_shieldcoreupgrade extends BaseHullMod {
+public class LoAMT_SuspendedMounts extends BaseHullMod {
 
-    public static final float EFFICIENCY_BONUS = -0.2f;
-    public static final float UPKEEP = 0.25f;
+    public static final float RECOIL_BONUS = 40f;
     
     @Override
     public void applyEffectsBeforeShipCreation(HullSize hullSize, MutableShipStatsAPI stats, String id) {
-        stats.getShieldDamageTakenMult().modifyFlat(id, EFFICIENCY_BONUS);
-        stats.getShieldUpkeepMult().modifyFlat(id, UPKEEP);
+        stats.getMaxRecoilMult().modifyMult(id, 1f - RECOIL_BONUS * 0.01f);
+                stats.getRecoilPerShotMult().modifyMult(id, 1f - RECOIL_BONUS * 0.01f);
     }
 
     @Override
     public String getDescriptionParam(int index, HullSize hullSize) {
         if (index == 0) {
-            return "0.2";
-        }
-        if (index == 1) {
-            return "25" + "%";
+            return "" + (int) RECOIL_BONUS + "%";
         }
         return null;
     }

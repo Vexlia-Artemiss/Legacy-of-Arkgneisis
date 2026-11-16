@@ -1,12 +1,9 @@
 package data.hullmods;
 
 import com.fs.starfarer.api.Global;
-import com.fs.starfarer.api.campaign.BattleAPI;
-import com.fs.starfarer.api.campaign.BattleAutoresolverPlugin;
 import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.fleet.FleetMemberAPI;
 import com.fs.starfarer.api.fleet.FleetMemberType;
-import com.fs.starfarer.api.impl.campaign.ids.BattleObjectives;
 import com.fs.starfarer.api.input.InputEventAPI;
 import com.fs.starfarer.api.loading.WeaponSlotAPI;
 import com.fs.starfarer.api.mission.FleetSide;
@@ -23,7 +20,7 @@ import java.util.*;
  * Spawns ships from dedicated system slots if we are under a certain DP threshold
  * @author Nicke535
  */
-public class loa_ship_factory extends BaseHullMod {
+public class LoA_ShipFactory extends BaseHullMod {
     //All the possible groups of ships to spawn with the hullmod. Also contains weights, so they can be of varying rarity
     private static final WeightedRandomPicker<List<String>> SPAWN_POSSIBILITIES = new WeightedRandomPicker<>();
     static {

@@ -10,7 +10,7 @@ import com.fs.starfarer.api.combat.ShipwideAIFlags.AIFlags;
 
 import java.util.List;
 
-public class loa_LinkedHull extends BaseHullMod {
+public class LoA_LinkedHull extends BaseHullMod {
 
     private static void advanceChild(ShipAPI child, ShipAPI parent) {
         ShipEngineControllerAPI ec = parent.getEngineController();

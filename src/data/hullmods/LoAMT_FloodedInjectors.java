@@ -7,20 +7,19 @@ import java.util.Map;
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
-import com.fs.starfarer.api.impl.campaign.ids.HullMods;
 import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
 import java.util.HashSet;
 import java.util.Set;
 import org.lazywizard.lazylib.MathUtils;
 
-public class loamt_floodedinjectors extends BaseHullMod {
+public class LoAMT_FloodedInjectors extends BaseHullMod {
 
 
 
 	//Maximum chance for engine malfunctions: reached at 100% CR, so this will pretty much never be reached.
 	//Scales linearly to no extra chance at 0% CR
-        private final String ERROR = "al_errormod";
+        private final String ERROR = "loa_errormod";
 	private static final float MAX_ENGINE_MALFUNCTION_CHANCE = 0.075f;
 	private static final float PEAK_MULT = -25f;
 

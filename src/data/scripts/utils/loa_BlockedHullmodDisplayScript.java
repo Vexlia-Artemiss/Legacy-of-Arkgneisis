@@ -12,7 +12,7 @@ import java.util.List;
 // Code originally by Tartiflette for Tiandong Heavy Industries
 public class loa_BlockedHullmodDisplayScript extends BaseEveryFrameCombatPlugin implements EveryFrameScript {
 
-    private static final String NOTIFICATION_HULLMOD = "al_errormod";
+    private static final String NOTIFICATION_HULLMOD = "loa_errormod";
     private static final String NOTIFICATION_SOUND = "cr_allied_critical";
     private static ShipAPI ship;
 

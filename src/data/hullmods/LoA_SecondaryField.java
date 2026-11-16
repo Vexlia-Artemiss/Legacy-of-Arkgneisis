@@ -4,7 +4,7 @@ import com.fs.starfarer.api.combat.BaseHullMod;
 import com.fs.starfarer.api.combat.MutableShipStatsAPI;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
 
-public class loa_secondaryfield extends BaseHullMod {
+public class LoA_SecondaryField extends BaseHullMod {
 
 	public static final float ENERGY_RANGE_BONUS = 100f;
 	
