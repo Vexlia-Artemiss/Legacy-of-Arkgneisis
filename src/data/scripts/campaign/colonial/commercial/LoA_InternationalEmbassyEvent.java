@@ -15,7 +15,7 @@ import data.ids.LoA_Ids.LoA_Entities;
 import data.scripts.campaign.colonial.LoA_ColonialDevEventScript;
 import data.scripts.campaign.colonial.LoA_ColonialDevelopmentTracker;
 import data.scripts.campaign.colonial.commercial.intel.LoA_InternationalEmbassyIntel;
-import data.world.LoA_AnarsalnSystem;
+import data.world.anarakaad.LoA_AnarsalnSystem;
 
 /**
  * Author: SafariJohn

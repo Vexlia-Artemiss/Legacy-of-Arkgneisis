@@ -5,7 +5,7 @@ import com.fs.starfarer.api.campaign.comm.IntelInfoPlugin;
 import com.fs.starfarer.api.campaign.econ.MarketAPI;
 import com.fs.starfarer.api.impl.campaign.ids.Industries;
 import data.ids.LoA_Ids;
-import data.world.LoA_AytanseggSystem;
+import data.world.anarakaad.LoA_AytanseggSystem;
 import java.util.List;
 
 /**

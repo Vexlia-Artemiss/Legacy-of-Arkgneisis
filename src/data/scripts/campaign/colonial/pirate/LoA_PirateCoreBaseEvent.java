@@ -18,7 +18,7 @@ import com.fs.starfarer.api.util.WeightedRandomPicker;
 import data.ids.LoA_Ids;
 import data.ids.LoA_Ids.LoA_Factions;
 import data.ids.LoA_Ids.LoA_Settings;
-import data.scripts.al_ArkgneisisModPlugin;
+import data.scripts.LoA_ModPlugin;
 import data.scripts.campaign.colonial.LoA_ColonialDevEventScript;
 import data.scripts.util.MagicSettings;
 import exerelin.campaign.SectorManager;
@@ -108,7 +108,7 @@ public class LoA_PirateCoreBaseEvent implements LoA_ColonialDevEventScript, Colo
         if (faction == null) return false;
         if (!faction.isShowInIntelTab()) return false;
 
-        if (al_ArkgneisisModPlugin.isExerelin) {
+        if (LoA_ModPlugin.isExerelin) {
             if (!SectorManager.isFactionAlive(faction.getId())) return false;
         }
 
@@ -129,7 +129,7 @@ public class LoA_PirateCoreBaseEvent implements LoA_ColonialDevEventScript, Colo
             FactionAPI faction = Global.getSector().getFaction(id);
             if (faction == null) continue;
             if (!faction.isShowInIntelTab()) continue;
-            if (al_ArkgneisisModPlugin.isExerelin && !SectorManager.isFactionAlive(faction.getId())) continue;
+            if (LoA_ModPlugin.isExerelin && !SectorManager.isFactionAlive(faction.getId())) continue;
 
             if (faction.getRelationship(LoA_Factions.PIRATES) > maxRep) {
                 maxRep = faction.getRelationship(LoA_Factions.PIRATES);
@@ -144,7 +144,7 @@ public class LoA_PirateCoreBaseEvent implements LoA_ColonialDevEventScript, Colo
         }
         if (!friend.isShowInIntelTab()) return;
 
-        if (al_ArkgneisisModPlugin.isExerelin) {
+        if (LoA_ModPlugin.isExerelin) {
             if (!SectorManager.isFactionAlive(friend.getId())) return;
         }
 

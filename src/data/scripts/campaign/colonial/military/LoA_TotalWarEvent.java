@@ -5,7 +5,7 @@ import com.fs.starfarer.api.campaign.FactionAPI;
 import com.fs.starfarer.api.campaign.RepLevel;
 import data.ids.LoA_Ids.LoA_Factions;
 import data.ids.LoA_Ids.LoA_Settings;
-import data.scripts.al_ArkgneisisModPlugin;
+import data.scripts.LoA_ModPlugin;
 import data.scripts.campaign.colonial.LoA_ColonialDevEventScript;
 import data.scripts.campaign.colonial.LoA_ColonialDevelopmentTracker;
 import data.scripts.util.MagicSettings;
@@ -42,7 +42,7 @@ public class LoA_TotalWarEvent implements LoA_ColonialDevEventScript {
         }
 
         // Lock it in for Nexerelin
-        if (al_ArkgneisisModPlugin.isExerelin) {
+        if (LoA_ModPlugin.isExerelin) {
 
         }
 

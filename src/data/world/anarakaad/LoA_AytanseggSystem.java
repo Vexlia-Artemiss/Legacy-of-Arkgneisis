@@ -1,4 +1,4 @@
-package data.world;
+package data.world.anarakaad;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.JumpPointAPI;

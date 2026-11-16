@@ -1,4 +1,4 @@
-package data.world;
+package data.world.anarakaad;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.JumpPointAPI;
@@ -18,7 +18,7 @@ import com.fs.starfarer.api.impl.campaign.procgen.StarAge;
 import data.ids.LoA_Ids.IdName;
 import data.ids.LoA_Ids.LoA_Factions;
 import data.ids.LoA_Ids.LoA_Submarkets;
-import static data.world.LoA_AnarakaadProcGenerator.addMarketplace;
+import static data.world.anarakaad.LoA_AnarakaadProcGenerator.addMarketplace;
 import java.util.Arrays;
 
 /**

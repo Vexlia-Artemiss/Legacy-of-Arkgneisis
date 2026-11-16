@@ -12,7 +12,7 @@ import com.fs.starfarer.api.impl.campaign.ids.Skills;
 import com.fs.starfarer.api.impl.campaign.ids.Stats;
 import com.fs.starfarer.api.impl.campaign.procgen.themes.RemnantOfficerGeneratorPlugin;
 import com.fs.starfarer.api.util.Misc;
-import data.world.loa_anargaia;
+import data.world.anarakaad.LoA_Anargaia;
 
 /**
  * Anargaias special industry script. Prevents it from being built, adds a custom commander, and provides good defense bonuses
@@ -81,8 +81,8 @@ public class loa_anargaia_industry extends OrbitalStation {
         //By vanilla convention, AI cores have all skills as Elite
         //  If we ask for more elite skills than possible, it just gives the maximum possible: thus, we ask for 100 to get everything elite
         OfficerManagerEvent.addEliteSkills(commander, 100, null);
-        commander.setPortraitSprite(loa_anargaia.ADMIN_PORTRAIT_PATH);
-        commander.setName(new FullName(loa_anargaia.ADMIN_FIRST_NAME, loa_anargaia.ADMIN_LAST_NAME, FullName.Gender.ANY));
+        commander.setPortraitSprite(LoA_Anargaia.ADMIN_PORTRAIT_PATH);
+        commander.setName(new FullName(LoA_Anargaia.ADMIN_FIRST_NAME, LoA_Anargaia.ADMIN_LAST_NAME, FullName.Gender.ANY));
 
         // We don't want the flagship icon on the "station"
         if (stationFleet.getFlagship() != null) {

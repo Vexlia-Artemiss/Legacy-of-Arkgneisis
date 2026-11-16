@@ -7,6 +7,7 @@ import com.fs.starfarer.api.campaign.econ.MarketAPI;
 import java.util.ArrayList;
 
 // Don't change stuff in this script
+@Deprecated
 public class al_campaign_hax
 {
     public static MarketAPI addMarketplace(String factionID, SectorEntityToken primaryEntity, ArrayList<SectorEntityToken> connectedEntities, String name,

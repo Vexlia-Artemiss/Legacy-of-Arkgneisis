@@ -11,7 +11,7 @@ import com.fs.starfarer.api.impl.campaign.ids.Submarkets;
 import data.ids.LoA_Ids.LoA_Factions;
 import data.scripts.campaign.colonial.LoA_ColonialDevEventScript;
 import data.scripts.campaign.colonial.corporate.intel.LoA_SkailarIcattaColonyIntel;
-import data.world.LoA_AytanseggSystem;
+import data.world.anarakaad.LoA_AytanseggSystem;
 
 /**
  * Author: SafariJohn

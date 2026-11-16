@@ -1,4 +1,4 @@
-package data.world;
+package data.world.anarakaad;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.PlanetAPI;
@@ -10,7 +10,7 @@ import com.fs.starfarer.api.impl.campaign.procgen.StarSystemGenerator.StarSystem
 import com.fs.starfarer.api.impl.campaign.terrain.HyperspaceTerrainPlugin;
 import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
-import data.scripts.al_ArkgneisisModPlugin;
+import data.scripts.LoA_ModPlugin;
 import java.util.Map;
 import java.util.Random;
 import org.apache.log4j.Logger;
@@ -234,7 +234,7 @@ public class LoA_AnarakaadConstellation {
     private static int[] pickConstellationLocation(SectorAPI sector) {
         Logger log = Logger.getLogger(LoA_AnarakaadConstellation.class);
 
-        String sectorSize = sector.getMemoryWithoutUpdate().getString(al_ArkgneisisModPlugin.SECTOR_SIZE_KEY);
+        String sectorSize = sector.getMemoryWithoutUpdate().getString(LoA_ModPlugin.SECTOR_SIZE_KEY);
         log.info("The sector's size is " + sectorSize);
 
         // Define outer limits

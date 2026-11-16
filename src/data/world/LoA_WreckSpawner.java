@@ -12,7 +12,8 @@ import com.fs.starfarer.api.impl.campaign.rulecmd.salvage.special.ShipRecoverySp
 
 import com.fs.starfarer.api.util.Misc;
 
-public class loa_wreckspawner {
+@Deprecated
+public class LoA_WreckSpawner {
 
     public static SectorEntityToken addDerelict(StarSystemAPI system, SectorEntityToken focus, String variantId,
             ShipCondition condition, float orbitRadius, boolean recoverable) {        

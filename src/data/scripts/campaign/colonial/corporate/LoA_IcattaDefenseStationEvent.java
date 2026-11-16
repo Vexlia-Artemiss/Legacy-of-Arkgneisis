@@ -6,7 +6,7 @@ import com.fs.starfarer.api.impl.campaign.ids.Industries;
 import data.ids.LoA_Ids.LoA_Factions;
 import data.scripts.campaign.colonial.LoA_IndustryUpgradeEvent;
 import data.scripts.campaign.colonial.corporate.intel.LoA_IcattaDefenseStationIntel;
-import data.world.LoA_AytanseggSystem;
+import data.world.anarakaad.LoA_AytanseggSystem;
 import java.util.List;
 
 /**

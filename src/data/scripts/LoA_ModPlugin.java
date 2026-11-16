@@ -37,17 +37,17 @@ import data.scripts.campaign.colonial.LoA_ColonialDevelopmentTracker;
 import data.scripts.campaign.colonial.LoA_ColonialXenoFleet;
 import data.scripts.campaign.intel.bar.events.ChampionBarEventCreator;
 import data.scripts.campaign.intel.bar.events.loa_RevealMarketBarEventCreator;
-import data.world.LoA_AnarakaadConstellation;
-import data.world.LoA_AnarakaadConstellation.LoA_SystemLoc;
-import data.world.LoA_AnarsalnSystem;
-import data.world.LoA_AytanseggSystem;
-import data.world.LoA_GatewaySystem;
-import data.world.LoA_ModrakkaSystem;
+import data.world.anarakaad.LoA_AnarakaadConstellation;
+import data.world.anarakaad.LoA_AnarakaadConstellation.LoA_SystemLoc;
+import data.world.anarakaad.LoA_AnarsalnSystem;
+import data.world.anarakaad.LoA_AytanseggSystem;
+import data.world.anarakaad.LoA_GatewaySystem;
+import data.world.anarakaad.LoA_ModrakkaSystem;
 import data.world.al_magec;
 import data.world.al_mayasura;
 import data.world.al_yma;
-import data.world.al_zagan;
-import data.world.loa_anargaia;
+import data.world.anarakaad.LoA_AnarakaadFactionsRelations;
+import data.world.anarakaad.LoA_Anargaia;
 import org.dark.shaders.light.LightData;
 import org.dark.shaders.util.ShaderLib;
 import org.dark.shaders.util.TextureData;
@@ -58,7 +58,7 @@ import java.util.List;
 import java.util.Map;
 import org.json.JSONException;
 
-public class al_ArkgneisisModPlugin extends BaseModPlugin
+public class LoA_ModPlugin extends BaseModPlugin
 {
     public static final String SECTOR_AGE_KEY = "$LoA_sectorAge";
     public static final String SECTOR_SIZE_KEY = "$LoA_sectorSize";
@@ -176,9 +176,9 @@ public class al_ArkgneisisModPlugin extends BaseModPlugin
             arkaranAGI.setGender(FullName.Gender.MALE);
             arkaranAGI.setPostId(Ranks.POST_FACTION_LEADER);
             arkaranAGI.setRankId(Ranks.FACTION_LEADER);
-            arkaranAGI.getName().setFirst(loa_anargaia.ADMIN_FIRST_NAME);
-            arkaranAGI.getName().setLast(loa_anargaia.ADMIN_LAST_NAME);
-            arkaranAGI.setPortraitSprite(loa_anargaia.ADMIN_PORTRAIT_PATH);
+            arkaranAGI.getName().setFirst(LoA_Anargaia.ADMIN_FIRST_NAME);
+            arkaranAGI.getName().setLast(LoA_Anargaia.ADMIN_LAST_NAME);
+            arkaranAGI.setPortraitSprite(LoA_Anargaia.ADMIN_PORTRAIT_PATH);
 
             arkaranAGI.getStats().increaseSkill(Skills.SPACE_OPERATIONS);
             arkaranAGI.getStats().increaseSkill(Skills.PLANETARY_OPERATIONS);
@@ -263,15 +263,15 @@ public class al_ArkgneisisModPlugin extends BaseModPlugin
             return;
         }
 
-        // Ok, then place our stations in vanilla star systems!
+        // Ok, then place our stations in vanilla star systems! (WIP)
         new al_magec().generate(Global.getSector());
         new al_mayasura().generate(Global.getSector());
         new al_yma().generate(Global.getSector());
-        new al_zagan().generate(Global.getSector());
+        new LoA_AnarakaadFactionsRelations().generate(Global.getSector());
 
 
         //Also add in our special station generation and the Capitol
-        MarketAPI anarGaia = new loa_anargaia().generate(Global.getSector());
+        MarketAPI anarGaia = new LoA_Anargaia().generate(Global.getSector());
         Global.getSector().addScript(new loa_spawnRandomMarketsPlugin(anarGaia));
         Global.getSector().addScript(new loa_MarketRevealHandler());
     }

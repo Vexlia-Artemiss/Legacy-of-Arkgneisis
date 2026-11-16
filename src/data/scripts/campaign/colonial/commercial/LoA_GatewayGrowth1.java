@@ -6,8 +6,8 @@ import com.fs.starfarer.api.impl.campaign.population.CoreImmigrationPluginImpl;
 import data.ids.LoA_Ids.LoA_Factions;
 import data.scripts.campaign.colonial.LoA_ColonialDevEventScript;
 import data.scripts.campaign.colonial.commercial.intel.LoA_GatewayGrowth1Intel;
-import data.world.LoA_AnarakaadProcGenerator;
-import data.world.LoA_GatewaySystem;
+import data.world.anarakaad.LoA_AnarakaadProcGenerator;
+import data.world.anarakaad.LoA_GatewaySystem;
 
 /**
  * Author: SafariJohn

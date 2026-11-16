@@ -21,11 +21,11 @@ import data.ids.LoA_Ids;
 import data.ids.LoA_Ids.LoA_Entities;
 import data.ids.LoA_Ids.LoA_Factions;
 import data.ids.LoA_Ids.LoA_Industries;
-import data.scripts.al_ArkgneisisModPlugin;
+import data.scripts.LoA_ModPlugin;
 import data.scripts.campaign.colonial.LoA_ColonialDevEventScript;
 import data.scripts.campaign.colonial.LoA_ColonialDevelopmentTracker;
 import static data.scripts.campaign.colonial.corporate.LoA_FranchiseStation.MARKET_ID_BASE;
-import data.world.LoA_AytanseggSystem;
+import data.world.anarakaad.LoA_AytanseggSystem;
 import exerelin.campaign.SectorManager;
 import java.util.*;
 import org.lwjgl.util.vector.Vector2f;
@@ -51,7 +51,7 @@ public class LoA_ColonialCorewardBaseEvent implements LoA_ColonialDevEventScript
         if (faction == null) return false;
         if (!faction.isShowInIntelTab()) return false;
 
-        if (al_ArkgneisisModPlugin.isExerelin) {
+        if (LoA_ModPlugin.isExerelin) {
             if (!SectorManager.isFactionAlive(faction.getId())) return false;
         }
 

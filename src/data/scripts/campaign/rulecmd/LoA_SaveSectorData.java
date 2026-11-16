@@ -6,7 +6,7 @@ import com.fs.starfarer.api.campaign.rules.MemoryAPI;
 import com.fs.starfarer.api.characters.CharacterCreationData;
 import com.fs.starfarer.api.impl.campaign.rulecmd.BaseCommandPlugin;
 import com.fs.starfarer.api.util.Misc;
-import data.scripts.al_ArkgneisisModPlugin;
+import data.scripts.LoA_ModPlugin;
 import java.util.List;
 import java.util.Map;
 
@@ -22,8 +22,8 @@ public class LoA_SaveSectorData extends BaseCommandPlugin {
 
 		CharacterCreationData data = (CharacterCreationData) memoryMap.get(MemKeys.LOCAL).get("$characterData");
 
-        al_ArkgneisisModPlugin.setSectorAge(data.getSectorAge());
-        al_ArkgneisisModPlugin.setSectorSize(data.getSectorSize());
+        LoA_ModPlugin.setSectorAge(data.getSectorAge());
+        LoA_ModPlugin.setSectorSize(data.getSectorSize());
 
 		return true;
 	}

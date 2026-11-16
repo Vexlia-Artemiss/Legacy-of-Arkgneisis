@@ -10,6 +10,7 @@ import com.fs.starfarer.api.impl.campaign.ids.Submarkets;
 import java.util.ArrayList;
 import java.util.Arrays;
 
+@Deprecated
 public class al_yma
 {
     public void generate(SectorAPI sector)

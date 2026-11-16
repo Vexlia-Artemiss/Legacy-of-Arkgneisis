@@ -12,7 +12,7 @@ import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
 import org.jetbrains.annotations.NotNull;
 import org.lazywizard.lazylib.MathUtils;
-import data.scripts.al_ArkgneisisModPlugin;
+import data.scripts.LoA_ModPlugin;
 import exerelin.campaign.AllianceManager;
 
 import java.util.ArrayList;
@@ -175,7 +175,7 @@ public class loa_campaign_relations_plugin implements EveryFrameScript {
                         continue;
                     }
                     //...in case of nexerelin, we also ignore alliance members...
-                    if (al_ArkgneisisModPlugin.isExerelin) {
+                    if (LoA_ModPlugin.isExerelin) {
                         if (AllianceManager.areFactionsAllied(anarkasisFaction.getId(), f.getId())) {
                             continue;
                         }

@@ -20,7 +20,7 @@ import data.ids.LoA_MemFlags;
 import data.scripts.campaign.rulecmd.LoA_FirstContactCMD;
 import static data.scripts.campaign.rulecmd.LoA_FirstContactCMD.CSV_LOC;
 import static data.scripts.campaign.rulecmd.LoA_FirstContactCMD.MASTER_MOD;
-import data.world.LoA_AnarsalnSystem;
+import data.world.anarakaad.LoA_AnarsalnSystem;
 import java.io.IOException;
 import java.util.*;
 import java.util.logging.Level;

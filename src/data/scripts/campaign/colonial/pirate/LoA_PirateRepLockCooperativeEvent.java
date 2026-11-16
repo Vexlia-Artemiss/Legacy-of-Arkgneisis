@@ -3,7 +3,7 @@ package data.scripts.campaign.colonial.pirate;
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.impl.campaign.ids.Factions;
 import data.ids.LoA_Ids.LoA_Factions;
-import data.scripts.al_ArkgneisisModPlugin;
+import data.scripts.LoA_ModPlugin;
 import data.scripts.campaign.colonial.LoA_ColonialDevEventScript;
 import data.scripts.campaign.colonial.LoA_ColonialDevelopmentTracker;
 
@@ -29,7 +29,7 @@ public class LoA_PirateRepLockCooperativeEvent implements LoA_ColonialDevEventSc
                     .setRelationship(Factions.PIRATES, 1f);
 
         // Lock it in for Nexerelin
-        if (al_ArkgneisisModPlugin.isExerelin) {
+        if (LoA_ModPlugin.isExerelin) {
 
         }
     }

@@ -1,4 +1,4 @@
-package data.world;
+package data.world.anarakaad;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.PlanetAPI;
@@ -9,8 +9,6 @@ import com.fs.starfarer.api.campaign.econ.MarketAPI;
 import com.fs.starfarer.api.impl.campaign.ids.Factions;
 import com.fs.starfarer.api.impl.campaign.ids.Tags;
 import com.fs.starfarer.api.impl.campaign.procgen.*;
-import com.fs.starfarer.api.impl.campaign.procgen.StarSystemGenerator.GenResult;
-import static com.fs.starfarer.api.impl.campaign.procgen.StarSystemGenerator.MAX_ORBIT_RADIUS;
 import com.fs.starfarer.api.impl.campaign.terrain.HyperspaceTerrainPlugin;
 import com.fs.starfarer.api.impl.campaign.terrain.StarCoronaTerrainPlugin;
 import com.fs.starfarer.api.util.Misc;

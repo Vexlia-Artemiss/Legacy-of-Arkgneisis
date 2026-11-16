@@ -7,7 +7,7 @@ import com.fs.starfarer.api.impl.campaign.ids.Industries;
 import data.ids.LoA_Ids.LoA_Factions;
 import data.scripts.campaign.colonial.LoA_ColonialDevelopmentTracker;
 import data.scripts.campaign.colonial.LoA_IndustryUpgradeEvent;
-import data.world.LoA_AnarsalnSystem;
+import data.world.anarakaad.LoA_AnarsalnSystem;
 import java.util.List;
 
 /**

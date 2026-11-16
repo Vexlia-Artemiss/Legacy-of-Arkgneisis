@@ -17,7 +17,7 @@ import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
 import data.ids.LoA_Ids.LoA_Conditions;
 import data.ids.LoA_Ids.LoA_Entities;
-import data.scripts.al_ArkgneisisModPlugin;
+import data.scripts.LoA_ModPlugin;
 import data.scripts.campaign.colonial.LoA_ColonialDevEventScript;
 import data.scripts.campaign.colonial.LoA_ColonialDevelopmentTracker;
 import exerelin.campaign.SectorManager;
@@ -51,7 +51,7 @@ public abstract class LoA_FranchiseStation implements LoA_ColonialDevEventScript
         if (faction == null) return false;
         if (!faction.isShowInIntelTab()) return false;
 
-        if (al_ArkgneisisModPlugin.isExerelin) {
+        if (LoA_ModPlugin.isExerelin) {
             if (!SectorManager.isFactionAlive(faction.getId())) return false;
         }
 
@@ -72,7 +72,7 @@ public abstract class LoA_FranchiseStation implements LoA_ColonialDevEventScript
             FactionAPI faction = Global.getSector().getFaction(id);
             if (faction == null) continue;
             if (!faction.isShowInIntelTab()) continue;
-            if (al_ArkgneisisModPlugin.isExerelin && !SectorManager.isFactionAlive(faction.getId())) continue;
+            if (LoA_ModPlugin.isExerelin && !SectorManager.isFactionAlive(faction.getId())) continue;
 
             if (faction.getRelationship(getCorporationId()) > maxRep) {
                 maxRep = faction.getRelationship(getCorporationId());
@@ -87,7 +87,7 @@ public abstract class LoA_FranchiseStation implements LoA_ColonialDevEventScript
         }
         if (!friend.isShowInIntelTab()) return;
 
-        if (al_ArkgneisisModPlugin.isExerelin) {
+        if (LoA_ModPlugin.isExerelin) {
             if (!SectorManager.isFactionAlive(friend.getId())) return;
         }
 

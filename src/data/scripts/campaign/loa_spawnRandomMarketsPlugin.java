@@ -16,7 +16,7 @@ import com.fs.starfarer.api.impl.campaign.intel.deciv.DecivTracker;
 import com.fs.starfarer.api.impl.campaign.procgen.themes.BaseThemeGenerator;
 import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
-import data.scripts.al_ArkgneisisModPlugin;
+import data.scripts.LoA_ModPlugin;
 import exerelin.campaign.SectorManager;
 import org.apache.log4j.Logger;
 import org.lazywizard.lazylib.MathUtils;
@@ -223,7 +223,7 @@ public class loa_spawnRandomMarketsPlugin implements EveryFrameScript {
                 }
                 if (newHQ != null) {
                     headquarters = newHQ.getMarket();
-                    if (al_ArkgneisisModPlugin.isExerelin) {
+                    if (LoA_ModPlugin.isExerelin) {
                         headquarters.setHidden(false);
                         SectorManager.factionRespawned(headquarters.getFaction(), headquarters);
                     }

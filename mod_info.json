@@ -8,7 +8,7 @@
   "jars": [
     "jars/al_arkleg.jar"
   ],
-  "modPlugin": "data.scripts.al_ArkgneisisModPlugin",
+  "modPlugin": "data.scripts.LoA_ModPlugin",
   "dependencies": [
     {
         "id": "lw_lazylib",

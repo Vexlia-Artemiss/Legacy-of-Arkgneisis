@@ -14,8 +14,7 @@ import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
 import data.ids.LoA_Ids;
 import data.scripts.campaign.colonial.LoA_ColonialDevEventScript;
-import data.world.LoA_ModrakkaSystem;
-import exerelin.campaign.SectorManager;
+import data.world.anarakaad.LoA_ModrakkaSystem;
 
 /**
  * Author: SafariJohn

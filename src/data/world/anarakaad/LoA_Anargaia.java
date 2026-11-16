@@ -1,4 +1,4 @@
-package data.world;
+package data.world.anarakaad;
 
 import java.awt.Color;
 
@@ -29,7 +29,7 @@ import java.util.List;
  * Generates Anargaia and attaches various extra scripts to it to get a solid all-round experience. Sure wish it showed in the starsystem screen though...
  * @author Nicke535
  */
-public class loa_anargaia {
+public class LoA_Anargaia {
     /* -- Governor/Admin settings -- */
     // The path to the portrait of the AGI admin. I think it also needs to be added to the settings.json file to show up like some other custom sprites, but I'm not sure
     public static final String ADMIN_PORTRAIT_PATH = "graphics/arkleg/portraits/loa_enigma.png";
