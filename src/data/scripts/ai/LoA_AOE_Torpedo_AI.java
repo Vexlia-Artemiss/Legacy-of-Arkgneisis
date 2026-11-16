@@ -19,7 +19,7 @@ import java.util.List;
  *
  * @author MesoTronik, with fusing logic by Nicke535
  */
-public class loa_aoetorpedo_ai extends loa_BaseMissile {
+public class LoA_AOE_Torpedo_AI extends LoA_BaseMissile_AI {
     /* Configurations */
     private static final float ENGINE_DEAD_TIME_MAX = 0.5f;  // Max time until engine burn starts
     private static final float ENGINE_DEAD_TIME_MIN = 0.25f; // Min time until engine burn starts
@@ -63,7 +63,7 @@ public class loa_aoetorpedo_ai extends loa_BaseMissile {
     private final float inaccuracy;
     protected final float eccmMult;
 
-    public loa_aoetorpedo_ai(MissileAPI missile, ShipAPI launchingShip) {
+    public LoA_AOE_Torpedo_AI(MissileAPI missile, ShipAPI launchingShip) {
         super(missile, launchingShip);
 
         weaveSineAPhase = (float) (Math.random() * Math.PI * 2.0);

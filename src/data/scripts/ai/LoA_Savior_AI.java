@@ -22,7 +22,7 @@ import java.util.*;
  *
  * @author Nicke535
  */
-public class loa_savior_ai implements ShipSystemAIScript {
+public class LoA_Savior_AI implements ShipSystemAIScript {
     //Debug mode : when turned on, will print out the value of each valid spot each time it considers jumping offensively,
     //             and the risk of each spot each time it considers jumping defensively
     private static final boolean DEBUG_MODE = false;

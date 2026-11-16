@@ -13,7 +13,7 @@ import java.awt.*;
  * An AI for the Missile Manufactorum (<--rename to whatever the system is called), based on Gwyverns overall design
  * @author Nicke535
  */
-public class loa_missileManufactorumAI implements ShipSystemAIScript {
+public class LoA_MissileManufactorum_AI implements ShipSystemAIScript {
     //Turns on DEBUG mode, printing out some extra help on-screen depending on what's going on
     private static final boolean DEBUG_MODE = false;
 

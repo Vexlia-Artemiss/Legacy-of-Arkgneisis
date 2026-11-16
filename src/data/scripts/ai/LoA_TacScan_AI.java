@@ -13,7 +13,7 @@ import java.util.LinkedList;
  * Checks if a target is in a vulnerable state, and activates shipsystem if so
  * @author Nicke535
  */
-public class loa_tacscan_ai implements ShipSystemAIScript {
+public class LoA_TacScan_AI implements ShipSystemAIScript {
     //How long does the AI "remember" hull/armor damage an enemy has taken(in seconds)?
     private static final float DAMAGE_REMEMBER_TIME = 1f;
 

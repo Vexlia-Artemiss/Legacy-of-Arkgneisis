@@ -13,7 +13,7 @@ import org.lazywizard.lazylib.VectorUtils;
 import org.lazywizard.lazylib.combat.AIUtils;
 import org.lwjgl.util.vector.Vector2f;
 
-public class loa_conemissile_ai implements MissileAIPlugin, GuidedMissileAI {
+public class LoA_ConeMissile_AI implements MissileAIPlugin, GuidedMissileAI {
     
     private CombatEngineAPI engine;
     private final MissileAPI missile;
@@ -33,7 +33,7 @@ public class loa_conemissile_ai implements MissileAIPlugin, GuidedMissileAI {
     //  DATA COLLECTING //
     //////////////////////
     
-    public loa_conemissile_ai(MissileAPI missile, ShipAPI launchingShip) {
+    public LoA_ConeMissile_AI(MissileAPI missile, ShipAPI launchingShip) {
         this.missile = missile;
         flightSpeed = missile.getMaxSpeed();
     }

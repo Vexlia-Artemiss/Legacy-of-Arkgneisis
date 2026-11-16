@@ -3,7 +3,7 @@
 	"type":"STAT_MOD",
 	"aiType":"CUSTOM",
 	
-	"aiScript":"data.scripts.ai.loa_moe_ai",
+	"aiScript":"data.scripts.ai.LoA_Moe_AI",
 	"statsScript":"data.scripts.shipsystems.loa_gailardfist",
 	
 	"weaponGlowColor":[255,50,50,155],

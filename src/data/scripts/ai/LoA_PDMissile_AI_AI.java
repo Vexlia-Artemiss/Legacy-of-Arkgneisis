@@ -13,12 +13,12 @@ import org.lazywizard.lazylib.VectorUtils;
 import org.lazywizard.lazylib.combat.AIUtils;
 import org.lwjgl.util.vector.Vector2f;
 
-public class loa_PDMissileAI extends loa_BaseMissile
+public class LoA_PDMissile_AI_AI extends LoA_BaseMissile_AI
 {
     public static final boolean DEBUG_MODE = false; // Default: false
     private static final float VELOCITY_DAMPING_FACTOR = 0.05f;
 
-    public loa_PDMissileAI(MissileAPI missile, ShipAPI launchingShip)
+    public LoA_PDMissile_AI_AI(MissileAPI missile, ShipAPI launchingShip)
     {
         super(missile, launchingShip);
         target = null; // Fixes a bug, and also ensures they ignore all manual targeting by the player or NPCs

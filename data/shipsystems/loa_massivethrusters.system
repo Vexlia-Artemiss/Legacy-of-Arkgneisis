@@ -3,7 +3,7 @@
 	"type":"ENGINE_MOD",
 	"aiType":"CUSTOM",
 	
-	"aiScript":"data.scripts.ai.loa_massivethrusters_ai",
+	"aiScript":"data.scripts.ai.LoA_MassiveThrusters_AI",
 	"statsScript":"data.scripts.shipsystems.loa_massivethrusters",
 	"runScriptWhileIdle":true,  # this means unapply() never gets called
 	

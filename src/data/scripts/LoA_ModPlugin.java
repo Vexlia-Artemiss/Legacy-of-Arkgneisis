@@ -23,13 +23,13 @@ import com.fs.starfarer.api.impl.campaign.procgen.Constellation;
 import com.fs.starfarer.api.impl.campaign.procgen.StarAge;
 import com.fs.starfarer.api.impl.campaign.shared.SharedData;
 import data.ids.LoA_Ids.LoA_Entities;
-import data.scripts.ai.al_siegemissile_ai;
-import data.scripts.ai.loa_CanMissileAI;
-import data.scripts.ai.loa_PDMissileAI;
-import data.scripts.ai.loa_RodMissileAI;
-import data.scripts.ai.loa_aoetorpedo_ai;
-import data.scripts.ai.loa_asteroid_ai;
-import data.scripts.ai.loa_conemissile_ai;
+import data.scripts.ai.LoA_SiegeMissile_AI;
+import data.scripts.ai.LoA_CanMissile_AI_AI;
+import data.scripts.ai.LoA_PDMissile_AI_AI;
+import data.scripts.ai.LoA_RodMissile_AI_AI;
+import data.scripts.ai.LoA_AOE_Torpedo_AI;
+import data.scripts.ai.LoA_Asteroid_AI;
+import data.scripts.ai.LoA_ConeMissile_AI;
 import data.scripts.campaign.*;
 import data.scripts.campaign.anarakaadIntroduction.LoA_ColonialFirstContactScript;
 import data.scripts.campaign.colonial.LoA_ColonialXenoDerelict;
@@ -232,19 +232,19 @@ public class LoA_ModPlugin extends BaseModPlugin
         switch (missile.getProjectileSpecId())
         {
             case SIEGE_MISSILE:
-                return new PluginPick<MissileAIPlugin>(new al_siegemissile_ai(missile, launchingShip), CampaignPlugin.PickPriority.MOD_SET);
+                return new PluginPick<MissileAIPlugin>(new LoA_SiegeMissile_AI(missile, launchingShip), CampaignPlugin.PickPriority.MOD_SET);
             case ROD_MISSILE:
-                return new PluginPick<MissileAIPlugin>(new loa_RodMissileAI(missile, launchingShip), CampaignPlugin.PickPriority.MOD_SET);
+                return new PluginPick<MissileAIPlugin>(new LoA_RodMissile_AI_AI(missile, launchingShip), CampaignPlugin.PickPriority.MOD_SET);
             case ASTEROID_MISSILE:
-                return new PluginPick<MissileAIPlugin>(new loa_asteroid_ai(missile), CampaignPlugin.PickPriority.MOD_SET);
+                return new PluginPick<MissileAIPlugin>(new LoA_Asteroid_AI(missile), CampaignPlugin.PickPriority.MOD_SET);
             case CAN_MISSILE:
-                return new PluginPick<MissileAIPlugin>(new loa_conemissile_ai(missile, launchingShip), CampaignPlugin.PickPriority.MOD_SET);
+                return new PluginPick<MissileAIPlugin>(new LoA_ConeMissile_AI(missile, launchingShip), CampaignPlugin.PickPriority.MOD_SET);
             case CAN_CAN:
-                return new PluginPick<MissileAIPlugin>(new loa_CanMissileAI(missile, launchingShip), CampaignPlugin.PickPriority.MOD_SET);
+                return new PluginPick<MissileAIPlugin>(new LoA_CanMissile_AI_AI(missile, launchingShip), CampaignPlugin.PickPriority.MOD_SET);
             case NEEDLE_MISSILE:
-                return new PluginPick<MissileAIPlugin>(new loa_PDMissileAI(missile, launchingShip), CampaignPlugin.PickPriority.MOD_SET);
+                return new PluginPick<MissileAIPlugin>(new LoA_PDMissile_AI_AI(missile, launchingShip), CampaignPlugin.PickPriority.MOD_SET);
             case MOSAIC_TORPEDO:
-                return new PluginPick<MissileAIPlugin>(new loa_aoetorpedo_ai(missile, launchingShip), CampaignPlugin.PickPriority.MOD_SET);
+                return new PluginPick<MissileAIPlugin>(new LoA_AOE_Torpedo_AI(missile, launchingShip), CampaignPlugin.PickPriority.MOD_SET);
             default:
                 return null;
         }
@@ -258,15 +258,15 @@ public class LoA_ModPlugin extends BaseModPlugin
         Global.getSector().addScript(new loa_adjust_markets_plugin());
 
         // Is this a standard game, or Nexerelin *not* Corvus mode?
-        boolean haveNexerelin = Global.getSettings().getModManager().isModEnabled("nexerelin");
-        if (haveNexerelin && !SectorManager.getManager().isCorvusMode()) {
+        boolean hasNexerelin = Global.getSettings().getModManager().isModEnabled("nexerelin");
+        if (hasNexerelin && !SectorManager.getManager().isCorvusMode()) {
             return;
         }
 
-        // Ok, then place our stations in vanilla star systems! (WIP)
-        new al_magec().generate(Global.getSector());
-        new al_mayasura().generate(Global.getSector());
-        new al_yma().generate(Global.getSector());
+        // Ok, then place our stations in vanilla star systems!
+//        new al_magec().generate(Global.getSector());
+//        new al_mayasura().generate(Global.getSector());
+//        new al_yma().generate(Global.getSector());
         new LoA_AnarakaadFactionsRelations().generate(Global.getSector());
 
 

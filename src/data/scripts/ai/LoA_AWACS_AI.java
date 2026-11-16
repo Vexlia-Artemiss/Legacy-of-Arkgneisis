@@ -14,7 +14,7 @@ import java.util.LinkedList;
 import java.util.Map;
 import java.util.Queue;
 
-public class loa_awacs_ai implements ShipSystemAIScript {
+public class LoA_AWACS_AI implements ShipSystemAIScript {
     //The range at which the AOE benefits are applied.
     //Ideally, you would remove this and import it from the system script instead, but I can't myself since I don't know how you've renamed it/placed it
     public static final float ACTIVE_RANGE = 1750f;

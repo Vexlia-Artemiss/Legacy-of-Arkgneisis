@@ -16,7 +16,7 @@ import org.lazywizard.lazylib.combat.AIUtils;
 import org.lazywizard.lazylib.combat.CombatUtils;
 import org.lwjgl.util.vector.Vector2f;
 
-public class loa_BaseMissile implements MissileAIPlugin, GuidedMissileAI
+public class LoA_BaseMissile_AI implements MissileAIPlugin, GuidedMissileAI
 {
     private static final float RETARGET_TIME = 0f;
 
@@ -135,7 +135,7 @@ public class loa_BaseMissile implements MissileAIPlugin, GuidedMissileAI
     protected float retargetTimer = RETARGET_TIME;
     protected CombatEntityAPI target;
 
-    public loa_BaseMissile(MissileAPI missile, ShipAPI launchingShip)
+    public LoA_BaseMissile_AI(MissileAPI missile, ShipAPI launchingShip)
     {
         this.missile = missile;
         this.launchingShip = launchingShip;

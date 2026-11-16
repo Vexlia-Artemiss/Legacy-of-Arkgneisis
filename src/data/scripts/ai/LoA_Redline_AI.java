@@ -1,18 +1,15 @@
 package data.scripts.ai;
 
-import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.util.IntervalUtil;
-import com.fs.starfarer.api.util.Misc;
-import data.scripts.shipsystems.loa_warspeed;
 import org.lazywizard.lazylib.MathUtils;
 import org.lwjgl.util.vector.Vector2f;
 
 /**
- * Handles the AI for the as-of-yet-unnamed speed boosting shipsystem that degrades over time
+ * Handles the AI for the as-of-yet-unnamed speed boosting shipsystem
  * @author Nicke535
  */
-public class loa_warspeed_ai implements ShipSystemAIScript {
+public class LoA_Redline_AI implements ShipSystemAIScript {
     //Internal variables
     private ShipSystemAPI system;
     private ShipAPI ship;
@@ -40,13 +37,6 @@ public class loa_warspeed_ai implements ShipSystemAIScript {
         if (tracker.intervalElapsed()) {
 			graceTracker += sinceLastTrackerElapse;
 			sinceLastTrackerElapse = 0f;
-			
-            //Gets the system's "defunctness"
-            float defunctLevel = 1f;
-            Object storedData = Global.getCombatEngine().getCustomData().get("loa_warspeed_defunctness"+ship.getId());
-            if (Global.getCombatEngine().getCustomData().get("loa_warspeed_defunctness"+ship.getId()) instanceof Float) {
-                defunctLevel = (float)storedData;
-            }
 
             //Basic data useful for several checks
             float ourWeaponRange = getLongestWeaponRange(ship);
@@ -58,14 +48,6 @@ public class loa_warspeed_ai implements ShipSystemAIScript {
             }
             boolean chasingTarget = ship.getAIFlags().hasFlag(ShipwideAIFlags.AIFlags.PURSUING) ||
                                     ship.getAIFlags().hasFlag(ShipwideAIFlags.AIFlags.HARASS_MOVE_IN);
-
-
-            //-- We almost have 0-flux bonus, and our speed bonus isn't higher than 50 anyhow: deactivate instantly --//
-            if (Misc.interpolate(loa_warspeed.MAX_SPEED_INCREASE, loa_warspeed.MIN_SPEED_INCREASE, defunctLevel) <= 50f &&
-                ship.getFluxLevel() < 0.05f) {
-                deactivateSystem();
-                return;
-            }
 
 
             //-- On approach to enemy, but not yet in range --//

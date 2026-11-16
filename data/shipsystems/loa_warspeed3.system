@@ -3,7 +3,7 @@
 	"type":"ENGINE_MOD",
 	"aiType":"BURN_DRIVE",
 	
-	#"aiScript":"data.scripts.ai.loa_warspeed_ai",
+	#"aiScript":"data.scripts.ai.LoA_Warspeed_AI",
 	"statsScript":"data.scripts.shipsystems.loa_warspeed3",
 	"runScriptWhileIdle":true,  # this means unapply() never gets called
 	

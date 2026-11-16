@@ -3,7 +3,7 @@
 	"type":"STAT_MOD",
 	"aiType":"WEAPON_BOOST",
 	
-	#"aiScript":"data.scripts.ai.loa_load_subspace_slug_ai",
+	#"aiScript":"data.scripts.ai.LoA_Load_SubspaceSlug_AI",
 	"statsScript":"data.scripts.shipsystems.loa_load_subspace_slug",
 	
 	#"weaponGlowColor":[255,50,50,155],

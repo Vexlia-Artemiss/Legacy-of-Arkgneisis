@@ -17,7 +17,7 @@ import java.util.List;
  * Let's see if this works out...
  * @author Nicke535
  */
-public class loa_fortressarmor_ai implements ShipSystemAIScript {
+public class LoA_FortressArmor_AI implements ShipSystemAIScript {
     //Is our debug mode on?
     private static final boolean DEBUG_MODE = false;
 

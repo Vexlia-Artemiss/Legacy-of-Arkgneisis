@@ -3,7 +3,7 @@
 	"type":"PHASE_CLOAK",
 	"aiType":"CUSTOM",
 	
-	"aiScript":"data.scripts.ai.loa_phasediveai",
+	"aiScript":"data.scripts.ai.LoA_PhaseDive_AI",
 	"statsScript":"data.scripts.shipsystems.loa_burstphasestats",
 	"runScriptWhilePaused":true, # only for the player's ship
 	"runScriptWhileIdle":true,  # this means unapply() never gets called

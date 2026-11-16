@@ -9,7 +9,7 @@ import org.lwjgl.util.vector.Vector2f;
 
 import java.awt.*;
 
-public class loa_NickeAmmoSwapperAI implements ShipSystemAIScript {
+public class LoA_NickeAmmoSwapper_AI implements ShipSystemAIScript {
 
     //Time the target's shields have to be down for the ship to consider swapping to HE rounds
     private static final float SHIELD_OPPORTUNITY_DOWNTIME = 2f;

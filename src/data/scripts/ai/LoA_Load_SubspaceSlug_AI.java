@@ -16,7 +16,7 @@ import java.util.Map;
  * Handles the AI for the subspace slug loader system
  * @author Nicke535
  */
-public class loa_load_subspace_slug_ai implements ShipSystemAIScript {
+public class LoA_Load_SubspaceSlug_AI implements ShipSystemAIScript {
     //How close we need to be to the target, relative to our weapon range
     //      200f would mean "within (weapon range + 200)", while -100f means "within (weapon range - 100)"
     private static final float WEAPON_RANGE_MARGIN = -100f;

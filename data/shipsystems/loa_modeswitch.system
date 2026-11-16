@@ -4,7 +4,7 @@
 	"aiType":"CUSTOM",
 	
 	"statsScript":"data.scripts.shipsystems.loa_wing_mode_swap",
-	"aiScript":"data.scripts.ai.loa_wing_mode_swap_ai",
+	"aiScript":"data.scripts.ai.LoA_WingMode_Swap_AI",
 	
 	#"canUseWhileRightClickSystemOn":true,
 	"runScriptWhileIdle":true,

@@ -18,7 +18,7 @@ import java.awt.*;
  * @author Explosion function by MesoTronik
  * @author Fusing logic by Nicke535
  */
-public class al_siegemissile_ai implements MissileAIPlugin, GuidedMissileAI {
+public class LoA_SiegeMissile_AI implements MissileAIPlugin, GuidedMissileAI {
     //Explosion/fuse configuration
     private static final float PROXIMITY_FUSE_RANGE = 60f;
     private static final int FRAG_COUNT = 16;
@@ -60,7 +60,7 @@ public class al_siegemissile_ai implements MissileAIPlugin, GuidedMissileAI {
     //  DATA COLLECTING //
     //////////////////////
     
-    public al_siegemissile_ai(MissileAPI missile, ShipAPI launchingShip) {
+    public LoA_SiegeMissile_AI(MissileAPI missile, ShipAPI launchingShip) {
         this.missile = missile;
         flightSpeed = missile.getMaxSpeed();
     }

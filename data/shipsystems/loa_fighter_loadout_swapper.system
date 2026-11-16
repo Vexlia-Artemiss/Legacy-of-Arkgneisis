@@ -3,7 +3,7 @@
 	"type":"STAT_MOD",
 	"aiType":"CUSTOM",
 	
-	"aiScript":"data.scripts.ai.loa_fighter_loadout_swapper_ai",
+	"aiScript":"data.scripts.ai.LoA_FighterLoadout_Swapper_AI",
 	"statsScript":"data.scripts.shipsystems.loa_fighter_loadout_swapper",
 
 	"runScriptWhileIdle":true,

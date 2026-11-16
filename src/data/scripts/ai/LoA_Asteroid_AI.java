@@ -4,11 +4,11 @@ import com.fs.starfarer.api.combat.MissileAIPlugin;
 import com.fs.starfarer.api.combat.MissileAPI;
 import com.fs.starfarer.api.combat.ShipCommand;
 
-public class loa_asteroid_ai implements MissileAIPlugin {
+public class LoA_Asteroid_AI implements MissileAIPlugin {
 
     private final MissileAPI missile;
 
-    public loa_asteroid_ai(MissileAPI missile) {
+    public LoA_Asteroid_AI(MissileAPI missile) {
         this.missile = missile;
     }
 

@@ -11,7 +11,7 @@ import org.lwjgl.util.vector.Vector2f;
 import java.util.ArrayList;
 import java.util.List;
 
-public class loa_moe_ai implements ShipSystemAIScript {
+public class LoA_Moe_AI implements ShipSystemAIScript {
     //Internal variables
     private ShipSystemAPI system;
     private ShipAPI ship;

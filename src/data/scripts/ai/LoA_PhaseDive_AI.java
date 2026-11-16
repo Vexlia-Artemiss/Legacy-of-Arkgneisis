@@ -10,7 +10,7 @@ import org.lazywizard.lazylib.combat.AIUtils;
 import org.lazywizard.lazylib.combat.CombatUtils;
 import org.lwjgl.util.vector.Vector2f;
 
-public class loa_phasediveai implements ShipSystemAIScript {
+public class LoA_PhaseDive_AI implements ShipSystemAIScript {
 
 	private ShipAPI ship;
 	private CombatEngineAPI engine;

@@ -15,7 +15,7 @@ import java.util.Map;
  * Simple AI for the Fighter Loadout Swapper
  * @author Nicke535
  */
-public class loa_fighter_loadout_swapper_ai implements ShipSystemAIScript {
+public class LoA_FighterLoadout_Swapper_AI implements ShipSystemAIScript {
     //Is our debug mode on?
     private static final boolean DEBUG_MODE = false;
 

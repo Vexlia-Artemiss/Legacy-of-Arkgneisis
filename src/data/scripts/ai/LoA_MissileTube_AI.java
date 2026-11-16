@@ -11,7 +11,7 @@ import org.lwjgl.util.vector.Vector2f;
 import java.util.ArrayList;
 import java.util.List;
 
-public class loa_missiletube_ai implements ShipSystemAIScript {
+public class LoA_MissileTube_AI implements ShipSystemAIScript {
     //How close is a valid target for using the shipsystem?
     private static final float RANGE = 2000f;
 

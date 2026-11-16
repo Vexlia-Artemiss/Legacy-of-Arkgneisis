@@ -12,7 +12,7 @@ import org.lwjgl.util.vector.Vector2f;
  *
  * @author Nicke535
  */
-public class loa_fleet_interface_ai implements ShipSystemAIScript {
+public class LoA_Fleet_Interface_AI implements ShipSystemAIScript {
     //Debug mode : when turned on, will print extra info the AI is considering (if any)
     //Currently does nothing, due to simplicity
     private static final boolean DEBUG_MODE = false;

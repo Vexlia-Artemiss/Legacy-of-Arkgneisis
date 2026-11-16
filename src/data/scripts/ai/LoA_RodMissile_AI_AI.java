@@ -3,7 +3,6 @@ package data.scripts.ai;
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.CombatEntityAPI;
 import com.fs.starfarer.api.combat.DamageType;
-import com.fs.starfarer.api.combat.GuidedMissileAI;
 import com.fs.starfarer.api.combat.MissileAPI;
 import com.fs.starfarer.api.combat.ShipAPI;
 import com.fs.starfarer.api.combat.ShipCommand;
@@ -15,53 +14,42 @@ import org.lazywizard.lazylib.combat.AIUtils;
 import org.lwjgl.util.vector.Vector2f;
 
 // Used for two stage missiles that perform combat entity substitution for the second stage
-public class loa_CanMissileAI extends loa_BaseMissile
+public class LoA_RodMissile_AI_AI extends LoA_BaseMissile_AI
 {
+    private static final float LOCK_ON_MAX_TIME = 1.5f;
     private static final float AIM_THRESHOLD = 0.5f;
     private static final float BURN_DELAY_MAX = 0.3f; // Max time until thrusting starts after target acquired
-    private static final float BURN_DELAY_MIN = 0.3f; // Min time until thrusting starts after target acquired
-    private static final float ENGINE_DEAD_TIME_MAX = 0.1f;  // Max time until engine burn starts
+    private static final float BURN_DELAY_MIN = 0.3f;  // Min time until thrusting starts after target acquired
+    private static final float ENGINE_DEAD_TIME_MAX = 0.1f; // Max time until engine burn starts
     private static final float ENGINE_DEAD_TIME_MIN = 0.05f; // Min time until engine burn starts
-    private static final float FIRE_INACCURACY = 5f;
+    private static final float FIRE_INACCURACY = 7.5f;
     private static final float FLARE_OFFSET = -9f;
-    private static final float MIRV_INACCURACY = 5f;
     private static final Color FLARE_COLOR = new Color(200, 165, 55, 255);
-    private static final Color SMOKE_COLOR = new Color(155, 145, 135, 75);
-    private static final boolean STAGE_ONE_EXPLODE = true;
-    private static final boolean STAGE_ONE_FLARE = false;
-    private static final boolean STAGE_ONE_TRANSFER_DAMAGE = false;
+    private static final Color SMOKE_COLOR = new Color(155, 145, 135, 150);
+    private static final boolean STAGE_ONE_EXPLODE = false;
+    private static final boolean STAGE_ONE_FLARE = true;
+    private static final boolean STAGE_ONE_TRANSFER_DAMAGE = true;
     private static final boolean STAGE_ONE_TRANSFER_MOMENTUM = true;
-    private static final boolean STAGE_ONE_CAN_PAUSE_FIRE_CYCLES = false; // If it can pause its firing cycles if target lock is lost
-    private static final int STAGE_ONE_NUM_FIRE_CYCLES = 3; // How many times it fires missiles
-    private static final int STAGE_ONE_SUBMUNITIONS_PER_FIRE_CYCLE = 1; // How many missiles it fires per "cycle"
-    private static final float STAGE_ONE_FIRE_CYCLE_DELAY = 0.5f; // How long between each set of missiles
-    private static final float STAGE_ONE_EXPIRATION_DELAY = 1f; // How long the missile will stick around after its done firing
-    private static final String STAGE_TWO_SOUND_ID = "loa_cone_launch";
-    private static final String STAGE_TWO_WEAPON_ID = "al_cone";
+    private static final String STAGE_TWO_WEAPON_ID = "loa_rod_rocket";
     private static final float VELOCITY_DAMPING_FACTOR = 0.15f;
     private static final Vector2f ZERO = new Vector2f();
+    private float lifetimer;
     private float burnDelayTimer;
     private float engineDeadTimer;
-    private float sequentialFireTimer;
-    private float expireTimer;
     private final float inaccuracy;
-    private int fireCyclesLeft;
     private boolean lockedOn = false;
     private boolean readyToFly = false;
-    private boolean expiring = false;
     protected final float eccmMult;     // How much ECCM affects accuracy
 
-    public loa_CanMissileAI(MissileAPI missile, ShipAPI launchingShip)
+    public LoA_RodMissile_AI_AI(MissileAPI missile, ShipAPI launchingShip)
     {
         super(missile, launchingShip);
 
+        this.lifetimer = LOCK_ON_MAX_TIME - (float) Math.random() * 0.25f;
         burnDelayTimer = MathUtils.getRandomNumberInRange(BURN_DELAY_MIN, BURN_DELAY_MAX);
         engineDeadTimer = MathUtils.getRandomNumberInRange(ENGINE_DEAD_TIME_MIN, ENGINE_DEAD_TIME_MAX);
 
-        eccmMult = 0.75f;
-
-        fireCyclesLeft = STAGE_ONE_NUM_FIRE_CYCLES;
-        sequentialFireTimer = 0f; // First shot is fired instantly, don't change this line
+        eccmMult = 0.6f;
 
         inaccuracy = MathUtils.getRandomNumberInRange(-FIRE_INACCURACY, FIRE_INACCURACY);
     }
@@ -84,9 +72,69 @@ public class loa_CanMissileAI extends loa_BaseMissile
     @Override
     public void advance(float amount)
     {
-        if (missile.isFading() || missile.isFizzling())
+        if (Global.getCombatEngine().isPaused())
         {
             return;
+        }
+
+        lifetimer -= amount;
+        if (lifetimer <= 0f)
+        // "Boost" (create new missile)... When the lock on max timer expires edition
+        {
+            MissileAPI newMissile;
+            if (STAGE_ONE_TRANSFER_MOMENTUM)
+            {
+                newMissile = (MissileAPI) Global.getCombatEngine().spawnProjectile(launchingShip,
+                        missile.getWeapon(), STAGE_TWO_WEAPON_ID,
+                        missile.getLocation(), missile.getFacing(), missile.getVelocity());
+                newMissile.setAngularVelocity(missile.getAngularVelocity());
+            }
+            else
+            {
+                newMissile = (MissileAPI) Global.getCombatEngine().spawnProjectile(launchingShip,
+                        missile.getWeapon(), STAGE_TWO_WEAPON_ID,
+                        missile.getLocation(), missile.getFacing(), ZERO);
+            }
+
+            newMissile.setFromMissile(true);
+
+            // Transfer any damage the missile has incurred if so desired
+            if (STAGE_ONE_TRANSFER_DAMAGE)
+            {
+                newMissile.setEmpResistance(missile.getEmpResistance());
+                float damageToDeal = missile.getMaxHitpoints() - missile.getHitpoints();
+                if (damageToDeal > 0f)
+                {
+                    Global.getCombatEngine().applyDamage(newMissile, missile.getLocation(), damageToDeal,
+                            DamageType.FRAGMENTATION, 0f, true, false, missile.getSource());
+                }
+            }
+
+            // GFX on the spot of the switcheroo if desired
+            // Remove old missile
+            if (STAGE_ONE_EXPLODE)
+            {
+                Global.getCombatEngine().addSmokeParticle(missile.getLocation(), missile.getVelocity(), 60f, 0.75f, 0.75f, SMOKE_COLOR);
+                Global.getCombatEngine().applyDamage(missile, missile.getLocation(), missile.getHitpoints() * 100f,
+                        DamageType.FRAGMENTATION, 0f, false, false, missile);
+            }
+            else if (STAGE_ONE_FLARE)
+            {
+                Vector2f offset = new Vector2f(FLARE_OFFSET, 0f);
+                VectorUtils.rotate(offset, missile.getFacing(), offset);
+                Vector2f.add(offset, missile.getLocation(), offset);
+                Global.getCombatEngine().addHitParticle(offset, missile.getVelocity(), 100f, 0.5f, 0.25f, FLARE_COLOR);
+                Global.getCombatEngine().removeEntity(missile);
+            }
+            else
+            {
+                Global.getCombatEngine().removeEntity(missile);
+            }
+
+            if (missile.isFading() || missile.isFizzling())
+            {
+                return;
+            }
         }
 
         // Do not fly until we have both aimed correctly and finished engineDeadTimer
@@ -100,12 +148,8 @@ public class loa_CanMissileAI extends loa_BaseMissile
                     readyToFly = true;
                 }
             }
-        }
 
-        if (!lockedOn || STAGE_ONE_CAN_PAUSE_FIRE_CYCLES)
-        {
             // If we have a valid target, turn to face desired intercept point
-            lockedOn = false;
             if (acquireTarget(amount))
             {
                 float distance = MathUtils.getDistance(target.getLocation(), missile.getLocation());
@@ -122,6 +166,7 @@ public class loa_CanMissileAI extends loa_BaseMissile
                         MathUtils.clampAngle(VectorUtils.getAngle(missile.getLocation(), guidedTarget) + getInaccuracyAfterECCM()));
                 float absDAng = Math.abs(angularDistance);
 
+                missile.giveCommand(ShipCommand.ACCELERATE);
                 missile.giveCommand(angularDistance < 0 ? ShipCommand.TURN_RIGHT : ShipCommand.TURN_LEFT);
 
                 if (absDAng < Math.abs(missile.getAngularVelocity()) * VELOCITY_DAMPING_FACTOR)
@@ -137,78 +182,32 @@ public class loa_CanMissileAI extends loa_BaseMissile
         }
 
         // Pointed at desired intercept point, waiting for boost
-        // Decelerate missile in the meantime
-        if (burnDelayTimer > 0f)
+        // Accelerate missile in the meantime
+        else if (burnDelayTimer > 0f)
         {
             burnDelayTimer -= amount;
-            missile.giveCommand(ShipCommand.DECELERATE);
-            return;
+            missile.giveCommand(ShipCommand.ACCELERATE);
         }
 
         // "Boost" (create new missile)
-        if (lockedOn && fireCyclesLeft > 0)
+        else
         {
-            sequentialFireTimer -= amount;
-            if (sequentialFireTimer > 0f)
-            {
-                return;
-            }
-
             MissileAPI newMissile;
             if (STAGE_ONE_TRANSFER_MOMENTUM)
             {
-                for (int i = 0; i < STAGE_ONE_SUBMUNITIONS_PER_FIRE_CYCLE; i++)
-                {
-                    float angle = missile.getFacing() + (i - 1) * 10f + MathUtils.getRandomNumberInRange(-MIRV_INACCURACY, MIRV_INACCURACY);
-                    if (angle < 0f)
-                    {
-                        angle += 360f;
-                    }
-                    else if (angle >= 360f)
-                    {
-                        angle -= 360f;
-                    }
-                    MathUtils.getPointOnCircumference(missile.getLocation(), 5f, angle);
-
-                    newMissile = (MissileAPI) Global.getCombatEngine().spawnProjectile(launchingShip,
-                            missile.getWeapon(), STAGE_TWO_WEAPON_ID,
-                            missile.getLocation(), angle, missile.getVelocity());
-                    newMissile.setAngularVelocity(missile.getAngularVelocity());
-
-                     Vector2f vel = new Vector2f();
-                    vel.set(((float) Math.random() * 1f + 0.25f) * 25f, 0f);
-                    VectorUtils.rotate(vel, MathUtils.getRandomNumberInRange(-15f, 15f) + missile.getFacing() + 180f, vel);
-                    Global.getCombatEngine().addSmokeParticle(missile.getLocation(), vel, 60f, 0.75f, 0.75f, SMOKE_COLOR);
-                }
+                newMissile = (MissileAPI) Global.getCombatEngine().spawnProjectile(launchingShip,
+                        missile.getWeapon(), STAGE_TWO_WEAPON_ID,
+                        missile.getLocation(), missile.getFacing(), missile.getVelocity());
+                newMissile.setAngularVelocity(missile.getAngularVelocity());
             }
             else
             {
-                for (int i = 0; i < STAGE_ONE_SUBMUNITIONS_PER_FIRE_CYCLE; i++)
-                {
-                    float angle = missile.getFacing() + (i - 1) * 10f + MathUtils.getRandomNumberInRange(-MIRV_INACCURACY, MIRV_INACCURACY);
-                    if (angle < 0f)
-                    {
-                        angle += 360f;
-                    }
-                    else if (angle >= 360f)
-                    {
-                        angle -= 360f;
-                    }
-                    MathUtils.getPointOnCircumference(missile.getLocation(), 5f, angle);
-
-                    newMissile = (MissileAPI) Global.getCombatEngine().spawnProjectile(launchingShip,
-                            missile.getWeapon(), STAGE_TWO_WEAPON_ID,
-                            missile.getLocation(), angle, ZERO);
-
-                     Vector2f vel = new Vector2f();
-                    vel.set(((float) Math.random() * 1f + 0.25f) * 25f, 0f);
-                    VectorUtils.rotate(vel, MathUtils.getRandomNumberInRange(-15f, 15f) + missile.getFacing() + 180f, vel);
-                    Global.getCombatEngine().addSmokeParticle(missile.getLocation(), vel, 60f, 0.75f, 0.75f, SMOKE_COLOR);
-                }
-
-                newMissile.setFromMissile(true);
-                ((GuidedMissileAI) newMissile.getMissileAI()).setTarget(target);
+                newMissile = (MissileAPI) Global.getCombatEngine().spawnProjectile(launchingShip,
+                        missile.getWeapon(), STAGE_TWO_WEAPON_ID,
+                        missile.getLocation(), missile.getFacing(), ZERO);
             }
+
+            newMissile.setFromMissile(true);
 
             // Transfer any damage the missile has incurred if so desired
             if (STAGE_ONE_TRANSFER_DAMAGE)
@@ -222,43 +221,25 @@ public class loa_CanMissileAI extends loa_BaseMissile
                 }
             }
 
-            Global.getSoundPlayer().playSound(STAGE_TWO_SOUND_ID, 1f, 1f, missile.getLocation(), missile.getVelocity());
-
-            // Missile will start the expiration process once it's fired all of its submunitions
-            fireCyclesLeft--;
-            sequentialFireTimer = STAGE_ONE_FIRE_CYCLE_DELAY;
-            if (fireCyclesLeft <= 0)
+            // GFX on the spot of the switcheroo if desired
+            // Remove old missile
+            if (STAGE_ONE_EXPLODE)
             {
-                expiring = true;
-                expireTimer = STAGE_ONE_EXPIRATION_DELAY;
+                Global.getCombatEngine().addSmokeParticle(missile.getLocation(), missile.getVelocity(), 60f, 0.75f, 0.75f, SMOKE_COLOR);
+                Global.getCombatEngine().applyDamage(missile, missile.getLocation(), missile.getHitpoints() * 100f,
+                        DamageType.FRAGMENTATION, 0f, false, false, missile);
             }
-        }
-
-        // Expiration phase
-        if (expiring)
-        {
-            expireTimer -= amount;
-            if (expireTimer <= 0f)
+            else if (STAGE_ONE_FLARE)
             {
-                // GFX on the spot of the switcheroo if desired
-                // Remove old missile
-                if (STAGE_ONE_EXPLODE)
-                {
-                    Global.getCombatEngine().applyDamage(missile, missile.getLocation(), missile.getHitpoints() * 100f,
-                            DamageType.FRAGMENTATION, 0f, false, false, missile);
-                }
-                else if (STAGE_ONE_FLARE)
-                {
-                    Vector2f offset = new Vector2f(FLARE_OFFSET, 0f);
-                    VectorUtils.rotate(offset, missile.getFacing(), offset);
-                    Vector2f.add(offset, missile.getLocation(), offset);
-                    Global.getCombatEngine().addHitParticle(offset, missile.getVelocity(), 100f, 0.5f, 0.25f, FLARE_COLOR);
-                    Global.getCombatEngine().removeEntity(missile);
-                }
-                else
-                {
-                    Global.getCombatEngine().removeEntity(missile);
-                }
+                Vector2f offset = new Vector2f(FLARE_OFFSET, 0f);
+                VectorUtils.rotate(offset, missile.getFacing(), offset);
+                Vector2f.add(offset, missile.getLocation(), offset);
+                Global.getCombatEngine().addHitParticle(offset, missile.getVelocity(), 100f, 0.5f, 0.25f, FLARE_COLOR);
+                Global.getCombatEngine().removeEntity(missile);
+            }
+            else
+            {
+                Global.getCombatEngine().removeEntity(missile);
             }
         }
     }
@@ -285,7 +266,6 @@ public class loa_CanMissileAI extends loa_BaseMissile
             {
                 setTarget(findBestTarget(true));
             }
-
             if (target == null)
             {
                 return false;
@@ -327,7 +307,6 @@ public class loa_CanMissileAI extends loa_BaseMissile
      *
      * @param allowDroneOrFighter True if looking for an alternate target
      * (normally it refuses to target fighters or drones)
-     *
      * @return
      */
     protected ShipAPI findBestTarget(boolean allowDroneOrFighter)

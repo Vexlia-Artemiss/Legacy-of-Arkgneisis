@@ -17,7 +17,7 @@ import java.util.List;
  * Where we rammin', boys?
  * @author Nicke535
  */
-public class loa_massivethrusters_ai implements ShipSystemAIScript {
+public class LoA_MassiveThrusters_AI implements ShipSystemAIScript {
     //Debug mode for printing out a lot of extra data
     private static final boolean DEBUG_MODE = false;
 

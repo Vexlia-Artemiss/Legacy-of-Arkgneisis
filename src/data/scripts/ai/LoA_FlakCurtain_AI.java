@@ -11,7 +11,7 @@ import org.lwjgl.util.vector.Vector2f;
  * Handles the AI for the loa_aoeSpewerStats script and its related system
  * @author Nicke535
  */
-public class loa_flakcurtain_ai implements ShipSystemAIScript {
+public class LoA_FlakCurtain_AI implements ShipSystemAIScript {
     //Enable if the shipsystem is a toggle, disable otherwise
     private static final boolean TOGGLEABLE = false;
 

@@ -4,7 +4,7 @@
 	"aiType":"CUSTOM",
 	
 	"statsScript":"data.scripts.shipsystems.loa_shield_destabilizer_system",
-	"aiScript":"data.scripts.ai.loa_shield_destabilizer_ai",
+	"aiScript":"data.scripts.ai.LoA_Shield_Destabilizer_AI",
 	
 	#"canUseWhileRightClickSystemOn":true,
 	"runScriptWhileIdle":true,

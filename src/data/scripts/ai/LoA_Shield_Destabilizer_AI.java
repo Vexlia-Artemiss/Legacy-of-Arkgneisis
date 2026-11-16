@@ -12,7 +12,7 @@ import org.lwjgl.util.vector.Vector2f;
  *
  * @author Nicke535
  */
-public class loa_shield_destabilizer_ai implements ShipSystemAIScript {
+public class LoA_Shield_Destabilizer_AI implements ShipSystemAIScript {
     //Range of the system
     private static final float SYSTEM_RANGE = 3000f;
 

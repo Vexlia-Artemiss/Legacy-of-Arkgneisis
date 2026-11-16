@@ -17,7 +17,7 @@ import java.util.List;
  * Handles the AI for the loa_aoeSpewerStats script and its related system
  * @author Nicke535
  */
-public class loa_wing_mode_swap_ai implements ShipSystemAIScript {
+public class LoA_WingMode_Swap_AI implements ShipSystemAIScript {
     //Memory note:
     // - Mode 0: Defense
     // - Mode 1: Range
