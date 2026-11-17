@@ -3,8 +3,8 @@
 	"type":"STAT_MOD",
 	"aiType":"CUSTOM",
 	
-	"aiScript":"data.scripts.ai.LoA_Fleet_Interface_AI",
-	"statsScript":"data.scripts.shipsystems.loa_fleet_interface",
+	"aiScript":"loa.shipsystems.ai.LoA_Fleet_Interface_AI",
+	"statsScript":"loa.shipsystems.loa_fleet_interface",
 	
 	#"weaponGlowColor":[255,50,50,155],
 	#"weaponTypes":[BALLISTIC, ENERGY],

@@ -3,8 +3,8 @@ loa_anargaia_station,Anargaia,,,,5,,,"station, sub_item, starfortress, unraidabl
 radius:70,
 variant:loa_arscapitol_core_variant,
 fleetName:Anargaia
-}",graphics/arkleg/icons/industry/loa_anargaia.png,data.scripts.campaign.industries.LoA_Anargaia_Industry,"Elusive to the point of myth, and the central pillar to the Society's web of logistics and command, Anargaia is a ship unlike any in the sector. Utterly gargantuan, and horrifically well armed, it wanders between stars on the back of an antiquated method of FTL, spreading chaos wherever it goes.",2030
-loa_void_extraction,Void Extraction,45,90,,4,,,industry,,graphics/arkleg/icons/industry/loa_voidextraction.png,data.scripts.campaign.industries.LoA_Void_Extraction_Industry,"Exploiting the relative ease with which materials can be handled in a zero-G environment, this collection of industries breaks apart asteroids, siphons gas clouds, and grows crops in hydroponic arrays to provide the local economy with a reliable source of basic resources.
+}",graphics/arkleg/icons/industry/loa_anargaia.png,loa.campaign.industries.LoA_Anargaia_Industry,"Elusive to the point of myth, and the central pillar to the Society's web of logistics and command, Anargaia is a ship unlike any in the sector. Utterly gargantuan, and horrifically well armed, it wanders between stars on the back of an antiquated method of FTL, spreading chaos wherever it goes.",2030
+loa_void_extraction,Void Extraction,45,90,,4,,,industry,,graphics/arkleg/icons/industry/loa_voidextraction.png,loa.campaign.industries.LoA_Void_Extraction_Industry,"Exploiting the relative ease with which materials can be handled in a zero-G environment, this collection of industries breaks apart asteroids, siphons gas clouds, and grows crops in hydroponic arrays to provide the local economy with a reliable source of basic resources.
 
 While plundering the depths of space is a fairly efficient way to obtain material, it scales poorly compared to more traditional industries supplied with vast quantities of manpower.",2020
 loa_asteroid_orbitalstation,Orbital Station - Society,50,90,,3,,loa_asteroid_battlestation,"station, sub_item, unraidable, structure","{
@@ -28,4 +28,4 @@ fleetName:Star Fortress,
 }",graphics/icons/industry/battlestation.png,com.fs.starfarer.api.impl.campaign.econ.impl.OrbitalStation,"A makeshift space station built into an asteroid, featuring heavy armor and firepower, a seeded network of trapped asteroids, and a compliment of Regolith class drones.
 
 Must be reduced before invasions or bombardment can be attempted.",2010
-loa_colonial_core_base,Colonial Expedition,90,120,,10,,,"command, unraidable, tactical_bombardment, industry",,graphics/icons/industry/military_base.png,data.scripts.campaign.industries.LoA_CorewardBase_Industry,A Colonial armada guards this station from their many enemies.,2500
+loa_colonial_core_base,Colonial Expedition,90,120,,10,,,"command, unraidable, tactical_bombardment, industry",,graphics/icons/industry/military_base.png,loa.campaign.industries.LoA_CorewardBase_Industry,A Colonial armada guards this station from their many enemies.,2500

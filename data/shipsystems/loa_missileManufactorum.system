@@ -3,8 +3,8 @@
 	"type":"STAT_MOD",
 	"aiType":"CUSTOM",
 	
-	"aiScript":"data.scripts.ai.LoA_MissileManufactorum_AI",
-	"statsScript":"data.scripts.shipsystems.loa_missileManufactorumStats",
+	"aiScript":"loa.shipsystems.ai.LoA_MissileManufactorum_AI",
+	"statsScript":"loa.shipsystems.loa_missileManufactorumStats",
 	
 	"useSound":"loa_missilefactory_start",
 	"loopSound":"loa_missilefactory_loop",

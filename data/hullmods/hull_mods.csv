@@ -1,48 +1,48 @@
 name,id,tier,rarity,tech/manufacturer,tags,uiTags,base value,unlocked,hidden,hiddenEverywhere,cost_frigate,cost_dest,cost_cruiser,cost_capital,script,desc,short,sprite
 ,,,,,,,,,,,,,,,,,,
-Electromagnetic Mastery,loa_hfmounts,,,Exodus Initiative,,,,,TRUE,,0,0,0,0,data.hullmods.LoA_HFWeaponMounts,"Though rather crudely constructed, the design of this vessel displays an almost unparalleled understanding of electromagnetism.
+Electromagnetic Mastery,loa_hfmounts,,,Exodus Initiative,,,,,TRUE,,0,0,0,0,loa.hullmods.LoA_HFWeaponMounts,"Though rather crudely constructed, the design of this vessel displays an almost unparalleled understanding of electromagnetism.
 
 Suspended weapon mounts increase weapon range by %s and reduce weapon recoil and spread by %s
 
 Ionic thrusters can more effectively utilize excess flux dissipation compared to most other forms of propulsion, yielding a %s/%s/%s/%s bonus to zero-flux speed boost, scaling up with hullsize. This feature has to be manually throttled whenever %s is installed to prevent catastrophic failure of the thrusters.",,graphics/arkleg/hullmods/loa_emm.png
-Gravimetric Targeting Mast,loa_microgravmast,,,Exodus Initiative,,,,,TRUE,,0,0,0,0,data.hullmods.LoA_MicroGravMast,"A large, tesselating plate of sensitive graviton detectors tied into a highly specialized targeting suite extends the range of this ship's weapons by %s. As a side effect, rapid shifts in the user's geometric profile tend to disrupt the sensors, requiring the traverse speed of any mounted weapons to be limited by %s, likely explaining why this technology never saw widespread adoption within the domain of man.
+Gravimetric Targeting Mast,loa_microgravmast,,,Exodus Initiative,,,,,TRUE,,0,0,0,0,loa.hullmods.LoA_MicroGravMast,"A large, tesselating plate of sensitive graviton detectors tied into a highly specialized targeting suite extends the range of this ship's weapons by %s. As a side effect, rapid shifts in the user's geometric profile tend to disrupt the sensors, requiring the traverse speed of any mounted weapons to be limited by %s, likely explaining why this technology never saw widespread adoption within the domain of man.
 ",,graphics/arkleg/hullmods/loa_microgravmast.png
-Spatial Lensing,loa_spatiallensing,,,Salvation Initiative,,,,,TRUE,,0,0,0,0,data.hullmods.LoA_SpatialLensing,"A networked subsystem which focuses and extends the effective range of directed energy weapons by warping the fabric of spacetime. High-yield weapons will suffer diminishing returns as the array struggles to contain their destructive energies.
+Spatial Lensing,loa_spatiallensing,,,Salvation Initiative,,,,,TRUE,,0,0,0,0,loa.hullmods.LoA_SpatialLensing,"A networked subsystem which focuses and extends the effective range of directed energy weapons by warping the fabric of spacetime. High-yield weapons will suffer diminishing returns as the array struggles to contain their destructive energies.
 
 Range of energy weapons increased by %s.
 Incompatible with Advanced Optics.",,graphics/arkleg/hullmods/loa_spatiallensing.png
-HULLMOD CONFLICT,loa_errormod,,,,,,,,TRUE,,0,0,0,0,data.hullmods.LoA_ErrorMod,"%s, this hullmod cannot be intalled on this ship or conflict with another previously installed hullmod.",,graphics/icons/intel/investigation.png
-Monkey Model,loa_monkeymodel,,,,,,,,TRUE,,0,0,0,0,data.hullmods.LoA_MonkeyModel,"This ship was constructed for the purpose of export, many of the highest spec subsystems have been replaced with cheaper alternatives, and any classified hardware has been removed. On the plus side, the lower-end hardware requires %s/%s/%s/%s fewer supplies to deploy than a typical example of this class.",,graphics/arkleg/hullmods/LoA_MonkeyModel.png
-Integrated Mount Clusters,loa_integratedmounts,,,Exodus Initiative,offensive,Weapons,,,TRUE,,0,0,0,0,data.hullmods.LoA_IntegratedMounts,"Careful grouping of this ship's weapon mounts allows much of the internal infrastructure to be shared between them.
+HULLMOD CONFLICT,loa_errormod,,,,,,,,TRUE,,0,0,0,0,loa.hullmods.LoA_ErrorMod,"%s, this hullmod cannot be intalled on this ship or conflict with another previously installed hullmod.",,graphics/icons/intel/investigation.png
+Monkey Model,loa_monkeymodel,,,,,,,,TRUE,,0,0,0,0,loa.hullmods.LoA_MonkeyModel,"This ship was constructed for the purpose of export, many of the highest spec subsystems have been replaced with cheaper alternatives, and any classified hardware has been removed. On the plus side, the lower-end hardware requires %s/%s/%s/%s fewer supplies to deploy than a typical example of this class.",,graphics/arkleg/hullmods/LoA_MonkeyModel.png
+Integrated Mount Clusters,loa_integratedmounts,,,Exodus Initiative,offensive,Weapons,,,TRUE,,0,0,0,0,loa.hullmods.LoA_IntegratedMounts,"Careful grouping of this ship's weapon mounts allows much of the internal infrastructure to be shared between them.
 Reduces the Ordinance Point cost of mounting medium weapons by %s",,graphics/arkleg/hullmods/loa_clustermounts.png
-Reinforced Mount Suspension,loamt_suspendedmounts,1,,Exodus Initiative,offensive,Weapons,5000,,,,3,5,7,10,data.hullmods.LoAMT_SuspendedMounts,"Reinforces the existing turret suspension with additional magnetic shocks.
+Reinforced Mount Suspension,loamt_suspendedmounts,1,,Exodus Initiative,offensive,Weapons,5000,,,,3,5,7,10,loa.hullmods.LoAMT_SuspendedMounts,"Reinforces the existing turret suspension with additional magnetic shocks.
 
 Reduces weapon recoil by %s.
 
 Can only be installed on Exodus Initiative hulls.",,graphics/arkleg/hullmods/loa_suspendedmounts.png
-Up-Scaled Shield Core,loamt_shieldcoreupgrade,1,,Exodus Initiative,defensive,Shields,10000,,,,4,8,12,20,data.hullmods.LoAMT_ShieldCoreUpgrade,"Replaces the hull's undersized shield core with one more appropriate for its tonnage.
+Up-Scaled Shield Core,loamt_shieldcoreupgrade,1,,Exodus Initiative,defensive,Shields,10000,,,,4,8,12,20,loa.hullmods.LoAMT_ShieldCoreUpgrade,"Replaces the hull's undersized shield core with one more appropriate for its tonnage.
 
 Improves shield efficiency by %s.
 Increases shield upkeep by %s.
 
 Can only be installed on Exodus Initiative hulls.",,graphics/arkleg/hullmods/loa_shieldcore.png
-Modulated Injector,loamt_modulatedinjectors,1,,Exodus Initiative,engines,Engines,7500,,TRUE,,3,9,15,30,data.hullmods.LoAMT_ModulatedInjectors,"Advanced flow regulators and a comprehensive re-tuning of the sub-light fuel injectors to enhance combat performance at the expense of cruising speed.
+Modulated Injector,loamt_modulatedinjectors,1,,Exodus Initiative,engines,Engines,7500,,TRUE,,3,9,15,30,loa.hullmods.LoAMT_ModulatedInjectors,"Advanced flow regulators and a comprehensive re-tuning of the sub-light fuel injectors to enhance combat performance at the expense of cruising speed.
 
 Increases top speed by %s su/second.
 Decreases zero-flux speed bonus by %s su/second.
 
 Can only be installed on Exodus Initiative hulls.",,graphics/arkleg/hullmods/loa_modulatedinjectors.png
-Society Riggers,loa_societyriggers,,,Anarakis Reparations Society,,,12000,,TRUE,,0,0,0,0,data.hullmods.LoA_SocietyRiggers,"Some members of the ARS go their entire lives without ever touching solid ground. With this lifestyle comes a slew of unique insights into keeping a starship running, even when it shouldn't be.
+Society Riggers,loa_societyriggers,,,Anarakis Reparations Society,,,12000,,TRUE,,0,0,0,0,loa.hullmods.LoA_SocietyRiggers,"Some members of the ARS go their entire lives without ever touching solid ground. With this lifestyle comes a slew of unique insights into keeping a starship running, even when it shouldn't be.
 
 Reduces the chance of malfunctions caused by low combat readiness by %s and increases the rate malfunctions are repaired by %s.",,graphics/arkleg/hullmods/loa_societyriggers.png
-Tandem Flux Grid,loamt_tandemcore,1,,Exodus Initiative,special,Special,,,,,8,15,20,35,data.hullmods.LoAMT_TandemCore,"Installs a subordinate flux core, %s the effectiveness of Vents and Capacitors.
+Tandem Flux Grid,loamt_tandemcore,1,,Exodus Initiative,special,Special,,,,,8,15,20,35,loa.hullmods.LoAMT_TandemCore,"Installs a subordinate flux core, %s the effectiveness of Vents and Capacitors.
 
 Introduces a chance for short %s when generating roughly %s of your total flux capacity over a 3s period.
 
 Reduces cargo space by %s/%s/%s/%s depending on hull size to house the new core.
 
 Can only be installed on Exodus Initiative hulls.",,graphics/arkleg/hullmods/loa_tandemcore.png
-Flooded Injectors,loamt_floodedinjectors,1,,Exodus Initiative,engines,Engines,12500,,,,5,10,15,25,data.hullmods.LoAMT_FloodedInjectors,"Overrides solenoid limiters and saturates them with ions, dramatically improving flight characteristics at the cost of thruster longevity. Additionally, the excess of charged particles dumped into the surrounding space make resolving targeting data at extended ranges almost impossible.
+Flooded Injectors,loamt_floodedinjectors,1,,Exodus Initiative,engines,Engines,12500,,,,5,10,15,25,loa.hullmods.LoAMT_FloodedInjectors,"Overrides solenoid limiters and saturates them with ions, dramatically improving flight characteristics at the cost of thruster longevity. Additionally, the excess of charged particles dumped into the surrounding space make resolving targeting data at extended ranges almost impossible.
 
 Allows the zero-flux speed boost to take effect regardless of flux level.
 Increases top speed by %s/%s/%s/%s depending on hull size, with a corresponding increase in acceleration.
@@ -53,29 +53,29 @@ Engine malfunctions begin as soon as CR starts to decay.
 Incompatible with %s.
 
 Can only be installed on Exodus Initiative hulls.",,graphics/arkleg/hullmods/loa_floodedinjectors.png
-Linked Hull,loa_linkedhull,,,,,,,,TRUE,TRUE,0,0,0,0,data.hullmods.LoA_LinkedHull,Mirrors certain aspects between the parent and child hulls.,,graphics/hullmods/vast_bulk.png
-Secondary Containment Field,loa_secondaryfield,,,Colonial Initiative,,,,,TRUE,,0,0,0,0,data.hullmods.LoA_SecondaryField,Increases the range of non-PD projectile energy weapons by %s.,,graphics/arkleg/hullmods/loa_secondaryfield.png
-Exodus Missile Fix,loamt_missilefix,,,Exodus Initiative,,,,,TRUE,TRUE,0,0,0,0,data.hullmods.LoAMT_MissileFix,Slightly improves the live-time of missiles to compensate for the ARS tendency to mount them sideways.,,graphics/arkleg/hullmods/loa_emm.png
+Linked Hull,loa_linkedhull,,,,,,,,TRUE,TRUE,0,0,0,0,loa.hullmods.LoA_LinkedHull,Mirrors certain aspects between the parent and child hulls.,,graphics/hullmods/vast_bulk.png
+Secondary Containment Field,loa_secondaryfield,,,Colonial Initiative,,,,,TRUE,,0,0,0,0,loa.hullmods.LoA_SecondaryField,Increases the range of non-PD projectile energy weapons by %s.,,graphics/arkleg/hullmods/loa_secondaryfield.png
+Exodus Missile Fix,loamt_missilefix,,,Exodus Initiative,,,,,TRUE,TRUE,0,0,0,0,loa.hullmods.LoAMT_MissileFix,Slightly improves the live-time of missiles to compensate for the ARS tendency to mount them sideways.,,graphics/arkleg/hullmods/loa_emm.png
 Linked Hull,,,,,,,,,,,,,,,,,,
-Internal Drydocks,loa_ship_factory,,,Exodus Initiative,logistic,Logistic,,,TRUE,,0,0,0,0,data.hullmods.LoA_ShipFactory,Periodically launches ships to reinforce allied fleets.,,graphics/arkleg/hullmods/loa_emm.png
-Ramming Prow,loa_supermassiveram,,,Exodus Initiative,defensive,Armor,,,TRUE,,0,0,0,0,data.hullmods.LoA_SupermassiveRam,Causes the prow module to take minimal damage when Massive Burn is activated.,,graphics/arkleg/hullmods/loa_emm.png
-Capital Missile Launcher,loa_fakemissiletubes,,,Exodus Initiative,offensive,Missiles,,,TRUE,TRUE,0,0,0,0,data.hullmods.LoA_FakeMissileTubes,This ship is equipped with a set of built-in missile tubes that can deploy a variety of ordinance depending on the situation.,,graphics/arkleg/hullmods/loa_emm.png
-Enigmatic Targeting Computer,loa_enigmacomputer,,,Exodus Initiative,offensive,Targeting,,,TRUE,,0,0,0,0,data.hullmods.LoA_EnigmaComputer,"A targeting suite operated by Anargaia's Enigma Core. Nobody is entirely certain about how it works, but the results speak for themselves.",,graphics/arkleg/hullmods/loa_emm.png
-Asteroid Manipulator,loa_asteroidchucker,,,Exodus Initiative,offensive,Weapons,,,TRUE,,0,0,0,0,data.hullmods.LoA_AsteroidChucker,"A magnetic web is spread all across the asteroid field this base inhabits. Using them, it can fling far off rocks at incoming hostiles, forcing them to contend with projectiles from all angles.",,graphics/arkleg/hullmods/loa_emm.png
-Close Aerospace Support,loa_closeairsupport,,,Common,,,,,TRUE,,0,0,0,0,data.hullmods.LoA_CloseAirSupport,The fighter wings deployed by this ship can provide support for ground operations.,,graphics/arkleg/hullmods/loa_closeairsupport.png
-Close Aerospace Support,loa_closeairsupport_fake,,,Common,,,,,TRUE,,0,0,0,0,data.hullmods.LoA_IntegratedMounts,This fighter wing can provide support for ground operations.,,graphics/arkleg/hullmods/loa_closeairsupport.png
-Command Suite,loa_commandersuite,,,Colonial Initiative,Support,Support,,,TRUE,TRUE,0,0,0,0,data.hullmods.LoA_CommanderSuite,Increases autofire accuracy by %s.,,graphics/arkleg/hullmods/loa_floodedinjectors.png
-#Cushioned Auxiliary Fuel Tanks,loa_fuel_boobs,1,,Skypeon Special,logistic,Logistic,69,,,,0,0,0,0,data.hullmods.LoA_FuelBoobs,"The captain of this vessel has taken it upon herself to put her impressive bust to good use by stashing away emergency fuel.
+Internal Drydocks,loa_ship_factory,,,Exodus Initiative,logistic,Logistic,,,TRUE,,0,0,0,0,loa.hullmods.LoA_ShipFactory,Periodically launches ships to reinforce allied fleets.,,graphics/arkleg/hullmods/loa_emm.png
+Ramming Prow,loa_supermassiveram,,,Exodus Initiative,defensive,Armor,,,TRUE,,0,0,0,0,loa.hullmods.LoA_SupermassiveRam,Causes the prow module to take minimal damage when Massive Burn is activated.,,graphics/arkleg/hullmods/loa_emm.png
+Capital Missile Launcher,loa_fakemissiletubes,,,Exodus Initiative,offensive,Missiles,,,TRUE,TRUE,0,0,0,0,loa.hullmods.LoA_FakeMissileTubes,This ship is equipped with a set of built-in missile tubes that can deploy a variety of ordinance depending on the situation.,,graphics/arkleg/hullmods/loa_emm.png
+Enigmatic Targeting Computer,loa_enigmacomputer,,,Exodus Initiative,offensive,Targeting,,,TRUE,,0,0,0,0,loa.hullmods.LoA_EnigmaComputer,"A targeting suite operated by Anargaia's Enigma Core. Nobody is entirely certain about how it works, but the results speak for themselves.",,graphics/arkleg/hullmods/loa_emm.png
+Asteroid Manipulator,loa_asteroidchucker,,,Exodus Initiative,offensive,Weapons,,,TRUE,,0,0,0,0,loa.hullmods.LoA_AsteroidChucker,"A magnetic web is spread all across the asteroid field this base inhabits. Using them, it can fling far off rocks at incoming hostiles, forcing them to contend with projectiles from all angles.",,graphics/arkleg/hullmods/loa_emm.png
+Close Aerospace Support,loa_closeairsupport,,,Common,,,,,TRUE,,0,0,0,0,loa.hullmods.LoA_CloseAirSupport,The fighter wings deployed by this ship can provide support for ground operations.,,graphics/arkleg/hullmods/loa_closeairsupport.png
+Close Aerospace Support,loa_closeairsupport_fake,,,Common,,,,,TRUE,,0,0,0,0,loa.hullmods.LoA_IntegratedMounts,This fighter wing can provide support for ground operations.,,graphics/arkleg/hullmods/loa_closeairsupport.png
+Command Suite,loa_commandersuite,,,Colonial Initiative,Support,Support,,,TRUE,TRUE,0,0,0,0,loa.hullmods.LoA_CommanderSuite,Increases autofire accuracy by %s.,,graphics/arkleg/hullmods/loa_floodedinjectors.png
+#Cushioned Auxiliary Fuel Tanks,loa_fuel_boobs,1,,Skypeon Special,logistic,Logistic,69,,,,0,0,0,0,loa.hullmods.LoA_FuelBoobs,"The captain of this vessel has taken it upon herself to put her impressive bust to good use by stashing away emergency fuel.
 #
 #Increases the fuel storage of this ship by %s units.",,graphics/arkleg/hullmods/loa_fuel_boobs.png
-Phase Ring,loa_phasering,,,Colonial Initiative,Phase,Phase,,,TRUE,,0,0,0,0,data.hullmods.LoA_PhaseRing,"Compared to Domain-based phase technology, Colonial phase coils are sturdier, but primitive.
+Phase Ring,loa_phasering,,,Colonial Initiative,Phase,Phase,,,TRUE,,0,0,0,0,loa.hullmods.LoA_PhaseRing,"Compared to Domain-based phase technology, Colonial phase coils are sturdier, but primitive.
 
 Increases the rate of in-combat CR decay after peak performance time runs out by %s.
 Increases the cooldown after deactivating phase by %s.",,graphics/arkleg/hullmods/loa_phasering.png
 ,,,,,,,,,,,,,,,,,,
-Xeno Work Environment,loa_xenoEnviro,,,,dmod,,,,TRUE,,0,0,0,0,data.hullmods.LoA_XenoEnvironment,"This hull is configured for arkarans. Everything is a little off for humans. Minimum crew required is increased to maximum or %s of minimum, whichever is lower.",,graphics/hullmods/degraded_life_support.png
+Xeno Work Environment,loa_xenoEnviro,,,,dmod,,,,TRUE,,0,0,0,0,loa.hullmods.LoA_XenoEnvironment,"This hull is configured for arkarans. Everything is a little off for humans. Minimum crew required is increased to maximum or %s of minimum, whichever is lower.",,graphics/hullmods/degraded_life_support.png
 ,,,,,,,,,,,,,,,,,,
-Restore Hull,loa_restore_hull,,,,,,,,TRUE,,0,0,0,0,data.hullmods.LoA_RestoreHull,"You shouldn't see this in game.
+Restore Hull,loa_restore_hull,,,,,,,,TRUE,,0,0,0,0,loa.hullmods.LoA_RestoreHull,"You shouldn't see this in game.
 Hidden hullmod to perform now removed restore functionality. Make sure ship has a base hull to restore to.",,graphics/hullmods/generic_mod.png
 ,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,

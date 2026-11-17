@@ -3,7 +3,7 @@
 	"specClass":"projectile",
 	"type":"BALLISTIC",
 	"size":"LARGE",
-	"everyFrameEffect": "data.scripts.weapons.loa_type6_flash",
+	"everyFrameEffect": "loa.weapons.loa_type6_flash",
 	"displayArcRadius":250,
 	"turretSprite":"graphics/arkleg/weapons/loa_type6_base.png",
 	"turretGunSprite":"graphics/arkleg/weapons/loa_type6_recoil.png",

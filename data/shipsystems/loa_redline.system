@@ -3,8 +3,8 @@
 	"type":"ENGINE_MOD",
 	"aiType":"MANEUVERING_JETS",
 	
-	#"aiScript":"data.scripts.ai.LoA_Redline_AI",
-	"statsScript":"data.scripts.shipsystems.loa_redline",
+	#"aiScript":"loa.shipsystems.ai.LoA_Redline_AI",
+	"statsScript":"loa.shipsystems.loa_redline",
 	#"runScriptWhileIdle":true,  # this means unapply() never gets called
 	
 	"engineGlowColor":[255,100,25,255],

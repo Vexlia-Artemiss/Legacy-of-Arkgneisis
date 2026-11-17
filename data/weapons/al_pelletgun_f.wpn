@@ -3,7 +3,7 @@
 	"specClass":"projectile",
 	"type":"BALLISTIC",
 	"size":"MEDIUM",
-	"everyFrameEffect": "data.scripts.weapons.al_pelletgunmuzzleflash",
+	"everyFrameEffect": "loa.weapons.al_pelletgunmuzzleflash",
 	"displayArcRadius":1100,
 	"turretSprite":"graphics/arkleg/weapons/al_pelletgun_f_base.png",
 	"hardpointSprite":"graphics/arkleg/weapons/al_pelletgun_f_base.png",

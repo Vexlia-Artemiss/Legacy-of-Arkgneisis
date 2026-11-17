@@ -3,8 +3,8 @@
 	"type":"STAT_MOD",
 	"aiType":"CUSTOM",
 	
-	"aiScript":"data.scripts.ai.LoA_AWACS_AI",
-	"statsScript":"data.scripts.shipsystems.loa_awacs",
+	"aiScript":"loa.shipsystems.ai.LoA_AWACS_AI",
+	"statsScript":"loa.shipsystems.loa_awacs",
 	
 	#"weaponGlowColor":[255,50,50,155],
 	#"weaponTypes":[BALLISTIC, ENERGY],

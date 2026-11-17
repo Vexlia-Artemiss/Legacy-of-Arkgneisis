@@ -1,26 +1,26 @@
 {
 	"plugins":{
-		"loa_awacs_bonus_applier_plugin":"data.scripts.plugins.LoA_AWACS_BonusApplier_Plugin",
-		"loa_awacsOrderManager":"data.scripts.plugins.LoA_AWACS_OrderManager_Plugin",
-		"loa_deploy_anargaia_plugin":"data.scripts.plugins.LoA_Deploy_Anargaia_Plugin",
-		"loa_empcore_plugin":"data.scripts.plugins.LoA_EMPCore_Plugin",
-		"loa_explosion_manager_plugin":"data.scripts.plugins.LoA_ExplosionManager_Plugin",
-		"loa_hyperspace_tracker":"data.scripts.plugins.LoA_HyperspaceTracker",
-		"loa_hyperspace_tracker_large":"data.scripts.plugins.LoA_HyperspaceTracker_Large",
-		"loa_hyperspace_tracker_small":"data.scripts.plugins.LoA_HyperspaceTracker_Small",
-		"loa_PelletWeaponSpecialBehavior":"data.scripts.plugins.LoA_PelletWeaponSpecialBehavior_Plugin",
-		"loa_ProjectileTrailHandlerPlugin":"data.scripts.plugins.LoA_ProjectileTrailHandler_Plugin",
-		"loa_shield_flicker_plugin":"data.scripts.plugins.LoA_ShieldFlicker_Plugin",
-		"loa_SpreadMortarSpecialBehavior":"data.scripts.plugins.LoA_SpreadMortarSpecialBehavior_Plugin",
-		"loa_subspace_rift_manager":"data.scripts.plugins.LoA_SubspaceRiftManager_Plugin",
-		"loa_warpshotparticles":"data.scripts.plugins.LoA_WarpShotParticles",
-		"loa_zapflakplugin":"data.scripts.plugins.LoA_ZapFlak_Plugin",
-		"NicToyCustomTrailPlugin":"data.scripts.plugins.NicToyCustomTrailPlugin"
+		"loa_awacs_bonus_applier_plugin":"loa.plugins.LoA_AWACS_BonusApplier_Plugin",
+		"loa_awacsOrderManager":"loa.plugins.LoA_AWACS_OrderManager_Plugin",
+		"loa_deploy_anargaia_plugin":"loa.plugins.LoA_Deploy_Anargaia_Plugin",
+		"loa_empcore_plugin":"loa.plugins.LoA_EMPCore_Plugin",
+		"loa_explosion_manager_plugin":"loa.plugins.LoA_ExplosionManager_Plugin",
+		"loa_hyperspace_tracker":"loa.plugins.LoA_HyperspaceTracker",
+		"loa_hyperspace_tracker_large":"loa.plugins.LoA_HyperspaceTracker_Large",
+		"loa_hyperspace_tracker_small":"loa.plugins.LoA_HyperspaceTracker_Small",
+		"loa_PelletWeaponSpecialBehavior":"loa.plugins.LoA_PelletWeaponSpecialBehavior_Plugin",
+		"loa_ProjectileTrailHandlerPlugin":"loa.plugins.LoA_ProjectileTrailHandler_Plugin",
+		"loa_shield_flicker_plugin":"loa.plugins.LoA_ShieldFlicker_Plugin",
+		"loa_SpreadMortarSpecialBehavior":"loa.plugins.LoA_SpreadMortarSpecialBehavior_Plugin",
+		"loa_subspace_rift_manager":"loa.plugins.LoA_SubspaceRiftManager_Plugin",
+		"loa_warpshotparticles":"loa.plugins.LoA_WarpShotParticles",
+		"loa_zapflakplugin":"loa.plugins.LoA_ZapFlak_Plugin",
+		"NicToyCustomTrailPlugin":"loa.plugins.NicToyCustomTrailPlugin"
 
 	},
 	
 	"ruleCommandPackages":[
-        "data.scripts.campaign.rulecmd"
+        "loa.campaign.rulecmd"
     ],
 	
 	"designTypeColors":{

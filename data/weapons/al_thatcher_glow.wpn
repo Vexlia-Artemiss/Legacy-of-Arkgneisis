@@ -3,7 +3,7 @@
     "type":"DECORATIVE",
     "specClass":"projectile",
     "size":"MEDIUM",
-	"everyFrameEffect":"data.scripts.weapons.al_heatglows",
+	"everyFrameEffect":"loa.weapons.al_heatglows",
     "renderBelowAllWeapons":false,
     "renderHints":["RENDER_ADDITIVE"],
     "turretSprite":"graphics/arkleg/ships/thatcher/al_thatcher_heat00.png",

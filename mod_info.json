@@ -1,14 +1,14 @@
 {
-  "id": "ArkLeg_dev",
+  "id": "LegacyOfArkgneisis",
   "name": "Legacy of Arkgneisis",
-  "author": "Gwyvern, Vexlia Artemiss, Purple Nebula",
+  "author": "Vexlia Artemiss, Purple Nebula (original by Gwyvern)",
   "version": "v2.0a DEV",
   "description": "Requires LazyLib. Requires GraphicsLib. Requires MagicLib. Adds the Anarakis Reparations Society, a band of privateers playing soldier in fast and fragile hulls of striking blue.",
   "gameVersion": "0.98.5a-RC5",
   "jars": [
-    "jars/al_arkleg.jar"
+		"jars/al_arkleg.jar"
   ],
-  "modPlugin": "data.scripts.LoA_ModPlugin",
+  "modPlugin": "loa.LoA_ModPlugin",
   "dependencies": [
     {
         "id": "lw_lazylib",

@@ -21,8 +21,9 @@ import com.fs.starfarer.api.mission.MissionDefinitionPlugin;
 import com.fs.starfarer.api.plugins.AutofitPlugin;
 import com.fs.starfarer.api.plugins.impl.CoreAutofitPlugin;
 import com.fs.starfarer.api.util.Misc;
+import loa.ids.LoA_Ids;
 import data.missions.loaMissionStationDefs.AvailableStation;
-import data.scripts.campaign.listeners.LoA_PersistentUnlocker_Listener;
+import loa.campaign.listeners.LoA_PersistentUnlocker_Listener;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
@@ -139,7 +140,7 @@ public class BaseRandomloaMissionDefinition implements MissionDefinitionPlugin
     static
     {
         QUALITY_FACTORS.put("default", 0.5f);
-        QUALITY_FACTORS.put("al_ars", 0.5f);                // The average of their ships tend to be middle of the road
+        QUALITY_FACTORS.put(LoA_Ids.LoA_Factions.ARS, 0.5f);                // The average of their ships tend to be middle of the road
         QUALITY_FACTORS.put(Factions.DERELICT, 0f);         // Old and worn out von Neumann probes that are are very poorly equipped
         QUALITY_FACTORS.put(Factions.DIKTAT, 0.5f);         // Bog standard dictatorship with average gear
         QUALITY_FACTORS.put(Factions.HEGEMONY, 0.5f);       // Comsec approved average gear

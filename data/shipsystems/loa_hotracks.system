@@ -3,8 +3,8 @@
 	"type":"STAT_MOD",
 	"aiType":"CUSTOM",
 	
-	"aiScript":"data.scripts.ai.LoA_MissileTube_AI",
-	"statsScript":"data.scripts.shipsystems.loa_hotracks",
+	"aiScript":"loa.shipsystems.ai.LoA_MissileTube_AI",
+	"statsScript":"loa.shipsystems.loa_hotracks",
 	
 	#"weaponGlowColor":[255,50,50,155],
 	#"weaponTypes":[BALLISTIC, ENERGY],

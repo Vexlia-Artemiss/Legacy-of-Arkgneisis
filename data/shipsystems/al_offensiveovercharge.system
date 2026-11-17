@@ -3,7 +3,7 @@
 	"type":"STAT_MOD",
 	"aiType":"WEAPON_BOOST",
 	
-	"statsScript":"data.scripts.shipsystems.al_offensiveoverchargestats",
+	"statsScript":"loa.shipsystems.al_offensiveoverchargestats",
 	
 	"weaponGlowColor":[255,50,50,155],
 	"weaponTypes":[BALLISTIC, ENERGY],

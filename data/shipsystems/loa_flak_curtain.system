@@ -3,8 +3,8 @@
 	"type":"STAT_MOD",
 	"aiType":"CUSTOM",
 	
-	"aiScript":"data.scripts.ai.LoA_FlakCurtain_AI",
-	"statsScript":"data.scripts.shipsystems.loa_flakcurtain_stats",
+	"aiScript":"loa.shipsystems.ai.LoA_FlakCurtain_AI",
+	"statsScript":"loa.shipsystems.loa_flakcurtain_stats",
 	
 	"canUseWhileRightClickSystemOn":true,
 	"runScriptWhileIdle":true,

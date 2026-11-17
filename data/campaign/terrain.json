@@ -3,7 +3,7 @@
 	# terrain with gameplay effects
 	#
 	"loa_bombardment_zone":{
-		"plugin":"data.scripts.campaign.terrain.LoA_Anargaia_Bombardment_Terrain",
+		"plugin":"loa.campaign.terrain.LoA_Anargaia_Bombardment_Terrain",
 		"musicSuppression":0.5,
 		# Sound played inside bombardment field when outside direct hit range
 		"loopOne":"terrain_magfield",
@@ -11,13 +11,13 @@
 		"loopTwo":"terrain_magfield",
 	},
 	"loa_alcubierre_zone":{
-		"plugin":"data.scripts.campaign.terrain.LoA_New_Alcubierre_Ring_Terrain",
+		"plugin":"loa.campaign.terrain.LoA_New_Alcubierre_Ring_Terrain",
 		"musicSuppression":0.5,
 		# Sound played when in the ring
 		"loopOne":"terrain_magfield",
 	},
 	"loa_fake_alcubierre_zone":{
-		"plugin":"data.scripts.campaign.terrain.LoA_Fake_Alcubierre_Ring_Terrain",
+		"plugin":"loa.campaign.terrain.LoA_Fake_Alcubierre_Ring_Terrain",
 	},
 }
 

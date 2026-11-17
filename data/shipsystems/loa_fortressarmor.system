@@ -3,9 +3,9 @@
 	"type":"STAT_MOD",
 	"aiType":"CUSTOM",
 	
-	"aiScript":"data.scripts.ai.LoA_FortressArmor_AI",
+	"aiScript":"loa.shipsystems.ai.LoA_FortressArmor_AI",
 	
-	"statsScript":"data.scripts.shipsystems.loa_fortressarmor",
+	"statsScript":"loa.shipsystems.loa_fortressarmor",
 	
 	"jitterUnderColor":[50,165,255,155],
 	"jitterUnderCopies":25,

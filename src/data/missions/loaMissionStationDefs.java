@@ -6,6 +6,8 @@ import com.fs.starfarer.api.impl.campaign.ids.Factions;
 import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.Pair;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
+import loa.ids.LoA_Ids;
+
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
@@ -124,7 +126,7 @@ public class loaMissionStationDefs
 
         // To make a faction not use stations, set its station set to null
         stationsByFaction.put("default", allVanillaSet);
-        stationsByFaction.put("al_ars", lowSet);
+        stationsByFaction.put(LoA_Ids.LoA_Factions.ARS, lowSet);
         stationsByFaction.put(Factions.DERELICT, derelictSet);
         stationsByFaction.put(Factions.DIKTAT, allVanillaSetFavorLow);
         stationsByFaction.put(Factions.HEGEMONY, lowAndMidSet);

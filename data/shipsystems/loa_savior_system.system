@@ -3,8 +3,8 @@
 	"type":"TELEPORTER",
 	"aiType":"CUSTOM",
 	
-	"aiScript":"data.scripts.ai.LoA_Savior_AI",
-	"statsScript":"data.scripts.shipsystems.loa_savior_system",
+	"aiScript":"loa.shipsystems.ai.LoA_Savior_AI",
+	"statsScript":"loa.shipsystems.loa_savior_system",
 	
 	"range":3000,
 	"randomRange":0,

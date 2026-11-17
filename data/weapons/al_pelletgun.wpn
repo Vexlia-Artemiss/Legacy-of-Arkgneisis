@@ -3,7 +3,7 @@
 	"specClass":"projectile",
 	"type":"BALLISTIC",
 	"size":"MEDIUM",
-	"everyFrameEffect": "data.scripts.weapons.loa_pelletgun_flash",
+	"everyFrameEffect": "loa.weapons.loa_pelletgun_flash",
 	"displayArcRadius":1100,
 	"turretSprite":"graphics/arkleg/weapons/al_pelletgun_turret_base.png",
 	"turretGunSprite":"graphics/arkleg/weapons/al_pelletgun_turret_recoil.png",

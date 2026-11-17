@@ -1,145 +1,145 @@
 id,trigger,conditions,script,text,options,notes
-"#RULESET_NAME Legacy of Arkgneisis DEV",,,,,,
-loa_greetingARSFriendly,OpenCommLink,"$faction.id == al_ars
+#RULESET_NAME Legacy of Arkgneisis DEV,,,,,,
+loa_greetingARSFriendly,OpenCommLink,"$faction.id == loa_ars
 $faction.friendlyToPlayer","$menuState = fleetConvMain 0
 FireAll PopulateOptions","""This is $PersonRank $personName of the Anarakis Reparations Society, what can I do for you?""
 OR
 ""Greetings, friend. Do you require our assistence?""",,
-loa_greetingARSHostileWeaker,OpenCommLink,"$faction.id == al_ars
+loa_greetingARSHostileWeaker,OpenCommLink,"$faction.id == loa_ars
 $entity.isHostile
 $entity.relativeStrength < 0","$menuState = fleetConvMain 0
 FireAll PopulateOptions","""I don't suppose you could pretend like you didn't see us, could you?""
 OR
 ""�Shit.""",,
-loa_greetingARSHostileWeakerDefiant,OpenCommLink,"$faction.id == al_ars
+loa_greetingARSHostileWeakerDefiant,OpenCommLink,"$faction.id == loa_ars
 $entity.isHostile
 $entity.relativeStrength < 0
-$entity.weakerThanPlayerButHolding","$ignorePlayerCommRequests = true 1","The $PersonRank glares at you with a grinding smile. ""If you intend to go through with this you had better make sure I'm dead when you're done!""
+$entity.weakerThanPlayerButHolding",$ignorePlayerCommRequests = true 1,"The $PersonRank glares at you with a grinding smile. ""If you intend to go through with this you had better make sure I'm dead when you're done!""
 OR
-""If you expect us to beg for mercy I can promise this won't be the first time you are disappointed today!""","cutCommLink:Cut the comm link",
-loa_greetingARSHostileStronger,OpenCommLink,"$faction.id == al_ars
+""If you expect us to beg for mercy I can promise this won't be the first time you are disappointed today!""",cutCommLink:Cut the comm link,
+loa_greetingARSHostileStronger,OpenCommLink,"$faction.id == loa_ars
 $entity.isHostile
-$entity.relativeStrength >= 0","$ignorePlayerCommRequests = true 1","""We can do this the easy way or the hard way, sorry for you I've already chosen the hard way."" The enemy $PersonRank cuts his feed, leaving you with dead air and a hint of cosmic background radiation.
+$entity.relativeStrength >= 0",$ignorePlayerCommRequests = true 1,"""We can do this the easy way or the hard way, sorry for you I've already chosen the hard way."" The enemy $PersonRank cuts his feed, leaving you with dead air and a hint of cosmic background radiation.
 OR
 ""This is $PersonRank $personName of the Anarakis Reparations Society, you are hereby ordered to stand down and prepare to be boarded. Failure to comply will result in your destruction.""
 OR
 The $PersonRank wears a disturbing grin on his face. ""Do me a favor and put up a good fight.""
 OR
-""Nothing personal kid.""","cutCommLink:Cut the comm link",
-loa_greetingARSNeutral,OpenCommLink,"$faction.id ==al_ars
+""Nothing personal kid.""",cutCommLink:Cut the comm link,
+loa_greetingARSNeutral,OpenCommLink,"$faction.id ==loa_ars
 $faction.neutralToPlayer","$menuState = fleetConvMain 0
 FireAll PopulateOptions","""This is $PersonRank $personName of the Anarakis Reparations Society, can I help you?""
 OR
 ""We are in a bit of a hurry commander, if you have business please make it quick.""",,
 loa_flavorTextMarketARS3,TradePanelFlavorText,"$global.tradePanelMode == MARKET
-$faction.id == al_ars
+$faction.id == loa_ars
 $marketSize == 3","AddText ""Embedded in a small cove to the side of this station's modest docking section, the primary market facilities of this base are similarly spartan, if pleasantly un-crowded. A few small shops have sprung up in dugouts around the quartermaster's office, but most are selling personal goods or laughably small quantities of spacer-grade hardware."" textGrayColor
 ",,,
 loa_flavorTextMarketARS4,TradePanelFlavorText,"$global.tradePanelMode == MARKET
-$faction.id == al_ars
+$faction.id == loa_ars
 $marketSize == 4","AddText ""The merchant district of this installation takes on the form of a large cave, done up in colored drapery to give it some air of civilization. Spacers and locals dart between establishments of all sizes built directly into the rock, offering a wide array of services, from street food carts to starship dealers."" textGrayColor
 ",,,
 loa_flavorTextMarketARS5,TradePanelFlavorText,"$global.tradePanelMode == MARKET
-$faction.id == al_ars
+$faction.id == loa_ars
 $marketSize == 5","AddText ""The expansive promenade throngs with crowds, mostly Society personnel, but one can catch a glimpse of smuggler types and independent pirates working deals amongst one another. Though primarily a military installation, the relative lack of shipping regulation enforced by the Society draws in entrepreneurs from all walks of life."" textGrayColor
 ",,,
 loa_flavorTextMarketAnargaia,TradePanelFlavorText,"$global.tradePanelMode == MARKET
-$faction.id == al_ars 
+$faction.id == loa_ars 
 $market.id == loa_anargaia_station_market
 $id == loa_anargaia_station","AddText "" In contrast to most other Society Installations, business on Anargaia is not handled at a modest, if accommodating trade district, but a spartan quartermaster's office. Most spacers to be seen are Society members, not entirely surprising given Anargaia's guarded existence, but the odd trader, mercenary, or diplomat still manages to stick out among the monotony. Despite the importance of this mobile port, the Society seems willing to share its advantages to those who have managed to befriend them"" textGrayColor
 ",,,
-loa_saveSectorInfo,InitNewGameChoices,,"LoA_SaveSectorData",,,
-loa_colonialPreSalvage,LoA_ColonialXenoRecovery,,"LoA_ColonialXenoRecoveryAddMod",,,
+loa_saveSectorInfo,InitNewGameChoices,,LoA_SaveSectorData,,,
+loa_colonialPreSalvage,LoA_ColonialXenoRecovery,,LoA_ColonialXenoRecoveryAddMod,,,
 ,,,,,,
 # champion quest,,,,,,
-loa_championPostBattle,BeatDefendersContinue,"$tag:ChampionDerelict score:1000",,"Your $shipOrFleet finishes its approach to the $nameInText without further incident.","0:loa_championBeatDefendersContinue:Continue",
-loa_championBeatDefendersContinue,DialogOptionSelected,"$option == loa_championBeatDefendersContinue","FireBest ChampionOptions",,,
-loa_championNoDefenders,CheckSalvageSpecial,"$tag:ChampionDerelict score:1000","FireBest ChampionOptions",,,
-loa_championBeginRecover,ChampionOptions,,"ChampionShowWreck","Salvage crews boarding the wreck discover that many essential systems are undamaged and the ship could be restored to basic functionality.","loa_recoverChampion:Recover the ship
+loa_championPostBattle,BeatDefendersContinue,$tag:ChampionDerelict score:1000,,Your $shipOrFleet finishes its approach to the $nameInText without further incident.,0:loa_championBeatDefendersContinue:Continue,
+loa_championBeatDefendersContinue,DialogOptionSelected,$option == loa_championBeatDefendersContinue,FireBest ChampionOptions,,,
+loa_championNoDefenders,CheckSalvageSpecial,$tag:ChampionDerelict score:1000,FireBest ChampionOptions,,,
+loa_championBeginRecover,ChampionOptions,,ChampionShowWreck,Salvage crews boarding the wreck discover that many essential systems are undamaged and the ship could be restored to basic functionality.,"loa_recoverChampion:Recover the ship
 defaultLeave:Leave",
-loa_championRecover,DialogOptionSelected,"$option == loa_recoverChampion","CallEvent $champion_eventRef continue1
-ChampionAddShip",,"defaultLeave:Leave",
+loa_championRecover,DialogOptionSelected,$option == loa_recoverChampion,"CallEvent $champion_eventRef continue1
+ChampionAddShip",,defaultLeave:Leave,
 loa_championPirateOpen,BeginFleetEncounter,"$tag:ChampionFleet score:1000
 !$ChampionOpeningTalkDone","AddText ""You're being hailed by the $otherShipOrFleet."" $faction.baseColor
 $ChampOpeningConv = true 0
 $ChampionOpeningTalkDone = true 7",,,
-loa_championOpenConv,OpenCommLink,"$entity.ChampOpeningConv score:100","SetTextHighlights ""Champion-class cruiser""
+loa_championOpenConv,OpenCommLink,$entity.ChampOpeningConv score:100,"SetTextHighlights ""Champion-class cruiser""
 $entity.ignorePlayerCommRequests = true 1","The comlink opens up, the static clearing to reveal an all-too-familiar face, wearing an unfamiliar ear to ear grin. ""Well well, fancy meeting you here, I guess I won't need to ask you about this strange little find after all, since I'll be taking it now."" The pirate looks over at a console next to their chair before looking back to you. ""It's in quite a rough shape too isn't it? I'll need about...lets say half of your fuel and supplies to get it back to the core worlds intact."" The pirate leans forward and gives you a piercing glare. ""Of course I don't think you're in any condition to stop me, so if you just hand it all over, I'd be inclined not to add murder to my list of deeds for this expedition, your choice.""","loa_championGiveShipAndSupplies:Ascede to their demands, handing over the ship and half of your fuel and supplies
 cutCommLink:Cut the comm link",
-loa_championGiveShipAndSupplies,DialogOptionSelected,"$option == loa_championGiveShipAndSupplies","ChampionExtortion
+loa_championGiveShipAndSupplies,DialogOptionSelected,$option == loa_championGiveShipAndSupplies,"ChampionExtortion
 MakeOtherFleetNonHostile ChampionGaveCargo true 30
-CallEvent $champion_eventRef finish","""Pleasure doing business with you captain, I'm thinking I might name this thing 'gullible idiot' in your honor, what do you think?"" The traitorous bastard's wicked grin returns before the comlink abruptly cuts out. At the very least, the pirate fleet begins assuming a more neutral posture, presumably you are no longer worth the expenditure of ammunition.","cutCommLink:Cut the comm link",
-"#END champion quest",,,,,,
+CallEvent $champion_eventRef finish","""Pleasure doing business with you captain, I'm thinking I might name this thing 'gullible idiot' in your honor, what do you think?"" The traitorous bastard's wicked grin returns before the comlink abruptly cuts out. At the very least, the pirate fleet begins assuming a more neutral posture, presumably you are no longer worth the expenditure of ammunition.",cutCommLink:Cut the comm link,
+#END champion quest,,,,,,
 ,,,,,,
 # Colonial First Contact,,,,,,
 loa_cfcInit,BeginFleetEncounter,"$loa_cfcScout score:1000
 !$loa_cfcPoweredUp
-!$loa_cfcDiplomacyDone","LoA_FirstContactCMD init",,,
+!$loa_cfcDiplomacyDone",LoA_FirstContactCMD init,,,
 loa_cfcBegin,OpenCommLink,"$entity.loa_cfcScout score:1000
 !$entity.loa_cfcPoweredUp
-!$entity.loa_cfcDiplomacyDone","LoA_FirstContactCMD begin","A drifting frigate suddenly appears right on top of your $shipOrFleet. It is of an unknown type.","loa_cfcStart:Continue",
+!$entity.loa_cfcDiplomacyDone",LoA_FirstContactCMD begin,A drifting frigate suddenly appears right on top of your $shipOrFleet. It is of an unknown type.,loa_cfcStart:Continue,
 loa_cfcFirstChoice,DialogOptionSelected,"$option == loa_cfcStart
-$entity.loa_cfcScout score:1000","LoA_FirstContactCMD showFleet","""Heat source detected!"" your sensors officer exclaims. ""Cold start on a reactor!""
+$entity.loa_cfcScout score:1000",LoA_FirstContactCMD showFleet,"""Heat source detected!"" your sensors officer exclaims. ""Cold start on a reactor!""
 
 A ship is helpless while powered down, but nearly undetectable. You have a brief opportunity to destroy the frigate with ease.","0:loa_cfcShoot:Shoot
 1:loa_cfcWait:Hold fire",
-loa_cfcShootFirst,DialogOptionSelected,"$option == loa_cfcShoot","LoA_FirstContactCMD destroy","The ship is quickly disabled, emitting a weak hyperwave ping in the process. It's unclear if this is random noise from a dying subsystem or some kind of encrypted signal.
+loa_cfcShootFirst,DialogOptionSelected,$option == loa_cfcShoot,LoA_FirstContactCMD destroy,"The ship is quickly disabled, emitting a weak hyperwave ping in the process. It's unclear if this is random noise from a dying subsystem or some kind of encrypted signal.
 
-You wonder what consequences will come from this encounter.","loa_cfcShootCont:Continue",
-loa_cfcShootFirstCont,DialogOptionSelected,"$option == loa_cfcShootCont","$entity.loa_cfcDiplomacyDone = true
+You wonder what consequences will come from this encounter.",loa_cfcShootCont:Continue,
+loa_cfcShootFirstCont,DialogOptionSelected,$option == loa_cfcShootCont,"$entity.loa_cfcDiplomacyDone = true
 LoA_FirstContactCMD destroyCont",,,
-loa_cfcAskQuestionsLater,DialogOptionSelected,"$option == loa_cfcWait","$entity.loa_cfcPoweredUp = true
-LoA_FirstContactCMD fleetEncounter","The ship finishes powering up.",,
+loa_cfcAskQuestionsLater,DialogOptionSelected,$option == loa_cfcWait,"$entity.loa_cfcPoweredUp = true
+LoA_FirstContactCMD fleetEncounter",The ship finishes powering up.,,
 loa_cfcReinit,BeginFleetEncounter,"$loa_cfcScout score:1000
 $loa_cfcPoweredUp
 !$loa_cfcDiplomacyDone","AddText ""You're being hailed by the $faction $otherShipOrFleet."" $faction.baseColor
 $hailing = true 0",,,
 loa_cfcAttemptComms,OpenCommLink,"$entity.loa_cfcScout score:1000
 $entity.loa_cfcPoweredUp
-!$entity.loa_cfcDiplomacyDone","LoA_FirstContactCMD attemptResponse","UNKNOWN LANGUAGE",,
-loa_cfcBugOut,DialogOptionSelected,"$option == loa_cfcRejectResponse","$entity.loa_cfcDiplomacyDone = true
+!$entity.loa_cfcDiplomacyDone",LoA_FirstContactCMD attemptResponse,UNKNOWN LANGUAGE,,
+loa_cfcBugOut,DialogOptionSelected,$option == loa_cfcRejectResponse,"$entity.loa_cfcDiplomacyDone = true
 LoA_FirstContactCMD negativeResult
-EndConversation","You cut the comm link.",,
-loa_cfcInviteToAnarakaad,DialogOptionSelected,"$option == loa_cfcFriendlyResponse","$loa_cfcGDBonusXP = 0
-SetStoryOption loa_cfcGreatDiplomacy 2 $loa_cfcGDBonusXP  ui_char_spent_story_point ""Made some new friends (Colony of Anarakaad)""","You have been invited to visit Anarakaad at your convenience.","loa_cfcGreatDiplomacy:I am Picard
-loa_cfcAcceptInvite:End the conversation","The story point option costs 2 SP and gives 0 bonus XP."
-loa_cfcSuperNegotiator,DialogOptionSelected,"$option == loa_cfcGreatDiplomacy","$entity.loa_cfcDiplomacyDone = true
-LoA_FirstContactCMD positiveResult","""Let's be super friends!""","loa_cfcLeavePeacefully:Leave",
-loa_cfcInviteAccepted,DialogOptionSelected,"$option == loa_cfcAcceptInvite","$entity.loa_cfcDiplomacyDone = true
-LoA_FirstContactCMD neutralResult","You exchange pleasantries and end the conversation.","loa_cfcLeavePeacefully:Leave",
-loa_cfcLeavePeacefully,DialogOptionSelected,"$option == loa_cfcLeavePeacefully","LoA_FirstContactCMD endEncounter",,,
+EndConversation",You cut the comm link.,,
+loa_cfcInviteToAnarakaad,DialogOptionSelected,$option == loa_cfcFriendlyResponse,"$loa_cfcGDBonusXP = 0
+SetStoryOption loa_cfcGreatDiplomacy 2 $loa_cfcGDBonusXP  ui_char_spent_story_point ""Made some new friends (Colony of Anarakaad)""",You have been invited to visit Anarakaad at your convenience.,"loa_cfcGreatDiplomacy:I am Picard
+loa_cfcAcceptInvite:End the conversation",The story point option costs 2 SP and gives 0 bonus XP.
+loa_cfcSuperNegotiator,DialogOptionSelected,$option == loa_cfcGreatDiplomacy,"$entity.loa_cfcDiplomacyDone = true
+LoA_FirstContactCMD positiveResult","""Let's be super friends!""",loa_cfcLeavePeacefully:Leave,
+loa_cfcInviteAccepted,DialogOptionSelected,$option == loa_cfcAcceptInvite,"$entity.loa_cfcDiplomacyDone = true
+LoA_FirstContactCMD neutralResult",You exchange pleasantries and end the conversation.,loa_cfcLeavePeacefully:Leave,
+loa_cfcLeavePeacefully,DialogOptionSelected,$option == loa_cfcLeavePeacefully,LoA_FirstContactCMD endEncounter,,,
 ,,,,,,
 # Responses,,,,,,
 loa_cfcRejectResponse,LoA_CFCResponse,,,,"100:loa_cfcRejectResponse:""Nope!""",
 loa_cfcIndieResponse,LoA_CFCResponse,,,,"1:loa_cfcFriendlyResponse:""Hello!""",
-loa_cfcARSResponse,LoA_CFCResponse,"LoA_FirstContactCMD hasFactionCommission al_ars",,,"2:loa_cfcARSResponse:""Oh ****!""",
-loa_cfcARSChoices,DialogOptionSelected,"$option == loa_cfcARSResponse",,,"loa_cfcARSHostile:""It's you!""
+loa_cfcARSResponse,LoA_CFCResponse,LoA_FirstContactCMD hasFactionCommission loa_ars,,,"2:loa_cfcARSResponse:""Oh ****!""",
+loa_cfcARSChoices,DialogOptionSelected,$option == loa_cfcARSResponse,,,"loa_cfcARSHostile:""It's you!""
 loa_cfcARSFriendly:This is a chance to make allies",
-loa_cfcARSFriendly,DialogOptionSelected,"$option == loa_cfcARSFriendly",,,"loa_cfcFriendlyResponse:Not a bad start",
-loa_cfcARSHostile,DialogOptionSelected,"$option == loa_cfcARSHostile","$entity.loa_cfcDiplomacyDone = true
-LoA_FirstContactCMD hostileResult",,"loa_cfcARSLeaveHostile:Leave",
-loa_cfcARSLeaveHostile,DialogOptionSelected,"$option == loa_cfcARSLeaveHostile","LoA_FirstContactCMD endEncounter",,,
-"#END Responses",,,,,,
+loa_cfcARSFriendly,DialogOptionSelected,$option == loa_cfcARSFriendly,,,loa_cfcFriendlyResponse:Not a bad start,
+loa_cfcARSHostile,DialogOptionSelected,$option == loa_cfcARSHostile,"$entity.loa_cfcDiplomacyDone = true
+LoA_FirstContactCMD hostileResult",,loa_cfcARSLeaveHostile:Leave,
+loa_cfcARSLeaveHostile,DialogOptionSelected,$option == loa_cfcARSLeaveHostile,LoA_FirstContactCMD endEncounter,,,
+#END Responses,,,,,,
 ,,,,,,
 # Meeting the Scout Commander,,,,,,
 loa_cfcMeetScoutComOnAnarakaad,AddBarEvents,"$loa_cfcCanMeetScoutCom
 !$metScoutCom","AddBarEvent loa_cfcScoutCom_barEvent ""Take the scout commander up on that offer of a pint"" ""At the bar you see the lieutenant you met at the Galatia Academy. You recall that he offered to buy you a pint if you ever made it to Coatl.""",,,
-loa_cfcMeetScoutComOnAnarakaadSel,DialogOptionSelected,"$option == loa_cfcScoutCom_barEvent","$metScoutCom = true
+loa_cfcMeetScoutComOnAnarakaadSel,DialogOptionSelected,$option == loa_cfcScoutCom_barEvent,"$metScoutCom = true
 LoA_AddScoutComToAnarakaad
 AddPotentialContact loa_anarakaadScoutCom","You start to introduce yourself, but before you can get two words out Lieutenant Tseen Ke interrupts you, ""Captain $playerName! Of course, how could I forget? What an operation,"" he rolls his eyes in mock-exasperation - dealing with academicians, right?
 
 He buys you that pint - and a couple more - as he relieves those memories. ""We got 'im, you know,"" he says, ""Kallichore. That's his name. Was the boss of the academy who okayed that mad science experiment, almost doomed everyone in the system, can you believe that?""","loa_scoutComOfficer_barEvent1:Just smile and nod
 loa_scoutComOfficer_barEvent2:""You're right. Totally irresponsible.""
 loa_scoutComOfficer_barEvent3:""Maybe the risk was worth it.""",
-loa_cfcMeetScoutComAnarakaad1,DialogOptionSelected,"$option == loa_scoutComOfficer_barEvent1","$option = loa_scoutComOfficer_barEvent3 0
+loa_cfcMeetScoutComAnarakaad1,DialogOptionSelected,$option == loa_scoutComOfficer_barEvent1,"$option = loa_scoutComOfficer_barEvent3 0
 FireBest DialogOptionSelected",,,
-loa_cfcMeetScoutComAnarakaad2,DialogOptionSelected,"$option == loa_scoutComOfficer_barEvent2","$option = loa_scoutComOfficer_barEvent3 0
+loa_cfcMeetScoutComAnarakaad2,DialogOptionSelected,$option == loa_scoutComOfficer_barEvent2,"$option = loa_scoutComOfficer_barEvent3 0
 FireBest DialogOptionSelected",,,
-loa_cfcMeetScoutComAnarakaad3,DialogOptionSelected,"$option == loa_scoutComOfficer_barEvent3","AdjustRepActivePerson COOPERATIVE 5","The lieutenant is silent for a moment, looking at you.
+loa_cfcMeetScoutComAnarakaad3,DialogOptionSelected,$option == loa_scoutComOfficer_barEvent3,AdjustRepActivePerson COOPERATIVE 5,"The lieutenant is silent for a moment, looking at you.
 
 Then he bursts out laughing, and slaps your back. ""Hey I like you, $playerName. If you ever find yourself back around Coatl, look me up. The navy contracts out some odd jobs; you never know what might come up.""
 
-He surpresses a belch and stands, ""Duty calls,"" then stumbles toward the lavatories.","backToBar:Take a look around the bar",
-"#END Meeting the Scout Commander",,,,,,
-"#END Colonial First Contact",,,,,,
-
+He surpresses a belch and stands, ""Duty calls,"" then stumbles toward the lavatories.",backToBar:Take a look around the bar,
+#END Meeting the Scout Commander,,,,,,
+#END Colonial First Contact,,,,,,
+,,,,,,

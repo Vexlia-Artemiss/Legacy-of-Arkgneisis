@@ -5,7 +5,7 @@
 	"size":"LARGE",
 	"displayArcRadius":250,
 	"showDamageWhenDecorative":true,
-	"everyFrameEffect": "data.scripts.weapons.loa_animated_wing_module_r1",
+	"everyFrameEffect": "loa.weapons.loa_animated_wing_module_r1",
 	"turretSprite":"graphics/arkleg/ships/mudhak/loa_mudhak_right00.png",
 	#"turretGlowSprite":"graphics/arkleg/weapons/warpshot/loa_warpshot_turret_glow.png",
 	"hardpointSprite":"graphics/arkleg/ships/mudhak/loa_mudhak_right00.png",
