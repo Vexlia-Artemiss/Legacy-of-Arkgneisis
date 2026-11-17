@@ -2,7 +2,7 @@ package loa.weapons;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.*;
-import loa.shipsystems.loa_load_subspace_slug;
+import loa.shipsystems.LoA_Load_SubspaceSlug;
 import org.lwjgl.util.vector.Vector2f;
 
 /**
@@ -23,13 +23,13 @@ public class loa_type3_shell_onfireeffect implements OnFireEffectPlugin {
     public void onFire(DamagingProjectileAPI projectile, WeaponAPI weapon, CombatEngineAPI engine) {
         if (weapon != null && weapon.getShip() != null && weapon.getShip().getSystem() != null) {
             //Check that our system is the system we want to check for...
-            if (weapon.getShip().getSystem().getId().equals(loa_load_subspace_slug.SYSTEM_ID)) {
+            if (weapon.getShip().getSystem().getId().equals(LoA_Load_SubspaceSlug.SYSTEM_ID)) {
                 //Check the charge level: anything above 0 means the system is active and we should replace our projectile (as well as register that we have fired)
                 if (weapon.getShip().getSystem().getEffectLevel() > 0f) {
-                    DamagingProjectileAPI newProj = (DamagingProjectileAPI)engine.spawnProjectile(weapon.getShip(), weapon, loa_load_subspace_slug.SUBSPACE_SLUG_WEAPON_ID,
+                    DamagingProjectileAPI newProj = (DamagingProjectileAPI)engine.spawnProjectile(weapon.getShip(), weapon, LoA_Load_SubspaceSlug.SUBSPACE_SLUG_WEAPON_ID,
                             new Vector2f(projectile.getLocation()), projectile.getFacing(), new Vector2f(weapon.getShip().getVelocity()));
                     engine.removeEntity(projectile);
-                    loa_load_subspace_slug.registerFiring(weapon.getShip());
+                    LoA_Load_SubspaceSlug.registerFiring(weapon.getShip());
                     Global.getSoundPlayer().playSound(SUBSPACE_SLUG_SOUND, 1f, 1f, newProj.getLocation(), new Vector2f(0f, 0f));
 
                     new loa_subspace_slug_onfireeffect().onFire(newProj, weapon, engine);

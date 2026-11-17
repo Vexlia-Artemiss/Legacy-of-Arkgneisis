@@ -3,7 +3,7 @@
 	"type":"STAT_MOD",
 	"aiType":"MINE_STRIKE",
 	
-	"statsScript":"loa.shipsystems.loa_alastairsweb2stats",
+	"statsScript":"loa.shipsystems.LoA_AlastairsWeb2Stats",
 
 	"canUseWhileRightClickSystemOn":true,
 	"runScriptWhileIdle":true,

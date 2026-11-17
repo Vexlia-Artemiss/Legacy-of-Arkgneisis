@@ -3,7 +3,7 @@ package loa.weapons;
 import com.fs.starfarer.api.combat.CombatEngineAPI;
 import com.fs.starfarer.api.combat.EveryFrameWeaponEffectPlugin;
 import com.fs.starfarer.api.combat.WeaponAPI;
-import loa.shipsystems.loa_load_subspace_slug;
+import loa.shipsystems.LoA_Load_SubspaceSlug;
 
 /**
  * Handles two different Muzzle Flash handlers depending on which shot the weapon fires
@@ -19,8 +19,8 @@ public class loa_type3_flash_handler implements EveryFrameWeaponEffectPlugin {
 
     @Override
     public void advance(float amount, CombatEngineAPI engine, WeaponAPI weapon) {
-        if (weapon.getShip().getSystem() != null && weapon.getShip().getSystem().getId().equals(loa_load_subspace_slug.SYSTEM_ID)) {
-            if (weapon.getShip().getSystem().getEffectLevel() >= 1f || loa_load_subspace_slug.hasFired(weapon.getShip())) {
+        if (weapon.getShip().getSystem() != null && weapon.getShip().getSystem().getId().equals(LoA_Load_SubspaceSlug.SYSTEM_ID)) {
+            if (weapon.getShip().getSystem().getEffectLevel() >= 1f || LoA_Load_SubspaceSlug.hasFired(weapon.getShip())) {
                 subspaceFlash.advance(amount, engine, weapon);
                 return;
             }

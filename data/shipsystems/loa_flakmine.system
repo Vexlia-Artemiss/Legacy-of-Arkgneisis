@@ -3,7 +3,7 @@
 	"type":"STAT_MOD",
 	"aiType":"MINE_STRIKE",
 	
-	"statsScript":"loa.shipsystems.loa_shrapnelmine",
+	"statsScript":"loa.shipsystems.LoA_ShrapnelMine",
 
 	"canUseWhileRightClickSystemOn":true,
 	"runScriptWhileIdle":true,

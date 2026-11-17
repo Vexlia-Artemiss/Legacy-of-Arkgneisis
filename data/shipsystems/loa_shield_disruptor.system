@@ -3,8 +3,8 @@
 	"type":"STAT_MOD",
 	"aiType":"CUSTOM",
 	
-	"statsScript":"loa.shipsystems.loa_shield_destabilizer_system",
-	"aiScript":"loa.shipsystems.ai.LoA_Shield_Destabilizer_AI",
+	"statsScript":"loa.shipsystems.LoA_ShieldDestabilizer",
+	"aiScript":"loa.shipsystems.ai.LoA_ShieldDestabilizer_AI",
 	
 	#"canUseWhileRightClickSystemOn":true,
 	"runScriptWhileIdle":true,

@@ -4,7 +4,7 @@
 	"aiType":"WEAPON_BOOST",
 	
 	#"aiScript":"loa.shipsystems.ai.LoA_Load_SubspaceSlug_AI",
-	"statsScript":"loa.shipsystems.loa_load_subspace_slug",
+	"statsScript":"loa.shipsystems.LoA_Load_SubspaceSlug",
 	
 	#"weaponGlowColor":[255,50,50,155],
 	#"weaponTypes":[BALLISTIC, ENERGY],

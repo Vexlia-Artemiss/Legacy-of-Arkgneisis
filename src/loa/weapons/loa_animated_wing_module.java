@@ -5,7 +5,7 @@ import com.fs.starfarer.api.combat.EveryFrameWeaponEffectPlugin;
 import com.fs.starfarer.api.combat.ShipAPI;
 import com.fs.starfarer.api.combat.WeaponAPI;
 import com.fs.starfarer.api.util.Misc;
-import loa.shipsystems.loa_wing_mode_swap;
+import loa.shipsystems.LoA_WingMode_Swap;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -35,7 +35,7 @@ public class loa_animated_wing_module implements EveryFrameWeaponEffectPlugin {
 
         //Alright, time to animate!
         //First, get our progress
-        Object progressData = engine.getCustomData().get(loa_wing_mode_swap.ANIM_KEY+ship.getId());
+        Object progressData = engine.getCustomData().get(LoA_WingMode_Swap.ANIM_KEY+ship.getId());
 
         //If we have no progress data (or corrupt data), we simply return: the deco weapon is on the wrong ship, or we're running in some environment where shipsystems cannot run
         if (!(progressData instanceof Float)) {

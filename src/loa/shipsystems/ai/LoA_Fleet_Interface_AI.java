@@ -2,7 +2,7 @@ package loa.shipsystems.ai;
 
 import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.util.IntervalUtil;
-import loa.shipsystems.loa_fleet_interface;
+import loa.shipsystems.LoA_Fleet_Interface;
 import org.lazywizard.lazylib.MathUtils;
 import org.lazywizard.lazylib.combat.CombatUtils;
 import org.lwjgl.util.vector.Vector2f;
@@ -64,7 +64,7 @@ public class LoA_Fleet_Interface_AI implements ShipSystemAIScript {
         tracker.advance(amount);
         if (tracker.intervalElapsed()) {
             //Get all friendlies within the system range, and check if they have enemies in range of their/their enemies weapons (or nearly in range)
-            for (ShipAPI friendly : CombatUtils.getShipsWithinRange(ship.getLocation(), loa_fleet_interface.BUFF_RANGE)) {
+            for (ShipAPI friendly : CombatUtils.getShipsWithinRange(ship.getLocation(), LoA_Fleet_Interface.BUFF_RANGE)) {
                 if (friendly == ship) {
                     continue; //Ignore ourselves
                 }

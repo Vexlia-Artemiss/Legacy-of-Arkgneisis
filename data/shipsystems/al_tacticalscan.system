@@ -4,7 +4,7 @@
 	"aiType":"CUSTOM",
 	
 	"aiScript":"loa.shipsystems.ai.LoA_TacScan_AI",
-	"statsScript":"loa.shipsystems.loa_TacScanStats",
+	"statsScript":"loa.shipsystems.LoA_TacScanStats",
 
 	#"runScriptWhilePaused":true, # only for the player's ship
 	"runScriptWhileIdle":true, # unapply() never gets called

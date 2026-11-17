@@ -3,7 +3,7 @@
 	"type":"STAT_MOD",
 	"aiType":"WEAPON_BOOST",
 	
-	"statsScript":"loa.shipsystems.al_kingsfurystats",
+	"statsScript":"loa.shipsystems.LoA_KingsFuryStats",
 	
 	"weaponGlowColor":[255,50,50,155],
 	"weaponTypes":[BALLISTIC, ENERGY],

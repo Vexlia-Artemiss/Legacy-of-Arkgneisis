@@ -4,7 +4,7 @@
 	"aiType":"CUSTOM",
 	
 	"aiScript":"loa.shipsystems.ai.LoA_FlakCurtain_AI",
-	"statsScript":"loa.shipsystems.loa_flakcurtain_stats",
+	"statsScript":"loa.shipsystems.LoA_FlakCurtainStats",
 	
 	"canUseWhileRightClickSystemOn":true,
 	"runScriptWhileIdle":true,

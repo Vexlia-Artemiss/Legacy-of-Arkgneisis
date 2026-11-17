@@ -4,7 +4,7 @@
 	"aiType":"CUSTOM",
 	
 	"aiScript":"loa.shipsystems.ai.LoA_MissileManufactorum_AI",
-	"statsScript":"loa.shipsystems.loa_missileManufactorumStats",
+	"statsScript":"loa.shipsystems.LoA_MissileManufactorumStats",
 	
 	"useSound":"loa_missilefactory_start",
 	"loopSound":"loa_missilefactory_loop",

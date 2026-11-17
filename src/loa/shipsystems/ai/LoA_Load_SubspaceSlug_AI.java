@@ -3,7 +3,7 @@ package loa.shipsystems.ai;
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.util.IntervalUtil;
-import loa.shipsystems.loa_load_subspace_slug;
+import loa.shipsystems.LoA_Load_SubspaceSlug;
 import org.lazywizard.lazylib.MathUtils;
 import org.lazywizard.lazylib.combat.CombatUtils;
 import org.lwjgl.util.vector.Vector2f;
@@ -90,7 +90,7 @@ public class LoA_Load_SubspaceSlug_AI implements ShipSystemAIScript {
     //Gets the range of our main gun
     private float getMainGunRange() {
         for (WeaponAPI wep : ship.getAllWeapons()) {
-            if (wep.getSlot().getId().equals(loa_load_subspace_slug.WEAPON_SLOT_ID)) {
+            if (wep.getSlot().getId().equals(LoA_Load_SubspaceSlug.WEAPON_SLOT_ID)) {
                 return wep.getRange();
             }
         }

@@ -4,7 +4,7 @@
 	"aiType":"CUSTOM",
 	
 	"aiScript":"loa.shipsystems.ai.LoA_AWACS_AI",
-	"statsScript":"loa.shipsystems.loa_awacs",
+	"statsScript":"loa.shipsystems.LoA_AWACS",
 	
 	#"weaponGlowColor":[255,50,50,155],
 	#"weaponTypes":[BALLISTIC, ENERGY],

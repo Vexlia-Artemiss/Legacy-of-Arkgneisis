@@ -4,7 +4,7 @@ import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.util.IntervalUtil;
 import com.fs.starfarer.api.util.Misc;
-import loa.shipsystems.loa_warspeed;
+import loa.shipsystems.LoA_Warspeed;
 import org.lazywizard.lazylib.MathUtils;
 import org.lwjgl.util.vector.Vector2f;
 
@@ -61,7 +61,7 @@ public class LoA_Warspeed_AI implements ShipSystemAIScript {
 
 
             //-- We almost have 0-flux bonus, and our speed bonus isn't higher than 50 anyhow: deactivate instantly --//
-            if (Misc.interpolate(loa_warspeed.MAX_SPEED_INCREASE, loa_warspeed.MIN_SPEED_INCREASE, defunctLevel) <= 50f &&
+            if (Misc.interpolate(LoA_Warspeed.MAX_SPEED_INCREASE, LoA_Warspeed.MIN_SPEED_INCREASE, defunctLevel) <= 50f &&
                 ship.getFluxLevel() < 0.05f) {
                 deactivateSystem();
                 return;

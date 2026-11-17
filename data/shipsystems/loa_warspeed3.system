@@ -4,7 +4,7 @@
 	"aiType":"BURN_DRIVE",
 	
 	#"aiScript":"loa.shipsystems.ai.LoA_Warspeed_AI",
-	"statsScript":"loa.shipsystems.loa_warspeed3",
+	"statsScript":"loa.shipsystems.LoA_Warspeed3",
 	"runScriptWhileIdle":true,  # this means unapply() never gets called
 	
 	#"engineGlowColor":[255,175,125,255],

@@ -3,8 +3,8 @@ package loa.shipsystems.ai;
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.util.IntervalUtil;
-import loa.shipsystems.loa_fighter_loadout_swapper;
-import loa.shipsystems.loa_fighter_loadout_swapper.SystemMode;
+import loa.shipsystems.LoA_FighterLoadout_Swapper;
+import loa.shipsystems.LoA_FighterLoadout_Swapper.SystemMode;
 import org.lwjgl.util.vector.Vector2f;
 
 import java.awt.*;
@@ -110,7 +110,7 @@ public class LoA_FighterLoadout_Swapper_AI implements ShipSystemAIScript {
     }
 
     private void setToMode(SystemMode mode) {
-        if (loa_fighter_loadout_swapper.getCurrentSystemMode(ship) != mode) {
+        if (LoA_FighterLoadout_Swapper.getCurrentSystemMode(ship) != mode) {
             activateSystem();
         }
     }

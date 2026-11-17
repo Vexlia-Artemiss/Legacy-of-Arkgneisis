@@ -4,7 +4,7 @@
 	"aiType":"CUSTOM",
 	
 	"aiScript":"loa.shipsystems.ai.LoA_NickeAmmoSwapper_AI",
-	"statsScript":"loa.shipsystems.loa_BasicAmmoSwapper",
+	"statsScript":"loa.shipsystems.LoA_BasicAmmoSwapper",
 	
 	#"weaponGlowColor":[255,50,50,155],
 	#"weaponTypes":[BALLISTIC, ENERGY],

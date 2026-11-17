@@ -4,7 +4,7 @@ import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.util.IntervalUtil;
 import com.fs.starfarer.api.util.Misc;
-import loa.shipsystems.loa_wing_mode_swap;
+import loa.shipsystems.LoA_WingMode_Swap;
 import org.lazywizard.lazylib.CollisionUtils;
 import org.lazywizard.lazylib.MathUtils;
 import org.lazywizard.lazylib.combat.AIUtils;
@@ -69,7 +69,7 @@ public class LoA_WingMode_Swap_AI implements ShipSystemAIScript {
         tracker.advance(amount);
 
         //Even without our interval elapsing, we can still check whether we need to use the system to change mode (we might have toggled once when we wanted to move 2 modes forward)
-        Object key = Global.getCombatEngine().getCustomData().get(loa_wing_mode_swap.AI_KEY + ship.getId());
+        Object key = Global.getCombatEngine().getCustomData().get(LoA_WingMode_Swap.AI_KEY + ship.getId());
         if (!(key instanceof Integer)) {
             return; // Should only happen if the shipsystem has not run for some reason: we can't do anything without this info, so just return
         }
@@ -80,7 +80,7 @@ public class LoA_WingMode_Swap_AI implements ShipSystemAIScript {
         }
 
         //Also check animation state: this is important for determining if we have our range bonus yet or not
-        Object animkey = Global.getCombatEngine().getCustomData().get(loa_wing_mode_swap.ANIM_KEY + ship.getId());
+        Object animkey = Global.getCombatEngine().getCustomData().get(LoA_WingMode_Swap.ANIM_KEY + ship.getId());
         if (!(animkey instanceof Float)) {
             return; // Should only happen if the shipsystem has not run for some reason: we should not run in this case, so just return
         }
@@ -95,7 +95,7 @@ public class LoA_WingMode_Swap_AI implements ShipSystemAIScript {
                 //We have to adjust for the range bonus we may already have when determining brawl mode
                 float existingRangeBonus = 0f;
                 if (currentMode == 1 && hasFullySwapped) {
-                    existingRangeBonus = loa_wing_mode_swap.GUN_RANGE_PERCENT_INCREASE;
+                    existingRangeBonus = LoA_WingMode_Swap.GUN_RANGE_PERCENT_INCREASE;
                 }
                 float minimumWepRange = getShortestWeaponRange(ship, -existingRangeBonus);
                 if (MathUtils.getDistance(target, ship) <= minimumWepRange) {
@@ -127,11 +127,11 @@ public class LoA_WingMode_Swap_AI implements ShipSystemAIScript {
             boolean canIncreaseDamageWithMoreRange = false;
             if (!backingOff) {
                 //If we are currently active with the range increase, we'll have to invert the range modification (reduce when de-activating, instead of increase when activating)
-                float rangeModActive = loa_wing_mode_swap.GUN_RANGE_PERCENT_INCREASE;
+                float rangeModActive = LoA_WingMode_Swap.GUN_RANGE_PERCENT_INCREASE;
                 float rangeModInactive = 0;
                 if (currentMode == 1 && hasFullySwapped) {
                     rangeModActive = 0;
-                    rangeModInactive = -loa_wing_mode_swap.GUN_RANGE_PERCENT_INCREASE;
+                    rangeModInactive = -LoA_WingMode_Swap.GUN_RANGE_PERCENT_INCREASE;
                 }
 
                 float maxRangeActive = getLongestWeaponRange(ship, rangeModActive);

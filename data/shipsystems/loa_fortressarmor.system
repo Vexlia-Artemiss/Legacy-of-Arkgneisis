@@ -5,7 +5,7 @@
 	
 	"aiScript":"loa.shipsystems.ai.LoA_FortressArmor_AI",
 	
-	"statsScript":"loa.shipsystems.loa_fortressarmor",
+	"statsScript":"loa.shipsystems.LoA_FortressArmor",
 	
 	"jitterUnderColor":[50,165,255,155],
 	"jitterUnderCopies":25,

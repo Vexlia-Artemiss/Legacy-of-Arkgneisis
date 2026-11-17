@@ -3,7 +3,7 @@
 	"type":"STAT_MOD",
 	"aiType":"CUSTOM",
 	
-	"statsScript":"loa.shipsystems.loa_wing_mode_swap",
+	"statsScript":"loa.shipsystems.LoA_WingMode_Swap",
 	"aiScript":"loa.shipsystems.ai.LoA_WingMode_Swap_AI",
 	
 	#"canUseWhileRightClickSystemOn":true,

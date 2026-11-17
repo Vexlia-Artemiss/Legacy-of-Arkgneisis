@@ -4,7 +4,7 @@
 	"aiType":"CUSTOM",
 	
 	"aiScript":"loa.shipsystems.ai.LoA_MassiveThrusters_AI",
-	"statsScript":"loa.shipsystems.loa_massivethrusters",
+	"statsScript":"loa.shipsystems.LoA_MassiveThrusters",
 	"runScriptWhileIdle":true,  # this means unapply() never gets called
 	
 	#"engineGlowColor":[255,175,125,255],

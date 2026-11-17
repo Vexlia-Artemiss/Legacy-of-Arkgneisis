@@ -4,7 +4,7 @@
 	"aiType":"CUSTOM",
 	
 	"aiScript":"loa.shipsystems.ai.LoA_MissileTube_AI",
-	"statsScript":"loa.shipsystems.loa_hotracks",
+	"statsScript":"loa.shipsystems.LoA_HotRacks",
 	
 	#"weaponGlowColor":[255,50,50,155],
 	#"weaponTypes":[BALLISTIC, ENERGY],

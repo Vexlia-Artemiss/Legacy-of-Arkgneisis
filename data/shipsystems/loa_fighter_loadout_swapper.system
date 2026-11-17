@@ -4,7 +4,7 @@
 	"aiType":"CUSTOM",
 	
 	"aiScript":"loa.shipsystems.ai.LoA_FighterLoadout_Swapper_AI",
-	"statsScript":"loa.shipsystems.loa_fighter_loadout_swapper",
+	"statsScript":"loa.shipsystems.LoA_FighterLoadout_Swapper",
 
 	"runScriptWhileIdle":true,
 
