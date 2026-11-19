@@ -12,7 +12,7 @@ public class LoA_HeavyPlasmaDriver_Impact implements BeamEffectPlugin
 {
 
     private static final Vector2f ZERO = new Vector2f();
-    private static final String SOUND_ID = "LoA_HeavyPlasmaDriver_Impact";
+    private static final String SOUND_ID = "al_heavyplasmadriver_impact";
     private static final Color BEAMER_COLOR_EXPLOSION = new Color(255, 200, 150, 255);
     private static final float BEAMER_EXPLOSION_RADIUS = 5f;
     private static final float BEAMER_EXPLOSION_DURATION = 0.5f;

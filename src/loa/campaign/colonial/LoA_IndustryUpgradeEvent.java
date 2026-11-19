@@ -5,6 +5,8 @@ import com.fs.starfarer.api.campaign.comm.IntelInfoPlugin;
 import com.fs.starfarer.api.campaign.econ.Industry;
 import com.fs.starfarer.api.campaign.econ.MarketAPI;
 import com.fs.starfarer.api.impl.campaign.ids.Tags;
+import com.fs.starfarer.api.loading.IndustrySpecAPI;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -57,7 +59,22 @@ public abstract class LoA_IndustryUpgradeEvent implements LoA_ColonialDevEventSc
             Industry ind = market.getIndustry(getUpgradeTarget(market));
 
             if (ind == null) upgradeFailSafe(market);
-            else ind.startUpgrading();
+            else {
+                // Histidine's fix
+                IndustrySpecAPI spec = ind.getSpec();
+                String upgradesTo = spec.getUpgrade();
+                // industry spec contains no upgrade ID, probably AotD VoK's doing
+                // for now, let's just build the destination industry directly... actually scratch that, we don't want
+                // to deal with stuff like having two battlestations at once, just nope out of here
+                // the proper fix is to set the failsafe industry as the upgrade ID, start upgrade, then clear the upgrade ID
+                if (upgradesTo == null) {
+                    //upgradeFailSafe(market);
+                    continue;
+                }
+                else {
+                    ind.startUpgrading();
+                }
+            }
 
             IntelInfoPlugin intel = getIntel(market);
             if (intel != null) Global.getSector().getIntelManager().queueIntel(intel);

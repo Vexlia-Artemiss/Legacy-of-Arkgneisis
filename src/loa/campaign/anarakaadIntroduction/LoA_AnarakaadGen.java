@@ -140,9 +140,10 @@ public class LoA_AnarakaadGen {
                 market.addTag(LoA_Conditions.TAG_PHOBIA);
             }
 
-            if (meatMarkets.contains(market.getPrimaryEntity().getId())) {
-                market.addCondition(LoA_Conditions.ARKARAN_CONTRABAND);
-            }
+            // TODO: Re-implementation of ARKARAN_CONTRABAND
+//            if (meatMarkets.contains(market.getPrimaryEntity().getId())) {
+//                market.addCondition(LoA_Conditions.ARKARAN_CONTRABAND);
+//            }
         }
 
         // Update economy again
