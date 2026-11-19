@@ -20,8 +20,8 @@ import java.util.*;
  * Bar event for the "reveal a market" event
  * @author Nicke535
  */
-public class loa_RevealMarketBarEvent extends BaseBarEventWithPerson {
-
+//Vexlia todo redo this throught rules probably? Maybe not actually be doable with rules
+public class LoA_RevealMarketBarEvent extends BaseBarEventWithPerson {
     private enum OptionId {
         INIT,
         CONTINUE_BUY_DRINKS,

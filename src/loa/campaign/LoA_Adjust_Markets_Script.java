@@ -9,6 +9,7 @@ import com.fs.starfarer.api.fleet.FleetMemberAPI;
 import com.fs.starfarer.api.impl.campaign.ids.Submarkets;
 import com.fs.starfarer.api.util.IntervalUtil;
 import com.fs.starfarer.api.util.Misc;
+import loa.ids.LoA_Ids;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -18,7 +19,7 @@ import java.util.Map;
 public class LoA_Adjust_Markets_Script implements EveryFrameScript {
 
     //The ID for the faction that has their markets adjusted
-    private static final String FACTION = "al_ars";
+    private static final String FACTION = LoA_Ids.LoA_Factions.ARS;
 
     //The percentage chances for each blueprint to be available on the Military market each longTracker period
     //0.001f = 0.1% chance to happen each longTracker update per market

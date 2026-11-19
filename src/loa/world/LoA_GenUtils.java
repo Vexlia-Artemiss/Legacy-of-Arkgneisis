@@ -9,6 +9,7 @@ import com.fs.starfarer.api.campaign.econ.MarketAPI;
 import com.fs.starfarer.api.impl.campaign.DerelictShipEntityPlugin;
 import com.fs.starfarer.api.impl.campaign.ids.Entities;
 import com.fs.starfarer.api.impl.campaign.ids.Factions;
+import com.fs.starfarer.api.impl.campaign.procgen.DefenderDataOverride;
 import com.fs.starfarer.api.impl.campaign.procgen.NebulaEditor;
 import com.fs.starfarer.api.impl.campaign.procgen.PlanetConditionGenerator;
 import com.fs.starfarer.api.impl.campaign.procgen.StarAge;
@@ -17,6 +18,7 @@ import com.fs.starfarer.api.impl.campaign.procgen.themes.SalvageSpecialAssigner;
 import com.fs.starfarer.api.impl.campaign.rulecmd.salvage.special.ShipRecoverySpecial;
 import com.fs.starfarer.api.impl.campaign.terrain.HyperspaceTerrainPlugin;
 import com.fs.starfarer.api.util.Misc;
+import org.jetbrains.annotations.Nullable;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -138,6 +140,28 @@ public class LoA_GenUtils {
         }
         return ship;
     }
+
+    //Mini-function for generating the derelicts in the system, and for generating the Champion
+    public static SectorEntityToken addDerelict(StarSystemAPI system, SectorEntityToken focus, String variantId,
+                                                ShipRecoverySpecial.ShipCondition condition, float orbitRadius, float daysToOrbit,
+                                                float startOrbitAngle, boolean recoverable, @Nullable DefenderDataOverride defenders) {
+
+        DerelictShipEntityPlugin.DerelictShipData params = new DerelictShipEntityPlugin.DerelictShipData(new ShipRecoverySpecial.PerShipData(variantId, condition), false);
+        SectorEntityToken ship = BaseThemeGenerator.addSalvageEntity(system, Entities.WRECK, Factions.NEUTRAL, params);
+        ship.setDiscoverable(true);
+
+        ship.setCircularOrbit(focus, startOrbitAngle, orbitRadius, daysToOrbit);
+
+        if (recoverable) {
+            SalvageSpecialAssigner.ShipRecoverySpecialCreator creator = new SalvageSpecialAssigner.ShipRecoverySpecialCreator(null, 0, 0, false, null, null);
+            Misc.setSalvageSpecial(ship, creator.createSpecial(ship, null));
+        }
+        if (defenders != null) {
+            Misc.setDefenderOverride(ship, defenders);
+        }
+        return ship;
+    }
+
 
     //Shorthand function for cleaning up hyperspace
     public static void cleanup(StarSystemAPI system){

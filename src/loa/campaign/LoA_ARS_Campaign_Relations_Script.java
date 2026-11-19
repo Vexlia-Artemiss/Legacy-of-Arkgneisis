@@ -1,4 +1,3 @@
-//By Nicke535, automatically reduces relations with certain factions should they ever get above an allowed level
 package loa.campaign;
 
 import com.fs.starfarer.api.EveryFrameScript;
@@ -11,6 +10,7 @@ import com.fs.starfarer.api.impl.campaign.ids.Factions;
 import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
 import loa.campaign.intel.LoA_Campaign_Relations_Intel;
+import loa.ids.LoA_Ids;
 import org.jetbrains.annotations.NotNull;
 import org.lazywizard.lazylib.MathUtils;
 import loa.LoA_ModPlugin;
@@ -21,10 +21,12 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class LoA_Campaign_Relations_Script implements EveryFrameScript {
+//By Nicke535, automatically reduces relations with certain factions should they ever get above an allowed level
+//Also sets ARS raid lists and calls them
+public class LoA_ARS_Campaign_Relations_Script implements EveryFrameScript {
 
     //The ID for the faction that gets their relations adjusted (sorry, couldn't remember your faction ID off the top of my head)
-    private static final String MAIN_FACTION = "al_ars";
+    private static final String MAIN_FACTION = LoA_Ids.LoA_Factions.ARS;
 
     //Map for faction relation limits: relations will never be above the level shown here for that faction, no matter what
     private static final Map<String, Float> FACTION_RELATION_MAXIMUMS = new HashMap<>();
@@ -322,7 +324,7 @@ public class LoA_Campaign_Relations_Script implements EveryFrameScript {
     }
 
     //Class for storing raid information compactly
-    private class CustomRaidDataPacket {
+    private static class CustomRaidDataPacket {
         private LoA_Campaign_Relations_Intel intel;
         private float repLevelBefore;
         private float raidDurationLeft;

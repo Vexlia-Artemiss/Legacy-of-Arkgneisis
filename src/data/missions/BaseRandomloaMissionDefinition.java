@@ -681,8 +681,8 @@ public class BaseRandomloaMissionDefinition implements MissionDefinitionPlugin
     {
         if (testMode && variantTester)
         {
-            player = Global.getSector().getFaction("al_ars");
-            enemy = Global.getSector().getFaction("al_ars");
+            player = Global.getSector().getFaction(LoA_Ids.LoA_Factions.ARS);
+            enemy = Global.getSector().getFaction(LoA_Ids.LoA_Factions.ARS);
             return;
         }
 

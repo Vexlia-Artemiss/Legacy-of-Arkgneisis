@@ -11,6 +11,7 @@ import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
 import loa.campaign.intel.LoA_Anargaia_Reveal_Intel;
 import loa.campaign.intel.LoA_RandomMarketReveal_Intel;
+import loa.ids.LoA_Ids;
 import org.apache.log4j.Logger;
 import org.jetbrains.annotations.Nullable;
 
@@ -20,6 +21,7 @@ import java.util.*;
  * A script managing all the revealing behaviour of all Anarakis markets
  * @author Nicke535
  */
+//I think this only for ARS?
 public class LoA_MarketReveal_Handler implements EveryFrameScript, DiscoverEntityListener {
     //A debug logger to more easily track what the script is doing
     public static Logger log = Global.getLogger(LoA_MarketReveal_Handler.class);
@@ -40,7 +42,7 @@ public class LoA_MarketReveal_Handler implements EveryFrameScript, DiscoverEntit
     private static final RepLevel REQUIRED_REP_FOR_ANARGAIA = RepLevel.COOPERATIVE;
 
     //Faction ID for the faction we reveal for
-    private static final String FACTION_ID = "al_ars";
+    private static final String FACTION_ID = LoA_Ids.LoA_Factions.ARS;
 
 
     /* - In-script variables - */
@@ -143,7 +145,7 @@ public class LoA_MarketReveal_Handler implements EveryFrameScript, DiscoverEntit
     }
 
     //Reveals a random market, of a specific size (or the closest available size if for some reason no market in that size can be revealed)
-    //      Also returns the market that was revealed, or null if none was revealed for some reason
+    //Also returns the market that was revealed, or null if none was revealed for some reason
     public static MarketAPI revealRandomMarket(int marketSize, @Nullable TextPanelAPI dialogueTextToPrintIn) {
         Object obj = Global.getSector().getMemoryWithoutUpdate().get(MEMORY_KEY);
         if (obj instanceof LoA_MarketReveal_Handler) {

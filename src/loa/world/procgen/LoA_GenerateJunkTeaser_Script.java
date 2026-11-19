@@ -1,4 +1,4 @@
-package loa.campaign;
+package loa.world.procgen;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.*;

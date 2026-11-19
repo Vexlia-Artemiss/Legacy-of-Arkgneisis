@@ -1,5 +1,5 @@
 // Bar event of the Champion quest
-package loa.campaign.intel.bar.events;
+package loa.campaign.missions.a_scent_of_adventure;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.*;
@@ -20,6 +20,7 @@ import com.fs.starfarer.api.impl.campaign.procgen.themes.SalvageSpecialAssigner;
 import com.fs.starfarer.api.impl.campaign.rulecmd.salvage.special.ShipRecoverySpecial;
 import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
+import loa.ids.LoA_Ids;
 import org.jetbrains.annotations.Nullable;
 import org.lazywizard.lazylib.MathUtils;
 
@@ -27,7 +28,7 @@ import java.awt.*;
 import java.util.*;
 import java.util.List;
 
-public class ChampionBarEvent extends BaseBarEventWithPerson {
+public class LoA_ChampionBarEvent extends BaseBarEventWithPerson {
 
     public static String CHAMPION_KEY = "$champion_derelict";
     public static String CHAMPION_SYSTEM_KEY = "$champion_system";
@@ -78,7 +79,7 @@ public class ChampionBarEvent extends BaseBarEventWithPerson {
         MARKET_FACTIONS.add(Factions.INDEPENDENT);
         MARKET_FACTIONS.add(Factions.PERSEAN);
         MARKET_FACTIONS.add(Factions.PIRATES);
-        MARKET_FACTIONS.add("al_ars");
+        MARKET_FACTIONS.add(LoA_Ids.LoA_Factions.ARS);
     }
 
     private static final float GAUSSIAN_DERELICT_PERCENTAGE = 0.3f;
@@ -91,7 +92,7 @@ public class ChampionBarEvent extends BaseBarEventWithPerson {
         ALLOWED_DERELICT_WRECKS.add("bastillon_Standard");
     }
 
-    public ChampionBarEvent() {
+    public LoA_ChampionBarEvent() {
         super();
     }
 
@@ -106,7 +107,6 @@ public class ChampionBarEvent extends BaseBarEventWithPerson {
 
     // spawn all the quest items. Done before intel is added to avoid issues
     protected void generate() {
-
         WeightedRandomPicker<StarSystemAPI> picker = new WeightedRandomPicker<StarSystemAPI>(random);
         for (StarSystemAPI system : Global.getSector().getStarSystems()) {
             if (system.hasTag(Tags.THEME_CORE_POPULATED) || system.hasTag(Tags.THEME_CORE_UNPOPULATED) || system.isNebula()) continue;
@@ -142,7 +142,7 @@ public class ChampionBarEvent extends BaseBarEventWithPerson {
         TextPanelAPI text = dialog.getTextPanel();
         SectorEntityToken champion = getChampion();
 
-        ChampionIntel intel = new ChampionIntel(champion, this);
+        LoA_ChampionIntel intel = new LoA_ChampionIntel(champion, this);
         Global.getSector().getIntelManager().addIntel(intel, false, text);
     }
 
@@ -207,7 +207,6 @@ public class ChampionBarEvent extends BaseBarEventWithPerson {
 
         switch (option) {
             case INIT:
-
                 text.addPara("You approach the spacer and they take note of you, a disarming smile and cocked brow marking their expression. 'Well well, someone's got a nose for opportunity, don't they?'");
 
                 options.addOption("Return their smile and nod, before inquiring further.", OptionId.CONTINUE_1);

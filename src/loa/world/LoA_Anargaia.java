@@ -168,7 +168,8 @@ public class LoA_Anargaia {
                         Industries.HEAVYBATTERIES,
                         Industries.HIGHCOMMAND,
                         Industries.FUELPROD,
-                        Industries.ORBITALWORKS
+                        Industries.ORBITALWORKS,
+                        Industries.REFINING
                 ),
                 0.3f,
                 true,

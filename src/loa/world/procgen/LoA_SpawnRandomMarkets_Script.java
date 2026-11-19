@@ -1,5 +1,5 @@
 //By Nicke535, spawns markets in the campaign similar to how Pirate and Pather bases are spawned
-package loa.campaign;
+package loa.world.procgen;
 
 import com.fs.starfarer.api.EveryFrameScript;
 import com.fs.starfarer.api.Global;
@@ -11,6 +11,7 @@ import com.fs.starfarer.api.campaign.econ.CommodityOnMarketAPI;
 import com.fs.starfarer.api.campaign.econ.EconomyAPI;
 import com.fs.starfarer.api.campaign.econ.MarketAPI;
 import com.fs.starfarer.api.combat.MutableStat;
+import com.fs.starfarer.api.impl.campaign.CoreLifecyclePluginImpl;
 import com.fs.starfarer.api.impl.campaign.ids.*;
 import com.fs.starfarer.api.impl.campaign.intel.deciv.DecivTracker;
 import com.fs.starfarer.api.impl.campaign.procgen.themes.BaseThemeGenerator;
@@ -18,13 +19,11 @@ import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
 import loa.LoA_ModPlugin;
 import exerelin.campaign.SectorManager;
+import loa.campaign.LoA_UpgradingMarket_Handler;
 import org.apache.log4j.Logger;
 import org.lazywizard.lazylib.MathUtils;
 
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.LinkedHashMap;
-import java.util.List;
+import java.util.*;
 
 public class LoA_SpawnRandomMarkets_Script implements EveryFrameScript {
     //A debug logger to more easily track what the script is doing
@@ -497,6 +496,9 @@ public class LoA_SpawnRandomMarkets_Script implements EveryFrameScript {
         entity.getDetectedRangeMod().modifyFlat("gen", 5000f);
 
         market.getMemoryWithoutUpdate().set("$nex_unbuyable", true);
+
+        CoreLifecyclePluginImpl.createInitialPeople(market, new Random());
+        CoreLifecyclePluginImpl.addMissingPeople();
         
         //Reapplies our industries to ensure the effects are correct
         market.reapplyIndustries();

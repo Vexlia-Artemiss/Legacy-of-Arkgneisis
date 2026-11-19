@@ -86,12 +86,12 @@ public class LoA_AnarakaadFactionsRelations
         
 //        StarSystemAPI system = sector.getStarSystem("Zagan");
 //        
-//        SectorEntityToken al_parasol = system.addCustomEntity("al_parasol", "Parasol Station", "al_arsbase_6", "al_ars");
+//        SectorEntityToken al_parasol = system.addCustomEntity("al_parasol", "Parasol Station", "al_arsbase_6", "loa_ars");
 //        al_parasol.setCircularOrbit(system.getEntityById("Zagan"), 0, 3500, 225);
 //        al_parasol.setCustomDescriptionId("al_arsbase_6_parasol");
 //        al_parasol.setInteractionImage("illustrations", "hound_hangar");
 //
-//        MarketAPI al_parasol_market = al_campaign_hax.addMarketplace("al_ars", al_parasol,
+//        MarketAPI al_parasol_market = al_campaign_hax.addMarketplace("loa_ars", al_parasol,
 //                null,
 //                "Parasol Station", 6,
 //

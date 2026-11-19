@@ -7,7 +7,7 @@ import org.lazywizard.lazylib.FastTrig;
 import org.lwjgl.util.vector.Vector2f;  
 import java.awt.*;  
   
-public class NicToyCustomTrailObject {  
+public class LoA_NicToyCustomTrailObject {
     //Private, non-varying values  
     private float inDuration = 0f;  
     private float mainDuration = 0f;  
@@ -38,9 +38,9 @@ public class NicToyCustomTrailObject {
     public float currentOpacity = 0f;  
   
     //Main instantiator: generates a full CustomTrailObject with all necessary values  
-    public NicToyCustomTrailObject (float inDuration, float mainDuration, float outDuration, float startSize, float endSize, float startAngleVelocity,  
-                                    float endAngleVelocity, float mainOpacity, int blendModeSRC, int blendModeDEST, float startSpeed, float endSpeed,  
-                                    Color startColor, Color endColor, float angle, Vector2f spawnLocation, float textureLoopLength) {  
+    public LoA_NicToyCustomTrailObject(float inDuration, float mainDuration, float outDuration, float startSize, float endSize, float startAngleVelocity,
+                                       float endAngleVelocity, float mainOpacity, int blendModeSRC, int blendModeDEST, float startSpeed, float endSpeed,
+                                       Color startColor, Color endColor, float angle, Vector2f spawnLocation, float textureLoopLength) {
         this.inDuration = inDuration;  
         this.mainDuration = mainDuration;  
         this.outDuration = outDuration;  

@@ -1,13 +1,13 @@
 // spawn the bar event for the Champion quest
-package loa.campaign.intel.bar.events;
+package loa.campaign.missions.a_scent_of_adventure;
 
 import com.fs.starfarer.api.impl.campaign.intel.bar.PortsideBarEvent;
 import com.fs.starfarer.api.impl.campaign.intel.bar.events.BaseBarEventCreator;
 
-public class ChampionBarEventCreator extends BaseBarEventCreator {
+public class LoA_ChampionBarEventCreator extends BaseBarEventCreator {
 
     public PortsideBarEvent createBarEvent() {
-        return new ChampionBarEvent();
+        return new LoA_ChampionBarEvent();
     }
 
     @Override

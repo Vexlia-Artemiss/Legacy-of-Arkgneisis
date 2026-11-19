@@ -15,7 +15,7 @@ import static org.lwjgl.opengl.GL11.*;
   
 //This class handles each "segment" of a trail: each CustomTrailObject within the CustomTrailTracker is considered to be linked to the other objects.  
 //To make a new "segment" of trail, unrelated to the others, you have to create a new Tracker. The trail is invisible until at least two objects are in it  
-public class NicToyCustomTrailTracker {  
+public class LoA_NicToyCustomTrailTracker {
     //For scrolling textures - NOTE: we always use the most recent scroll speed for the trail, if it for some reason changes mid-trail  
     private float scrollingTextureOffset = 0f;  
     public float scrollSpeed = 0f;  
@@ -24,10 +24,10 @@ public class NicToyCustomTrailTracker {
     public boolean isAnimated = false;  
     public int currentAnimRenderTexture = 0;  
   
-    private List<NicToyCustomTrailObject> allTrailParts = new ArrayList<NicToyCustomTrailObject>();  
+    private List<LoA_NicToyCustomTrailObject> allTrailParts = new ArrayList<LoA_NicToyCustomTrailObject>();
   
     //Adds a new object to the trail, at the end (start visually) of our existing ones  
-    public void addNewTrailObject (NicToyCustomTrailObject objectToAdd) {  
+    public void addNewTrailObject (LoA_NicToyCustomTrailObject objectToAdd) {
         allTrailParts.add(objectToAdd);  
     }  
   
@@ -59,8 +59,8 @@ public class NicToyCustomTrailTracker {
         float texDistTracker = 0f;  
         for (int i = 0; i < allTrailParts.size()-1; i++) {  
             //First, get a handle for our parts so we can make the code shorter  
-            NicToyCustomTrailObject part1 = allTrailParts.get(i);   //Current part  
-            NicToyCustomTrailObject part2 = allTrailParts.get(i+1); //Next part  
+            LoA_NicToyCustomTrailObject part1 = allTrailParts.get(i);   //Current part
+            LoA_NicToyCustomTrailObject part2 = allTrailParts.get(i+1); //Next part
   
             //Then, determine the corner points of both this and the next trail part  
             Vector2f point1Left = new Vector2f(part1.currentLocation.x + ((part1.currentSize / 2) * (float)FastTrig.cos(Math.toRadians(part1.angle + 90))), part1.currentLocation.y + ((part1.currentSize / 2) * (float)FastTrig.sin(Math.toRadians(part1.angle + 90))));  
@@ -140,7 +140,7 @@ public class NicToyCustomTrailTracker {
   
     //Quickhand function to tick down all trail objects at once, by an equal amount of time. Also ticks texture scrolling, if we have it  
     public void tickTimersInTrail (float amount) {  
-        for (NicToyCustomTrailObject part : allTrailParts) {  
+        for (LoA_NicToyCustomTrailObject part : allTrailParts) {
             part.tick(amount);  
         }  
   
@@ -150,14 +150,14 @@ public class NicToyCustomTrailTracker {
   
     //Quickhand function to remove all trail objects which has timed out... this can start looking *really* wierd if you try making a trail with varying fade time  
     public void clearAllDeadObjects (){  
-        List<NicToyCustomTrailObject> toRemove = new ArrayList<NicToyCustomTrailObject>();  
-        for (NicToyCustomTrailObject part : allTrailParts) {  
+        List<LoA_NicToyCustomTrailObject> toRemove = new ArrayList<LoA_NicToyCustomTrailObject>();
+        for (LoA_NicToyCustomTrailObject part : allTrailParts) {
             if (part.getSpentLifetime() >= part.getTotalLifetime()) {  
                 toRemove.add(part);  
             }  
         }  
   
-        for (NicToyCustomTrailObject part : toRemove) {  
+        for (LoA_NicToyCustomTrailObject part : toRemove) {
             allTrailParts.remove(part);  
         }  
     }  

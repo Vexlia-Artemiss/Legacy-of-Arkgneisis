@@ -17,6 +17,8 @@ import com.fs.starfarer.api.impl.campaign.intel.bar.events.BarEventManager;
 import com.fs.starfarer.api.impl.campaign.procgen.Constellation;
 import com.fs.starfarer.api.impl.campaign.procgen.StarAge;
 import com.fs.starfarer.api.impl.campaign.shared.SharedData;
+import loa.campaign.missions.lancer.LoA_ChampBlueprint_Script;
+import loa.ids.LoA_Ids;
 import loa.ids.LoA_Ids.LoA_Entities;
 import loa.ids.LoA_People;
 import loa.weapons.missile_ai.LoA_SiegeMissile_AI;
@@ -32,8 +34,8 @@ import loa.campaign.colonial.LoA_ColonialXenoDerelict;
 import loa.campaign.colonial.LoA_ColonialDevelopmentTracker;
 import loa.campaign.colonial.LoA_ColonialXenoFleet;
 import loa.campaign.econ.conditions.LoA_RaidEconomy;
-import loa.campaign.intel.bar.events.ChampionBarEventCreator;
-import loa.campaign.intel.bar.events.loa_RevealMarketBarEventCreator;
+import loa.campaign.missions.a_scent_of_adventure.LoA_ChampionBarEventCreator;
+import loa.campaign.intel.bar.events.LoA_RevealMarketBarEventCreator;
 import loa.campaign.listeners.LoA_PersistentUnlocker_Listener;
 import loa.campaign.managers.LoA_CloseAirSupport_Manager;
 import loa.world.anarakaad.LoA_AnarakaadConstellation;
@@ -44,6 +46,8 @@ import loa.world.anarakaad.LoA_GatewaySystem;
 import loa.world.anarakaad.LoA_ModrakkaSystem;
 import loa.world.anarakaad.LoA_AnarakaadFactionsRelations;
 import loa.world.LoA_Anargaia;
+import loa.world.procgen.LoA_GenerateJunkTeaser_Script;
+import loa.world.procgen.LoA_SpawnRandomMarkets_Script;
 import org.dark.shaders.light.LightData;
 import org.dark.shaders.util.ShaderLib;
 import org.dark.shaders.util.TextureData;
@@ -71,6 +75,9 @@ public class LoA_ModPlugin extends BaseModPlugin {
     public static final String NEEDLE_MISSILE = "loa_needle_missile";
     public static final String MOSAIC_TORPEDO = "loa_mosaic_torpedo";
 
+    //Set up change throught boolean for future posible testing
+    private boolean hide_anakaraad = true;
+
 
     //Loads in if we have Nexerelin or not; this is important for some later script checking
     public static transient boolean isExerelin;
@@ -79,6 +86,7 @@ public class LoA_ModPlugin extends BaseModPlugin {
     public void onApplicationLoad() {
         isExerelin = Global.getSettings().getModManager().isModEnabled("nexerelin");
 
+        //Probably redundant? Remove at some point
         boolean hasLazyLib = Global.getSettings().getModManager().isModEnabled("lw_lazylib");
         if (!hasLazyLib) {
             throw new RuntimeException("Legacy of Arkgneisis requires LazyLib!"
@@ -110,7 +118,7 @@ public class LoA_ModPlugin extends BaseModPlugin {
 
     @Override
     public void onNewGame() {
-        SharedData.getData().getPersonBountyEventData().addParticipatingFaction("al_ars"); // Posts bounties
+        SharedData.getData().getPersonBountyEventData().addParticipatingFaction(LoA_Ids.LoA_Factions.ARS); // Posts bounties
         initAnarakis();
 
         SectorAPI sector = Global.getSector();
@@ -119,33 +127,36 @@ public class LoA_ModPlugin extends BaseModPlugin {
         sector.getMemoryWithoutUpdate().set(SECTOR_AGE_KEY, SECTOR_AGE);
         sector.getMemoryWithoutUpdate().set(SECTOR_SIZE_KEY, SECTOR_SIZE);
 
-        // Place hand-made systems into a map to pass to the constellation generator
-        Map<StarSystemAPI, LoA_SystemLoc> anarakaadSystems = new HashMap<>();
+        //Change the value to false for Constellation testing
+        if(!hide_anakaraad) {
+            // Place hand-made systems into a map to pass to the constellation generator
+            Map<StarSystemAPI, LoA_SystemLoc> anarakaadSystems = new HashMap<>();
 
-        StarSystemAPI s = LoA_AnarsalnSystem.generate(sector);
-        LoA_SystemLoc loc = new LoA_SystemLoc(180f, 500f); // angle, distance
-        anarakaadSystems.put(s, loc);
+            StarSystemAPI s = LoA_AnarsalnSystem.generate(sector);
+            LoA_SystemLoc loc = new LoA_SystemLoc(180f, 500f); // angle, distance
+            anarakaadSystems.put(s, loc);
 
-        s = LoA_AytanseggSystem.generate(sector);
-        loc = new LoA_SystemLoc(0f, 3000f);
-        anarakaadSystems.put(s, loc);
+            s = LoA_AytanseggSystem.generate(sector);
+            loc = new LoA_SystemLoc(0f, 3000f);
+            anarakaadSystems.put(s, loc);
 
-        s = LoA_GatewaySystem.generate(sector);
-        loc = new LoA_SystemLoc(70f, 1750f);
-        anarakaadSystems.put(s, loc);
+            s = LoA_GatewaySystem.generate(sector);
+            loc = new LoA_SystemLoc(70f, 1750f);
+            anarakaadSystems.put(s, loc);
 
-        s = LoA_ModrakkaSystem.generate(sector);
-        loc = new LoA_SystemLoc(220f, 4250f);
-        anarakaadSystems.put(s, loc);
+            s = LoA_ModrakkaSystem.generate(sector);
+            loc = new LoA_SystemLoc(220f, 4250f);
+            anarakaadSystems.put(s, loc);
 
-        Constellation constellar = LoA_AnarakaadConstellation.generate(sector, anarakaadSystems);
+            Constellation constellar = LoA_AnarakaadConstellation.generate(sector, anarakaadSystems);
 
-        // Add the script that creates the first contact encounter
-        List<String> systemIds = new ArrayList<>();
-        for (StarSystemAPI system : constellar.getSystems()) systemIds.add(system.getId());
-        sector.addScript(new LoA_ColonialFirstContactScript(systemIds));
+            // Add the script that creates the first contact encounter
+            List<String> systemIds = new ArrayList<>();
+            for (StarSystemAPI system : constellar.getSystems()) systemIds.add(system.getId());
+            sector.addScript(new LoA_ColonialFirstContactScript(systemIds));
 
-        sector.getMemoryWithoutUpdate().set(LoA_Entities.ARKARAN_CONSTELLATION, constellar);
+            sector.getMemoryWithoutUpdate().set(LoA_Entities.ARKARAN_CONSTELLATION, constellar);
+        }
     }
 
     //We want to do this slightly after normal new game, to be sure all systems have had time to update their tags and such
@@ -189,11 +200,13 @@ public class LoA_ModPlugin extends BaseModPlugin {
 
     protected void addBarEvents() {
         BarEventManager bar = BarEventManager.getInstance();
-        if (!bar.hasEventCreator(ChampionBarEventCreator.class)) {
-            bar.addEventCreator(new ChampionBarEventCreator());
+        //Leads into quest
+        if (!bar.hasEventCreator(LoA_ChampionBarEventCreator.class)) {
+            bar.addEventCreator(new LoA_ChampionBarEventCreator());
         }
-        if (!bar.hasEventCreator(loa_RevealMarketBarEventCreator.class)) {
-            bar.addEventCreator(new loa_RevealMarketBarEventCreator());
+        //Just adds outpost intel
+        if (!bar.hasEventCreator(LoA_RevealMarketBarEventCreator.class)) {
+            bar.addEventCreator(new LoA_RevealMarketBarEventCreator());
         }
     }
 
@@ -219,10 +232,11 @@ public class LoA_ModPlugin extends BaseModPlugin {
         }
     }
 
+    //For all stuff connected to ARS
     private static void initAnarakis() {
         //Always add in our scripts
-        Global.getSector().addScript(new LoA_ChampBlueprint_Script());
-        Global.getSector().addScript(new LoA_Campaign_Relations_Script());
+        Global.getSector().addScript(new LoA_ChampBlueprint_Script()); //probably can be added on acquiring the ship and not here
+        Global.getSector().addScript(new LoA_ARS_Campaign_Relations_Script());
         Global.getSector().addScript(new LoA_Adjust_Markets_Script());
 
         // Is this a standard game, or Nexerelin *not* Corvus mode?
@@ -231,7 +245,7 @@ public class LoA_ModPlugin extends BaseModPlugin {
             return;
         }
 
-        // Ok, then place our stations in vanilla star systems!
+        //Ok, then place our stations in vanilla star systems!
 //        new al_magec().generate(Global.getSector());
 //        new al_mayasura().generate(Global.getSector());
 //        new al_yma().generate(Global.getSector());
@@ -239,8 +253,8 @@ public class LoA_ModPlugin extends BaseModPlugin {
 
 
         //Also add in our special station generation and the Capitol
-        MarketAPI anarGaia = new LoA_Anargaia().generate(Global.getSector());
-        Global.getSector().addScript(new LoA_SpawnRandomMarkets_Script(anarGaia));
+        MarketAPI Anargaia = new LoA_Anargaia().generate(Global.getSector());
+        Global.getSector().addScript(new LoA_SpawnRandomMarkets_Script(Anargaia));
         Global.getSector().addScript(new LoA_MarketReveal_Handler());
     }
 

@@ -1,4 +1,4 @@
-package loa.campaign;
+package loa.campaign.missions.lancer;
 
 import com.fs.starfarer.api.EveryFrameScript;
 import com.fs.starfarer.api.Global;
@@ -10,7 +10,6 @@ import com.fs.starfarer.api.fleet.FleetMemberAPI;
 import com.fs.starfarer.api.impl.campaign.ids.Skills;
 import com.fs.starfarer.api.util.IntervalUtil;
 import com.fs.starfarer.api.util.Misc;
-import loa.campaign.intel.LoA_ChampBlueprint_Intel;
 
 import java.util.ArrayList;
 import java.util.HashMap;

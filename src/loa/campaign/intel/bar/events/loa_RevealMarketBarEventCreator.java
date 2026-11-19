@@ -7,11 +7,11 @@ import com.fs.starfarer.api.impl.campaign.intel.bar.events.BaseBarEventCreator;
  * Bar event creator for the random "reveal a market" events
  * @author Nicke535
  */
-public class loa_RevealMarketBarEventCreator extends BaseBarEventCreator {
+public class LoA_RevealMarketBarEventCreator extends BaseBarEventCreator {
     private static final boolean DEBUG_MODE = true;
 
     public PortsideBarEvent createBarEvent() {
-        return new loa_RevealMarketBarEvent();
+        return new LoA_RevealMarketBarEvent();
     }
 
     @Override

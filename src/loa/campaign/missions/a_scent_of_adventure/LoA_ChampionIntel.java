@@ -1,4 +1,4 @@
-package loa.campaign.intel.bar.events;
+package loa.campaign.missions.a_scent_of_adventure;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.*;
@@ -26,7 +26,8 @@ import java.util.Set;
 
 import static com.fs.starfarer.api.impl.campaign.ids.FleetTypes.PATROL_LARGE;
 
-public class ChampionIntel extends BaseIntelPlugin implements FleetEventListener {
+//Huh, so it not a mission in normal sense, weird
+public class LoA_ChampionIntel extends BaseIntelPlugin implements FleetEventListener {
 
     public static enum ChampionStage {
         FIND_CHAMPION,
@@ -47,13 +48,13 @@ public class ChampionIntel extends BaseIntelPlugin implements FleetEventListener
 
     protected SectorEntityToken champion;
     protected StarSystemAPI system;
-    protected ChampionBarEvent event;
+    protected LoA_ChampionBarEvent event;
     public String icon;
 
     protected ChampionStage stage;
 
     // initial task
-    public ChampionIntel(SectorEntityToken champion, ChampionBarEvent event) {
+    public LoA_ChampionIntel(SectorEntityToken champion, LoA_ChampionBarEvent event) {
         this.champion = champion;
         this.event = event;
 
@@ -86,7 +87,7 @@ public class ChampionIntel extends BaseIntelPlugin implements FleetEventListener
         String action = params.get(0).getString(memoryMap);
 
         MemoryAPI memory = champion.getMemoryWithoutUpdate();
-        system = ChampionBarEvent.getSystem();
+        system = LoA_ChampionBarEvent.getSystem();
         if (action.equals("continue1")) {
             Misc.makeUnimportant(champion, "champion");
             if (Global.getSector().getFaction(Factions.PIRATES).getRelationshipLevel(Factions.PLAYER).isAtBest(RepLevel.NEUTRAL)) {
@@ -123,7 +124,7 @@ public class ChampionIntel extends BaseIntelPlugin implements FleetEventListener
                 );
                 CampaignFleetAPI fleet = FleetFactoryV3.createFleet(fleetparams);
                 PersonAPI commander = fleet.getCommander();
-                PersonAPI person = ChampionBarEvent.getPirate();
+                PersonAPI person = LoA_ChampionBarEvent.getPirate();
 
                 commander.setName(person.getName());
                 commander.setPortraitSprite(person.getPortraitSprite());
@@ -131,7 +132,7 @@ public class ChampionIntel extends BaseIntelPlugin implements FleetEventListener
 
                 champion.getContainingLocation().addEntity(fleet);
                 Vector2f loc = Global.getSector().getPlayerFleet().getLocation();
-                Vector2f loc2 = Misc.getPointAtRadius(loc, 50);
+                Vector2f loc2 = Misc.getPointAtRadius(loc, 700);
                 fleet.setLocation(loc2.x, loc2.y);
                 fleet.getStats().addTemporaryModPercent(100000f, "champion_sensorbuff", "Infinite sight", 3000f, fleet.getStats().getSensorRangeMod());
                 fleet.addAssignment(FleetAssignment.INTERCEPT, Global.getSector().getPlayerFleet(), 10000f, "intercepting your fleet", null);
@@ -222,7 +223,7 @@ public class ChampionIntel extends BaseIntelPlugin implements FleetEventListener
         bullet(info);
         boolean isUpdate = getListInfoParam() != null;
 
-        system = ChampionBarEvent.getSystem();
+        system = LoA_ChampionBarEvent.getSystem();
 
         if (stage == ChampionStage.FIND_CHAMPION) {
             info.addPara("Explore the %s", initPad, h, system.getName());
@@ -255,7 +256,7 @@ public class ChampionIntel extends BaseIntelPlugin implements FleetEventListener
         float pad = 3f;
         float opad = 10f;
 
-        StarSystemAPI system = ChampionBarEvent.getSystem();
+        StarSystemAPI system = LoA_ChampionBarEvent.getSystem();
 
         if (stage == ChampionStage.FIND_CHAMPION) {
             info.addPara("Head out and explore the %s . There should " +

@@ -2,20 +2,15 @@
 //Contains a whole bunch of loose functions for getting everything necessary to create the Champion and its terrain
 //
 //While many functions have variables as input, some more "advanced" options are directly in this file
-package loa.campaign;
+package loa.campaign.missions.a_scent_of_adventure;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.*;
-import com.fs.starfarer.api.impl.campaign.DerelictShipEntityPlugin;
-import com.fs.starfarer.api.impl.campaign.ids.Entities;
 import com.fs.starfarer.api.impl.campaign.ids.Factions;
 import com.fs.starfarer.api.impl.campaign.ids.Terrain;
 import com.fs.starfarer.api.impl.campaign.procgen.DefenderDataOverride;
-import com.fs.starfarer.api.impl.campaign.procgen.themes.BaseThemeGenerator;
-import com.fs.starfarer.api.impl.campaign.procgen.themes.SalvageSpecialAssigner;
 import com.fs.starfarer.api.impl.campaign.rulecmd.salvage.special.ShipRecoverySpecial;
-import com.fs.starfarer.api.util.Misc;
-import org.jetbrains.annotations.Nullable;
+import loa.world.LoA_GenUtils;
 import org.lazywizard.lazylib.MathUtils;
 
 import java.awt.*;
@@ -23,6 +18,8 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
+//Seems to be unused and many of things here been replicated in LoA_ChampionBarEvent
+@Deprecated
 public class LoA_GenerateChampion_Script {
     // --------------These are some constant settings for the entire file, which were deemed unnecessary to put in the functions themselves--------------
     //How many of our randomly-spawned derelicts (for the champion's belt) use Gaussian distribution (more appear closer to the Champion)?
@@ -182,7 +179,7 @@ public class LoA_GenerateChampion_Script {
 
         //Then, we spawn the champion itself, with defenders
         DefenderDataOverride defenders = new DefenderDataOverride(Factions.DERELICT, 1f,championDefenderStrengthMin,championDefenderStrengthMax);
-        addDerelict(system, system.getCenter(), "loaht_champion1_d_wreck", ShipRecoverySpecial.ShipCondition.BATTERED, orbitRadius, orbitTime,
+        LoA_GenUtils.addDerelict(system, system.getCenter(), "loaht_champion1_d_wreck", ShipRecoverySpecial.ShipCondition.BATTERED, orbitRadius, orbitTime,
                 championAngle, true, defenders);
 
         //And lastly, we add all the non-salvageable derelicts
@@ -202,31 +199,9 @@ public class LoA_GenerateChampion_Script {
             float localRadius = MathUtils.getRandomNumberInRange(orbitRadius-orbitVariance, orbitRadius+orbitVariance);
 
             //Lastly, spawn the derelict
-            addDerelict(system, system.getCenter(), getDerelictVariant(), ShipRecoverySpecial.ShipCondition.WRECKED,
+            LoA_GenUtils.addDerelict(system, system.getCenter(), getDerelictVariant(), ShipRecoverySpecial.ShipCondition.WRECKED,
                     localRadius, orbitTime, angle, false, null);
         }
-    }
-
-
-    //Mini-function for generating the derelicts in the system, and for generating the Champion
-    private static SectorEntityToken addDerelict(StarSystemAPI system, SectorEntityToken focus, String variantId,
-                                                ShipRecoverySpecial.ShipCondition condition, float orbitRadius, float daysToOrbit,
-                                                float startOrbitAngle, boolean recoverable, @Nullable DefenderDataOverride defenders) {
-
-        DerelictShipEntityPlugin.DerelictShipData params = new DerelictShipEntityPlugin.DerelictShipData(new ShipRecoverySpecial.PerShipData(variantId, condition), false);
-        SectorEntityToken ship = BaseThemeGenerator.addSalvageEntity(system, Entities.WRECK, Factions.NEUTRAL, params);
-        ship.setDiscoverable(true);
-
-        ship.setCircularOrbit(focus, startOrbitAngle, orbitRadius, daysToOrbit);
-
-        if (recoverable) {
-            SalvageSpecialAssigner.ShipRecoverySpecialCreator creator = new SalvageSpecialAssigner.ShipRecoverySpecialCreator(null, 0, 0, false, null, null);
-            Misc.setSalvageSpecial(ship, creator.createSpecial(ship, null));
-        }
-        if (defenders != null) {
-            Misc.setDefenderOverride(ship, defenders);
-        }
-        return ship;
     }
 
 

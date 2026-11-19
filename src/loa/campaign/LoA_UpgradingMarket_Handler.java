@@ -12,6 +12,7 @@ import com.fs.starfarer.api.impl.campaign.ids.Factions;
 import com.fs.starfarer.api.impl.campaign.ids.Submarkets;
 import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
+import loa.world.procgen.LoA_SpawnRandomMarkets_Script;
 import org.apache.log4j.Logger;
 
 import java.util.ArrayList;

@@ -93,7 +93,8 @@ public class LoA_ColonialFirstContactScript implements EveryFrameScript, FleetEv
         this.encounterBegun = false;
         this.starSystems = starSystems;
         this.interval = new IntervalUtil(0.2f, 0.4f);
-        daysRemaining = NPC_TIMER_MIN + new Random().nextFloat() * (NPC_TIMER_MAX - NPC_TIMER_MIN);
+        //daysRemaining = NPC_TIMER_MIN + new Random().nextFloat() * (NPC_TIMER_MAX - NPC_TIMER_MIN);
+        daysRemaining = 5f;
     }
 
     @Override

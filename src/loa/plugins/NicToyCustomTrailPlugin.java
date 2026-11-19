@@ -9,8 +9,8 @@ import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.*;  
 import com.fs.starfarer.api.graphics.SpriteAPI;  
 import com.fs.starfarer.api.input.InputEventAPI;  
-import loa.utils.NicToyCustomTrailObject;
-import loa.utils.NicToyCustomTrailTracker;
+import loa.utils.LoA_NicToyCustomTrailObject;
+import loa.utils.LoA_NicToyCustomTrailTracker;
 import org.lwjgl.util.vector.Vector2f;  
   
 import java.util.ArrayList;  
@@ -28,10 +28,10 @@ public class NicToyCustomTrailPlugin extends BaseEveryFrameCombatPlugin {
     private static float usedCutterIDs = -1f;  
   
     //Map which handles all the trails: takes in an integer (the texture) and a map of NicToyCustomTrailTrackers, identified by a unique ID which must be tracked for each source independantly  
-    private Map<Integer, Map<Float, NicToyCustomTrailTracker>> mainMap = new HashMap<Integer, Map<Float, NicToyCustomTrailTracker>>();  
+    private Map<Integer, Map<Float, LoA_NicToyCustomTrailTracker>> mainMap = new HashMap<Integer, Map<Float, LoA_NicToyCustomTrailTracker>>();
   
     //Map similar to mainMap, but for animated trails  
-    private Map<Float, NicToyCustomTrailTracker> animMap = new HashMap<Float, NicToyCustomTrailTracker>();  
+    private Map<Float, LoA_NicToyCustomTrailTracker> animMap = new HashMap<Float, LoA_NicToyCustomTrailTracker>();
   
     //Map for "cutting" trails: if a trail belongs to an entity (it hasn't already been cut) its ID is here  
     private Map<Integer, Map<CombatEntityAPI, List<Float>>> cuttingMap = new HashMap<Integer, Map<CombatEntityAPI, List<Float>>>();  
@@ -138,10 +138,10 @@ public class NicToyCustomTrailPlugin extends BaseEveryFrameCombatPlugin {
         //Finds the correct maps, and ensures they are actually instantiated [and adds our ID to the cutting map]  
         int texID = sprite.getTextureId();  
         if (plugin.mainMap.get(texID) == null) {  
-            plugin.mainMap.put(texID, new HashMap<Float, NicToyCustomTrailTracker>());  
+            plugin.mainMap.put(texID, new HashMap<Float, LoA_NicToyCustomTrailTracker>());
         }  
         if (plugin.mainMap.get(texID).get(ID) == null) {  
-            plugin.mainMap.get(texID).put(ID, new NicToyCustomTrailTracker());  
+            plugin.mainMap.get(texID).put(ID, new LoA_NicToyCustomTrailTracker());
         }  
         if (linkedEntity != null) {  
             if (plugin.cuttingMap.get(texID) == null) {  
@@ -164,7 +164,7 @@ public class NicToyCustomTrailPlugin extends BaseEveryFrameCombatPlugin {
         }  
   
         //Creates the custom object we want  
-        NicToyCustomTrailObject objectToAdd = new NicToyCustomTrailObject(0f, 0f, duration, startSize, endSize, 0f, 0f,  
+        LoA_NicToyCustomTrailObject objectToAdd = new LoA_NicToyCustomTrailObject(0f, 0f, duration, startSize, endSize, 0f, 0f,
                 opacity, srcBlend, destBlend, speed, speed, color, color, angle, position, -1f);  
   
         //And finally add it to the correct location in our maps  
@@ -240,10 +240,10 @@ public class NicToyCustomTrailPlugin extends BaseEveryFrameCombatPlugin {
         //Finds the correct maps, and ensures they are actually instantiated  
         int texID = sprite.getTextureId();  
         if (plugin.mainMap.get(texID) == null) {  
-            plugin.mainMap.put(texID, new HashMap<Float, NicToyCustomTrailTracker>());  
+            plugin.mainMap.put(texID, new HashMap<Float, LoA_NicToyCustomTrailTracker>());
         }  
         if (plugin.mainMap.get(texID).get(ID) == null) {  
-            plugin.mainMap.get(texID).put(ID, new NicToyCustomTrailTracker());  
+            plugin.mainMap.get(texID).put(ID, new LoA_NicToyCustomTrailTracker());
         }  
         if (linkedEntity != null) {  
             if (plugin.cuttingMap.get(texID) == null) {  
@@ -261,7 +261,7 @@ public class NicToyCustomTrailPlugin extends BaseEveryFrameCombatPlugin {
         plugin.mainMap.get(texID).get(ID).scrollSpeed = textureScrollSpeed;  
   
         //Creates the custom object we want  
-        NicToyCustomTrailObject objectToAdd = new NicToyCustomTrailObject(inDuration, mainDuration, outDuration, startSize, endSize, startAngularVelocity, endAngularVelocity,  
+        LoA_NicToyCustomTrailObject objectToAdd = new LoA_NicToyCustomTrailObject(inDuration, mainDuration, outDuration, startSize, endSize, startAngularVelocity, endAngularVelocity,
                 opacity, blendModeSRC, blendModeDEST, startSpeed, endSpeed, startColor, endColor, angle, position, textureLoopLength);  
   
         //And finally add it to the correct location in our maps  
@@ -337,7 +337,7 @@ public class NicToyCustomTrailPlugin extends BaseEveryFrameCombatPlugin {
   
         //Finds the correct maps, and ensures they are actually instantiated  
         if (plugin.animMap.get(ID) == null) {  
-            plugin.animMap.put(ID, new NicToyCustomTrailTracker());  
+            plugin.animMap.put(ID, new LoA_NicToyCustomTrailTracker());
         }  
         if (linkedEntity != null) {  
             if (plugin.cuttingMapAnimated.get(linkedEntity) == null) {  
@@ -357,7 +357,7 @@ public class NicToyCustomTrailPlugin extends BaseEveryFrameCombatPlugin {
         plugin.animMap.get(ID).currentAnimRenderTexture = texID;  
   
         //Creates the custom object we want  
-        NicToyCustomTrailObject objectToAdd = new NicToyCustomTrailObject(inDuration, mainDuration, outDuration, startSize, endSize, startAngularVelocity, endAngularVelocity,  
+        LoA_NicToyCustomTrailObject objectToAdd = new LoA_NicToyCustomTrailObject(inDuration, mainDuration, outDuration, startSize, endSize, startAngularVelocity, endAngularVelocity,
                 opacity, blendModeSRC, blendModeDEST, startSpeed, endSpeed, startColor, endColor, angle, position, textureLoopLength);  
   
         //And finally add it to the correct location in our maps  

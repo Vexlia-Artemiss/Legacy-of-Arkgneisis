@@ -11,6 +11,7 @@ import com.fs.starfarer.api.ui.LabelAPI;
 import com.fs.starfarer.api.ui.SectorMapAPI;
 import com.fs.starfarer.api.ui.TooltipMakerAPI;
 import com.fs.starfarer.api.util.Misc;
+import loa.ids.LoA_Ids;
 
 import java.awt.*;
 import java.util.List;
@@ -19,7 +20,7 @@ import java.util.Set;
 
 public class LoA_Campaign_Relations_Intel extends BaseIntelPlugin {
     //The ID for the Anarakis
-    private static final String MAIN_FACTION = "al_ars";
+    private static final String MAIN_FACTION = LoA_Ids.LoA_Factions.ARS;
 
     //Which faction are we angry at this time?
     private FactionAPI factionToBeAngryAt = null;

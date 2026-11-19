@@ -68,7 +68,7 @@ public class MissionDefinition implements MissionDefinitionPlugin {
         PLAYER_STATIONS.add("remnant_station2_Damaged");
         PLAYER_STATIONS.add("remnant_station2_Standard");
 
-        ENEMY_FACTIONS.add("everything");
+        //ENEMY_FACTIONS.add("everything");
         ENEMY_FACTIONS.add(Factions.HEGEMONY);
         ENEMY_FACTIONS.add(Factions.DIKTAT);
         ENEMY_FACTIONS.add(Factions.INDEPENDENT);
