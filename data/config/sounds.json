@@ -1,16 +1,13 @@
 {
-			
-			
-			
-			
-			"loa_warp_collapse":[
+
+	"loa_warp_collapse":[
         {"file":"sounds/al_fx/loa_warp_collapse.ogg","pitch":1, "volume":1},
 	 ],
-			"loa_warp_warning":[
+	"loa_warp_warning":[
         {"file":"sounds/al_fx/loa_warp_warning.ogg","pitch":1, "volume":0.6},
 	 ],	 
 			
-			"loa_pike_impact":[
+	"loa_pike_impact":[
         {"file":"sounds/al_fx/loa_pike_impact_1.ogg","pitch":0.5, "volume":0.15},
 		{"file":"sounds/al_fx/loa_pike_impact_1.ogg","pitch":0.75, "volume":0.15},
 		{"file":"sounds/al_fx/loa_pike_impact_1.ogg","pitch":1, "volume":0.15},
@@ -20,38 +17,38 @@
 		{"file":"sounds/al_fx/loa_pike_impact_3.ogg","pitch":1, "volume":0.15},
 	 ],
 	 
-			"loa_injector_blowout":[
+	"loa_injector_blowout":[
         {"file":"sounds/al_fx/loa_injector_blowout.ogg","pitch":1, "volume":0.6},
 	 ],
 	 
-			"loa_bar_cheers":[
+	"loa_bar_cheers":[
         {"file":"sounds/al_fx/loa_bar_cheers.ogg","pitch":1, "volume":1},
 	 ],
-			"loa_bar_fight":[
+	"loa_bar_fight":[
         {"file":"sounds/al_fx/loa_bar_fight.ogg","pitch":1, "volume":1},
 	 ],
 	 
-	 			"loa_macattack_charge":[
+	"loa_macattack_charge":[
         {"file":"sounds/al_fx/loa_macattack_charge.ogg","pitch":1, "volume":1},
 	 ],
-	 	 		"loa_macattack_kick":[
+	"loa_macattack_kick":[
         {"file":"sounds/al_fx/loa_macattack_kick.ogg","pitch":1, "volume":1},
 	 ],
-	 	 		"loa_macattack_loop":[
+	"loa_macattack_loop":[
         {"file":"sounds/al_fx/loa_macattack_loop.ogg","pitch":1, "volume":1},
 	 ],
 	 
-				"loa_gailardfist_start":[
+	"loa_gailardfist_start":[
         {"file":"sounds/al_fx/loa_gailardfist_start.ogg","pitch":1, "volume":0.8},
 	 ],
 	 
-	 	 	 	"loa_missilefactory_start":[
+	"loa_missilefactory_start":[
         {"file":"sounds/al_fx/loa_missilefactory_start.ogg","pitch":1, "volume":0.5},
 	 ],
-	 	 	 	"loa_missilefactory_loop":[
+	"loa_missilefactory_loop":[
         {"file":"sounds/al_fx/loa_missilefactory_loop.ogg","pitch":1, "volume":0.5},
 	 ],
-	 	 	 	"loa_missilefactory_load":[
+	"loa_missilefactory_load":[
         {"file":"sounds/al_fx/loa_missilefactory_load.ogg","pitch":1, "volume":1},
 	 ],
 	
@@ -141,62 +138,62 @@
 		{"file":"sounds/al_fx/loa_rift_detonation_explode.ogg","pitch":1.1, "volume":2},
 	 ],
 	
-		    "al_pelletdriver_charge":[
+	"al_pelletdriver_charge":[
         {"file":"sounds/al_fx/al_pelletdriver_charge.ogg","pitch":0.85, "volume":0.75},
         {"file":"sounds/al_fx/al_pelletdriver_charge.ogg","pitch":0.9, "volume":0.8},
         {"file":"sounds/al_fx/al_pelletdriver_charge.ogg","pitch":0.95, "volume":0.85},
 	 ],
-			"al_pelletdriver_fire":[
+	"al_pelletdriver_fire":[
         {"file":"sounds/al_fx/al_pelletdriver_fire.ogg","pitch":0.95, "volume":1.95},
         {"file":"sounds/al_fx/al_pelletdriver_fire.ogg","pitch":1, "volume":2},
         {"file":"sounds/al_fx/al_pelletdriver_fire.ogg","pitch":1.05, "volume":2.05},
 	],
-			"al_pelletgun_charge":[
+	"al_pelletgun_charge":[
         {"file":"sounds/al_fx/al_pelletgun_charge.ogg","pitch":0.85, "volume":1.25},
         {"file":"sounds/al_fx/al_pelletgun_charge.ogg","pitch":0.9, "volume":1.3},
         {"file":"sounds/al_fx/al_pelletgun_charge.ogg","pitch":0.95, "volume":1.35},
     ],
-        	"al_pelletgun_fire":[
+	"al_pelletgun_fire":[
         {"file":"sounds/al_fx/al_pelletgun_fire.ogg","pitch":0.95, "volume":1.65},
         {"file":"sounds/al_fx/al_pelletgun_fire.ogg","pitch":1, "volume":1.7},
         {"file":"sounds/al_fx/al_pelletgun_fire.ogg","pitch":1.05, "volume":1.75},
 	],
-        	"al_pelletcannon_charge":[
+	"al_pelletcannon_charge":[
         {"file":"sounds/al_fx/al_pelletcannon_charge.ogg","pitch":0.85, "volume":1.7},
         {"file":"sounds/al_fx/al_pelletcannon_charge.ogg","pitch":0.9, "volume":1.75},
         {"file":"sounds/al_fx/al_pelletcannon_charge.ogg","pitch":0.95, "volume":1.8},
 	],
-	        "al_pelletcannon_fire":[
+	"al_pelletcannon_fire":[
         {"file":"sounds/al_fx/al_pelletcannon_fire.ogg","pitch":0.95, "volume":2.15},
         {"file":"sounds/al_fx/al_pelletcannon_fire.ogg","pitch":1, "volume":2.2},
         {"file":"sounds/al_fx/al_pelletcannon_fire.ogg","pitch":1.05, "volume":2.25},
 	],
-	        "al_bulldog_fire":[
+	"al_bulldog_fire":[
         {"file":"sounds/al_fx/al_bulldog_fire.ogg","pitch":0.75, "volume":0.45},
         {"file":"sounds/al_fx/al_bulldog_fire.ogg","pitch":0.8, "volume":0.5},
         {"file":"sounds/al_fx/al_bulldog_fire.ogg","pitch":0.85, "volume":0.55},
 	],	
-		     "al_bulldog_aoe":[
+	"al_bulldog_aoe":[
         {"file":"sounds/al_fx/al_bulldog_aoe.ogg","pitch":0.75, "volume":0.7},
         {"file":"sounds/al_fx/al_bulldog_aoe.ogg","pitch":0.8, "volume":0.75},
         {"file":"sounds/al_fx/al_bulldog_aoe.ogg","pitch":0.85, "volume":0.8},
 	],	
-			  "al_bongo_loop":[
+	"al_bongo_loop":[
         {"file":"sounds/al_fx/al_bongo_loop.ogg","pitch":1, "volume":0.5},
 	],
-			  "al_bongo_start":[
+	"al_bongo_start":[
         {"file":"sounds/sfx_wpn_guns/light_machinegun_fire_01.ogg","pitch":2, "volume":0.1},
 	],
-				  "loa_bongo_start":[
+	"loa_bongo_start":[
         {"file":"sounds/al_fx/loa_bass_start.ogg","pitch":1, "volume":0.2},
 	],
-				  "loa_bass_start":[
+	"loa_bass_start":[
         {"file":"sounds/al_fx/loa_bass_start.ogg","pitch":1, "volume":0.2},
 	],
-			  "al_bassdrum_loop":[
+	"al_bassdrum_loop":[
         {"file":"sounds/al_fx/al_bassdrum_loop.ogg","pitch":1.05, "volume":0.5},
 	],	
-				  "loa_moe_loop":[
+	"loa_moe_loop":[
         {"file":"sounds/al_fx/loa_moe_loop.ogg","pitch":1, "volume":0.5},
 	],	
 	
@@ -207,81 +204,81 @@
         {"file":"sounds/al_fx/loa_bastionplating_loop.ogg","pitch":1, "volume":1},
 	],
 	
-			     "al_ultralightplasmadriver_fire":[
+	"al_ultralightplasmadriver_fire":[
         {"file":"sounds/al_fx/al_lightplasmadriver_fire.ogg","pitch":0.95, "volume":0.45},
         {"file":"sounds/al_fx/al_lightplasmadriver_fire.ogg","pitch":1, "volume":0.5},
         {"file":"sounds/al_fx/al_lightplasmadriver_fire.ogg","pitch":1.05, "volume":0.55},
 	],	
-				     "al_ultralightplasmadriver_impact":[
+	"al_ultralightplasmadriver_impact":[
         {"file":"sounds/al_fx/al_plasmadriver_impact.ogg","pitch":2.45, "volume":0.15},
         {"file":"sounds/al_fx/al_plasmadriver_impact.ogg","pitch":2.5, "volume":0.2},
 		{"file":"sounds/al_fx/al_plasmadriver_impact.ogg","pitch":2.55, "volume":0.25},
 	],	
-		     "al_lightplasmadriver_fire":[
+	"al_lightplasmadriver_fire":[
         {"file":"sounds/al_fx/al_lightplasmadriver_fire.ogg","pitch":0.85, "volume":0.65},
         {"file":"sounds/al_fx/al_lightplasmadriver_fire.ogg","pitch":0.9, "volume":0.7},
         {"file":"sounds/al_fx/al_lightplasmadriver_fire.ogg","pitch":0.95, "volume":0.75},
 	],	
-					     "al_lightplasmadriver_impact":[
+	"al_lightplasmadriver_impact":[
         {"file":"sounds/al_fx/al_plasmadriver_impact.ogg","pitch":2.35, "volume":0.15},
         {"file":"sounds/al_fx/al_plasmadriver_impact.ogg","pitch":2.4, "volume":0.2},
 		{"file":"sounds/al_fx/al_plasmadriver_impact.ogg","pitch":2.45, "volume":0.25},
 	],
-			     "al_plasmadriver_fire":[
+	"al_plasmadriver_fire":[
         {"file":"sounds/al_fx/al_lightplasmadriver_fire.ogg","pitch":0.75, "volume":0.85},
         {"file":"sounds/al_fx/al_lightplasmadriver_fire.ogg","pitch":0.8, "volume":0.9},
         {"file":"sounds/al_fx/al_lightplasmadriver_fire.ogg","pitch":0.85, "volume":0.95},
 	],	
-				"al_plasmadriver_impact":[
+	"al_plasmadriver_impact":[
         {"file":"sounds/al_fx/al_plasmadriver_impact.ogg","pitch":2.15, "volume":0.25},
         {"file":"sounds/al_fx/al_plasmadriver_impact.ogg","pitch":2.2, "volume":0.3},
 		{"file":"sounds/al_fx/al_plasmadriver_impact.ogg","pitch":2.25, "volume":0.35},
 	],
-			     "al_heavyplasmadriver_fire":[
+	"al_heavyplasmadriver_fire":[
         {"file":"sounds/al_fx/al_heavyplasmadriver_fire.ogg","pitch":0.65, "volume":0.85},
         {"file":"sounds/al_fx/al_heavyplasmadriver_fire.ogg","pitch":0.7, "volume":0.9},
         {"file":"sounds/al_fx/al_heavyplasmadriver_fire.ogg","pitch":0.75, "volume":0.95},
 	],	
-					"al_heavyplasmadriver_impact":[
+	"al_heavyplasmadriver_impact":[
         {"file":"sounds/al_fx/al_plasmadriver_impact.ogg","pitch":1.75, "volume":0.4},
         {"file":"sounds/al_fx/al_plasmadriver_impact.ogg","pitch":1.8, "volume":0.45},
 		{"file":"sounds/al_fx/al_plasmadriver_impact.ogg","pitch":1.85, "volume":0.5},
 	],
-				     "al_plasmabuster_fire":[
+	"al_plasmabuster_fire":[
         {"file":"sounds/al_fx/al_plasmabuster_fire.ogg","pitch":0.75, "volume":0.65},
         {"file":"sounds/al_fx/al_plasmabuster_fire.ogg","pitch":0.8, "volume":0.7},
         {"file":"sounds/al_fx/al_plasmabuster_fire.ogg","pitch":0.85, "volume":0.75},
 	],	
-				     "al_plasmabuster_loop":[
+	"al_plasmabuster_loop":[
         {"file":"sounds/al_fx/al_plasmabuster_loop.ogg","pitch":0.95, "volume":0.75},
         {"file":"sounds/al_fx/al_plasmabuster_loop.ogg","pitch":1, "volume":0.8},
         {"file":"sounds/al_fx/al_plasmabuster_loop.ogg","pitch":1.05, "volume":0.85},
 	],	
-				"al_ionpike_fire":[
+	"al_ionpike_fire":[
         {"file":"sounds/al_fx/al_ionpike_fire.ogg","pitch":0.95, "volume":0.65},
         {"file":"sounds/al_fx/al_ionpike_fire.ogg","pitch":1, "volume":0.7},
         {"file":"sounds/al_fx/al_ionpike_fire.ogg","pitch":1.05, "volume":0.75},
 	],	
 	
-		"loa_ionpike_fire":[
+	"loa_ionpike_fire":[
         {"file":"sounds/al_fx/loa_ionpike_fire.ogg","pitch":1, "volume":1},
 	],
 	
-		"loa_heavyionpike_fire":[
+	"loa_heavyionpike_fire":[
         {"file":"sounds/al_fx/loa_heavyionpike_fire.ogg","pitch":1, "volume":1},
 	],	
 	
-					"al_ionpike_loop":[
+	"al_ionpike_loop":[
         {"file":"sounds/al_fx/al_ionpike_loop.ogg","pitch":1, "volume":0.8},
 	],	
 	
-			"loa_mosaic_launch":[
+	"loa_mosaic_launch":[
         {"file":"sounds/al_fx/loa_mosaic_launch.ogg","pitch":0.95, "volume":0.75},
         {"file":"sounds/al_fx/loa_mosaic_launch.ogg","pitch":1, "volume":0.85},
         {"file":"sounds/al_fx/loa_mosaic_launch.ogg","pitch":1.05, "volume":0.95},
 	],	
 	
-			"loa_mosaic_explode":[
+	"loa_mosaic_explode":[
         {"file":"sounds/al_fx/loa_mosaic_explode.ogg","pitch":0.95, "volume":0.75},
         {"file":"sounds/al_fx/loa_mosaic_explode.ogg","pitch":1, "volume":0.85},
         {"file":"sounds/al_fx/loa_mosaic_explode.ogg","pitch":1.05, "volume":0.95},
@@ -293,212 +290,212 @@
         {"file":"sounds/al_fx/loa_mosaic_explode.ogg","pitch":2.1, "volume":0.95},
 	],	
 	
-						"loa_flakcurtain_loop":[
+	"loa_flakcurtain_loop":[
         {"file":"sounds/al_fx/loa_flakcurtain_loop.ogg","pitch":1, "volume":0.8},
 	],	
 	
-							"loa_flakcurtain_start":[
+	"loa_flakcurtain_start":[
         {"file":"sounds/al_fx/loa_flakcurtain_start.ogg","pitch":1, "volume":0.7},
 		{"file":"sounds/al_fx/loa_flakcurtain_start.ogg","pitch":0.95, "volume":0.7},
 		{"file":"sounds/al_fx/loa_flakcurtain_start.ogg","pitch":0.9, "volume":0.7},
 	],	
-						"loa_cone_launch":[
+	"loa_cone_launch":[
         {"file":"sounds/al_fx/loa_cone_launch.ogg","pitch":1, "volume":0.4},
 		{"file":"sounds/al_fx/loa_cone_launch.ogg","pitch":0.95, "volume":0.4},
 		{"file":"sounds/al_fx/loa_cone_launch.ogg","pitch":0.9, "volume":0.4},
 	],	
-			"al_heavyionpike_fire":[
+	"al_heavyionpike_fire":[
         {"file":"sounds/al_fx/al_ionpike_fire.ogg","pitch":0.65, "volume":1.05},
         {"file":"sounds/al_fx/al_ionpike_fire.ogg","pitch":0.7, "volume":1.1},
         {"file":"sounds/al_fx/al_ionpike_fire.ogg","pitch":0.75, "volume":1.15},
 	],	
-			"al_heavyionpike_loop":[
+	"al_heavyionpike_loop":[
         {"file":"sounds/al_fx/al_heavyionpike_loop.ogg","pitch":1, "volume":0.8},
 	],	
-				"al_monogram_fire":[
+	"al_monogram_fire":[
         {"file":"sounds/al_fx/al_monogram_fire.ogg","pitch":1.47, "volume":0.53},
         {"file":"sounds/al_fx/al_monogram_fire.ogg","pitch":1.49, "volume":0.54},
         {"file":"sounds/al_fx/al_monogram_fire.ogg","pitch":1.5, "volume":0.55},
         {"file":"sounds/al_fx/al_monogram_fire.ogg","pitch":1.51, "volume":0.56},
         {"file":"sounds/al_fx/al_monogram_fire.ogg","pitch":1.53, "volume":0.57},
 	],	
-			"al_bigram_fire":[
+	"al_bigram_fire":[
         {"file":"sounds/al_fx/al_bigram_fire.ogg","pitch":0.98, "volume":0.58},
         {"file":"sounds/al_fx/al_bigram_fire.ogg","pitch":0.99, "volume":0.59},
         {"file":"sounds/al_fx/al_bigram_fire.ogg","pitch":1, "volume":0.6},
 		{"file":"sounds/al_fx/al_bigram_fire.ogg","pitch":1.02, "volume":0.61},
 		{"file":"sounds/al_fx/al_bigram_fire.ogg","pitch":1.05, "volume":0.62},
 	],	
-				"al_bigram2_fire":[
+	"al_bigram2_fire":[
         {"file":"sounds/al_fx/al_bigram_fire.ogg","pitch":0.87, "volume":0.56},
         {"file":"sounds/al_fx/al_bigram_fire.ogg","pitch":0.89, "volume":0.57},
         {"file":"sounds/al_fx/al_bigram_fire.ogg","pitch":0.9, "volume":0.58},
 		{"file":"sounds/al_fx/al_bigram_fire.ogg","pitch":0.91, "volume":0.59},
 		{"file":"sounds/al_fx/al_bigram_fire.ogg","pitch":0.93, "volume":0.6},
 	],	
-				"al_chemospray_fire":[
+	"al_chemospray_fire":[
         {"file":"sounds/al_fx/al_chemospray_fire.ogg","pitch":0.95, "volume":0.95},
         {"file":"sounds/al_fx/al_chemospray_fire.ogg","pitch":1, "volume":1},
         {"file":"sounds/al_fx/al_chemospray_fire.ogg","pitch":1.05, "volume":1.05},
 	],	
-				"al_chemospray_charge":[
+	"al_chemospray_charge":[
         {"file":"sounds/al_fx/al_chemospray_charge.ogg","pitch":0.95, "volume":0.95},
         {"file":"sounds/al_fx/al_chemospray_charge.ogg","pitch":1, "volume":1},
         {"file":"sounds/al_fx/al_chemospray_charge.ogg","pitch":1.05, "volume":1.05},
 	],	
-					"al_chemoblast_fire":[
+	"al_chemoblast_fire":[
         {"file":"sounds/al_fx/al_chemoblast_fire.ogg","pitch":0.85, "volume":1.05},
         {"file":"sounds/al_fx/al_chemoblast_fire.ogg","pitch":0.9, "volume":1.1},
         {"file":"sounds/al_fx/al_chemoblast_fire.ogg","pitch":0.95, "volume":1.15},
 	],	
-				"al_chemoblast_charge":[
+	"al_chemoblast_charge":[
         {"file":"sounds/al_fx/al_chemoblast_charge.ogg","pitch":0.95, "volume":0.95},
         {"file":"sounds/al_fx/al_chemoblast_charge.ogg","pitch":1, "volume":1},
         {"file":"sounds/al_fx/al_chemoblast_charge.ogg","pitch":1.05, "volume":1.05},
 	],	
-					"al_siegecannon_fire":[
+	"al_siegecannon_fire":[
         {"file":"sounds/al_fx/al_siegecannon_fire.ogg","pitch":0.9, "volume":1.05},
         {"file":"sounds/al_fx/al_siegecannon_fire.ogg","pitch":1, "volume":1},
         {"file":"sounds/al_fx/al_siegecannon_fire.ogg","pitch":1.1, "volume":0.95},
 	],	
 	
-						"loa_rupture_fire":[
+	"loa_rupture_fire":[
         {"file":"sounds/al_fx/loa_rupture_fire.ogg","pitch":1.05, "volume":0.8},
 		{"file":"sounds/al_fx/loa_rupture_fire.ogg","pitch":1.1, "volume":0.8},
 		{"file":"sounds/al_fx/loa_rupture_fire.ogg","pitch":1.15, "volume":0.8},
 	],	
-							"loa_warprift_suck":[
+	"loa_warprift_suck":[
         {"file":"sounds/al_fx/loa_warprift_suck.ogg","pitch":0.9, "volume":0.8},
 		{"file":"sounds/al_fx/loa_warprift_suck.ogg","pitch":0.925, "volume":0.8},
 		{"file":"sounds/al_fx/loa_warprift_suck.ogg","pitch":0.95, "volume":0.8},
 	],	
-			"loa_warprift_explode_small":[
+	"loa_warprift_explode_small":[
         {"file":"sounds/al_fx/loa_warprift_explode.ogg","pitch":1, "volume":0.5},
 		{"file":"sounds/al_fx/loa_warprift_explode.ogg","pitch":1.2, "volume":0.5},
 		{"file":"sounds/al_fx/loa_warprift_explode.ogg","pitch":1.4, "volume":0.5},
 	],	
-			"loa_warprift_explode":[
+	"loa_warprift_explode":[
         {"file":"sounds/al_fx/loa_warprift_explode.ogg","pitch":1, "volume":0.7},
 		{"file":"sounds/al_fx/loa_warprift_explode.ogg","pitch":1.2, "volume":0.7},
 		{"file":"sounds/al_fx/loa_warprift_explode.ogg","pitch":1.4, "volume":0.7},
 	],	
-			"loa_warprift_explode_large":[
+	"loa_warprift_explode_large":[
         {"file":"sounds/al_fx/loa_warprift_explode_large.ogg","pitch":1, "volume":0.7},
 		{"file":"sounds/al_fx/loa_warprift_explode_large.ogg","pitch":1.2, "volume":0.7},
 		{"file":"sounds/al_fx/loa_warprift_explode_large.ogg","pitch":1.4, "volume":0.7},
 	],	
-							"loa_hyperbeam_start":[
+	"loa_hyperbeam_start":[
         {"file":"sounds/al_fx/loa_hyperbeam_start.ogg","pitch":1, "volume":1},
 	],	
-							"loa_hyperbeam_loop":[
+	"loa_hyperbeam_loop":[
         {"file":"sounds/al_fx/loa_hyperbeam_loop.ogg","pitch":1, "volume":1.5},
 	],	
-								"loa_hyperbeam_end":[
+	"loa_hyperbeam_end":[
         {"file":"sounds/al_fx/loa_hyperbeam_end.ogg","pitch":1, "volume":1},
 	],	
-								"loa_riftcannon_start":[
+	"loa_riftcannon_start":[
         {"file":"sounds/al_fx/loa_riftcannon_start.ogg","pitch":1, "volume":1},
 	],	
-							"loa_riftcannon_loop":[
+	"loa_riftcannon_loop":[
         {"file":"sounds/al_fx/loa_riftcannon_loop.ogg","pitch":1, "volume":0.6},
 	],	
-								"loa_zapflak_fire":[
+	"loa_zapflak_fire":[
         {"file":"sounds/al_fx/loa_zapflak_fire.ogg","pitch":1, "volume":1},
 		{"file":"sounds/al_fx/loa_zapflak_fire.ogg","pitch":1.05, "volume":1},
 		{"file":"sounds/al_fx/loa_zapflak_fire.ogg","pitch":0.95, "volume":1},
 	],	
-							"loa_hightech_zap":[
+	"loa_hightech_zap":[
         {"file":"sounds/al_fx/loa_hightech_zap.ogg","pitch":3, "volume":0.65},
 		{"file":"sounds/al_fx/loa_hightech_zap.ogg","pitch":3, "volume":0.65},
 		{"file":"sounds/al_fx/loa_hightech_zap.ogg","pitch":3, "volume":0.65},
 	],	
 
-								"loa_alastair_zap":[
+	"loa_alastair_zap":[
         {"file":"sounds/al_fx/loa_hightech_zap.ogg","pitch":1, "volume":1},
 	],	
-									"loa_warpshot_fire":[
+	"loa_warpshot_fire":[
         {"file":"sounds/al_fx/loa_warpshot_fire.ogg","pitch":1, "volume":0.2},
 	],	
-										"loa_warpshot_loop":[
+	"loa_warpshot_loop":[
         {"file":"sounds/al_fx/loa_warpshot_loop.ogg","pitch":1, "volume":0.7},
 	],	
-										"loa_burstphase_activate":[
+	"loa_burstphase_activate":[
         {"file":"sounds/al_fx/loa_burstphase_activate.ogg","pitch":1, "volume":1},
 	],	
-									"loa_burstphase_deactivate":[
+	"loa_burstphase_deactivate":[
         {"file":"sounds/al_fx/loa_burstphase_deactivate.ogg","pitch":1, "volume":1},
 	],	
 	
-											"loa_shockjump_start":[
+	"loa_shockjump_start":[
         {"file":"sounds/al_fx/loa_shockjump_start.ogg","pitch":1, "volume":1},
 	],	
-												"loa_shockjump_exit":[
+	"loa_shockjump_exit":[
         {"file":"sounds/al_fx/loa_shockjump_exit.ogg","pitch":1, "volume":0.65},
 	],	
 	
-					"loa_her_fire":[
+	"loa_her_fire":[
         {"file":"sounds/al_fx/loa_her_fire.ogg","pitch":0.9, "volume":0.9},
         {"file":"sounds/al_fx/loa_her_fire.ogg","pitch":1, "volume":0.9},
         {"file":"sounds/al_fx/loa_her_fire.ogg","pitch":1.1, "volume":0.9},
 	],	
 	
-						"loa_er_fire":[
+	"loa_er_fire":[
         {"file":"sounds/al_fx/loa_er_fire.ogg","pitch":0.9, "volume":0.9},
         {"file":"sounds/al_fx/loa_er_fire.ogg","pitch":1, "volume":0.9},
         {"file":"sounds/al_fx/loa_er_fire.ogg","pitch":1.1, "volume":0.9},
 	],	
-							"loa_er_f_fire":[
+	"loa_er_f_fire":[
         {"file":"sounds/al_fx/loa_er_fire.ogg","pitch":1.1, "volume":0.3},
         {"file":"sounds/al_fx/loa_er_fire.ogg","pitch":1.2, "volume":0.3},
         {"file":"sounds/al_fx/loa_er_fire.ogg","pitch":1.3, "volume":0.3},
 	],	
 	
-				"al_rod_fire":[
+	"al_rod_fire":[
         {"file":"sounds/al_fx/al_rod_fire.ogg","pitch":1.15, "volume":0.25},
         {"file":"sounds/al_fx/al_rod_fire.ogg","pitch":1.2, "volume":0.3},
         {"file":"sounds/al_fx/al_rod_fire.ogg","pitch":1.25, "volume":0.35},
 	],	
-				"al_sphere_fire":[
+	"al_sphere_fire":[
         {"file":"sounds/al_fx/al_sphere_fire.ogg","pitch":0.75, "volume":0.35},
         {"file":"sounds/al_fx/al_sphere_fire.ogg","pitch":0.8, "volume":0.4},
         {"file":"sounds/al_fx/al_sphere_fire.ogg","pitch":0.85, "volume":0.45},
 	],	
-					"al_string_fire":[
+	"al_string_fire":[
         {"file":"sounds/al_fx/al_string_fire.ogg","pitch":0.95, "volume":0.35},
         {"file":"sounds/al_fx/al_string_fire.ogg","pitch":1, "volume":0.4},
         {"file":"sounds/al_fx/al_string_fire.ogg","pitch":1.05, "volume":0.45},
 	],	
 	
-			"loa_needle_fire":[
+	"loa_needle_fire":[
         {"file":"sounds/al_fx/loa_needle_fire.ogg","pitch":0.95, "volume":0.25},
         {"file":"sounds/al_fx/loa_needle_fire.ogg","pitch":1, "volume":0.3},
         {"file":"sounds/al_fx/loa_needle_fire.ogg","pitch":1.05, "volume":0.35},
 	],	
 	
-					"al_cone_fire":[
+	"al_cone_fire":[
         {"file":"sounds/al_fx/al_cone_fire.ogg","pitch":0.95, "volume":0.45},
         {"file":"sounds/al_fx/al_cone_fire.ogg","pitch":1, "volume":0.5},
         {"file":"sounds/al_fx/al_cone_fire.ogg","pitch":1.05, "volume":0.55},
 	],	
 	
-			"loa_warspeed_start":[
+	"loa_warspeed_start":[
         {"file":"sounds/al_fx/loa_warspeed_start.ogg","pitch":1, "volume":0.3},
 	],
 	
-				"loa_warspeed_loop":[
+	"loa_warspeed_loop":[
         {"file":"sounds/al_fx/loa_warspeed_loop.ogg","pitch":1, "volume":0.6},
 	],
 	
-						"al_emoverload_start":[
+	"al_emoverload_start":[
         {"file":"sounds/al_fx/al_emoverload_start.ogg","pitch":0.6, "volume":0.6},
 	],	
-							"al_emoverload_loop":[
+	"al_emoverload_loop":[
         {"file":"sounds/al_fx/al_emoverload_loop.ogg","pitch":0.85, "volume":0.5},
 	],	
-								"al_emoverload_end":[
+	"al_emoverload_end":[
         {"file":"sounds/al_fx/al_emoverload_end.ogg","pitch":0.85, "volume":0.8},
 	],	
-							"al_emoverload_zap":[
+	"al_emoverload_zap":[
         {"file":"sounds/al_fx/al_emoverload_zap.ogg","pitch":0.8, "volume":0.4},
 		{"file":"sounds/al_fx/al_emoverload_zap.ogg","pitch":1, "volume":0.4},
 		{"file":"sounds/al_fx/al_emoverload_zap.ogg","pitch":1.5, "volume":0.4},
@@ -507,27 +504,27 @@
         {"file":"sounds/al_fx/loa_hotswap.ogg","pitch":1, "volume":0.8},
 	],	
 	
-		"loa_ammoswap":[
+	"loa_ammoswap":[
         {"file":"sounds/al_fx/loa_ammoswap.ogg","pitch":1, "volume":1},
 	],	
 	
-			"loa_nicke_gun_fire":[
+	"loa_nicke_gun_fire":[
         {"file":"sounds/al_fx/loa_nicke_gun_fire.ogg","pitch":0.95, "volume":0.7},
         {"file":"sounds/al_fx/loa_nicke_gun_fire.ogg","pitch":1, "volume":0.7},
         {"file":"sounds/al_fx/loa_nicke_gun_fire.ogg","pitch":1.05, "volume":0.7},
 	],	
 	
-		"loa_nicke_gun_r_fire":[
+	"loa_nicke_gun_r_fire":[
         {"file":"sounds/al_fx/loa_nicke_gun_r_fire.ogg","pitch":0.85, "volume":0.7},
         {"file":"sounds/al_fx/loa_nicke_gun_r_fire.ogg","pitch":0.9, "volume":0.7},
         {"file":"sounds/al_fx/loa_nicke_gun_r_fire.ogg","pitch":0.95, "volume":0.7},
 	],	
 	
-			"loa_nicke_gun_charge":[
+	"loa_nicke_gun_charge":[
         {"file":"sounds/al_fx/loa_nicke_gun_charge.ogg","pitch":1, "volume":0.7},
 	],	
 	
-				"loa_nicke_gun_r_charge":[
+	"loa_nicke_gun_r_charge":[
         {"file":"sounds/al_fx/loa_nicke_gun_charge.ogg","pitch":1.1, "volume":0.7},
 	],	
 	
@@ -565,21 +562,21 @@
 		{"file":"sounds/al_fx/loa_lighthouse_fire.ogg","pitch":1.1, "volume":0.4},
 	],	
 	
-		"loa_gigaton_ready":[
+	"loa_gigaton_ready":[
         {"file":"sounds/al_fx/loa_gigaton_ready.ogg","pitch":1, "volume":0.35},
 	],	
 	
-			"loa_gigaton_beam":[
+	"loa_gigaton_beam":[
         {"file":"sounds/al_fx/loa_gigaton_beam.ogg","pitch":1, "volume":0.5},
 	],	
 	
-				"loa_gigaton_fire_close":[
+	"loa_gigaton_fire_close":[
         {"file":"sounds/al_fx/loa_gigaton_fire_close.ogg","pitch":0.95, "volume":0.9},
 		{"file":"sounds/al_fx/loa_gigaton_fire_close.ogg","pitch":1, "volume":0.9},
 		{"file":"sounds/al_fx/loa_gigaton_fire_close.ogg","pitch":1.05, "volume":0.9},
 	],	
 	
-				"loa_gigaton_fire_far":[
+	"loa_gigaton_fire_far":[
         {"file":"sounds/al_fx/loa_gigaton_fire_far.ogg","pitch":0.65, "volume":0.3},
 		{"file":"sounds/al_fx/loa_gigaton_fire_far.ogg","pitch":0.7, "volume":0.3},
 		{"file":"sounds/al_fx/loa_gigaton_fire_far.ogg","pitch":0.75, "volume":0.3},
@@ -628,11 +625,11 @@
 	"loa_awacs_3":[
         {"file":"sounds/al_fx/loa_awacs_3.ogg","pitch":1, "volume":0.7},
 	],	
-		"loa_warpshothit":[
+	"loa_warpshothit":[
         {"file":"sounds/sfx_impacts/gun_hit_light_01.ogg","pitch":1, "volume":1},
 	],	
 	
-			#Legacy of Arkgneisis Music
+	#Legacy of Arkgneisis Music
 			
     "music":{
 	
@@ -690,28 +687,28 @@
             {"file":"loa_colonial_pirates_friendly.ogg","source":"sounds/al_fx/music","volume":0.5,"randomStart":true}
         ],
     },
-			# Legacy of Arkgneisis Hullstyle Sets
+	# Legacy of Arkgneisis Hullstyle Sets
 			
 			
-			# Hightech
+	# Hightech
 			
-		"loa_engine_loop_hightech":{
-		"sounds":[
-			{"file":"sounds/al_fx/hightech/loa_engine_high_fighter_loop.ogg","pitch":1,"volume":1}, # index:  0
-			{"file":"sounds/al_fx/hightech/loa_engine_high_frigate_loop.ogg","pitch":1,"volume":1}, # index:  1
-			{"file":"sounds/al_fx/hightech/loa_engine_high_destroyer_loop.ogg","pitch":1,"volume":1}, # index:  2
-			{"file":"sounds/al_fx/hightech/loa_engine_high_cruiser_loop.ogg","pitch":1,"volume":1}, # index:  3
-			{"file":"sounds/al_fx/hightech/loa_engine_high_capital_loop.ogg","pitch":1,"volume":1}, # index:  4
-			],
+	"loa_engine_loop_hightech":{
+	"sounds":[
+		{"file":"sounds/al_fx/hightech/loa_engine_high_fighter_loop.ogg","pitch":1,"volume":1}, # index:  0
+		{"file":"sounds/al_fx/hightech/loa_engine_high_frigate_loop.ogg","pitch":1,"volume":1}, # index:  1
+		{"file":"sounds/al_fx/hightech/loa_engine_high_destroyer_loop.ogg","pitch":1,"volume":1}, # index:  2
+		{"file":"sounds/al_fx/hightech/loa_engine_high_cruiser_loop.ogg","pitch":1,"volume":1}, # index:  3
+		{"file":"sounds/al_fx/hightech/loa_engine_high_capital_loop.ogg","pitch":1,"volume":1}, # index:  4
+	],
 
-		"FIGHTER":{"sounds":[0], "pitch":1, "volume":0.1},
-		"FRIGATE":{"sounds":[1], "pitch":1, "volume":0.3},
-		"DESTROYER":{"sounds":[2], "pitch":1, "volume":0.2},
-		"CRUISER":{"sounds":[3], "pitch":1, "volume":0.2},
-		"CAPITAL_SHIP":{"sounds":[4], "pitch":1, "volume":0.4},	
-		},				
-			
-		"loa_engine_high_accelerate":{ # played when ship receives an "engine boost" from having zero flux 
+	"FIGHTER":{"sounds":[0], "pitch":1, "volume":0.1},
+	"FRIGATE":{"sounds":[1], "pitch":1, "volume":0.3},
+	"DESTROYER":{"sounds":[2], "pitch":1, "volume":0.2},
+	"CRUISER":{"sounds":[3], "pitch":1, "volume":0.2},
+	"CAPITAL_SHIP":{"sounds":[4], "pitch":1, "volume":0.4},
+	},
+
+	"loa_engine_high_accelerate":{ # played when ship receives an "engine boost" from having zero flux
 		"sounds":[
 			{"file":"sounds/al_fx/hightech/loa_engine_high_boost_01.ogg","pitch":1,"volume":1},
 			{"file":"sounds/al_fx/hightech/loa_engine_high_boost_02.ogg","pitch":1,"volume":1},
@@ -721,10 +718,10 @@
 		"FRIGATE":{"sounds":[0,1,2], "pitch":1, "volume":0.4},
 		"DESTROYER":{"sounds":[0,1,2], "pitch":1, "volume":0.5},
 		"CRUISER":{"sounds":[0,1,2], "pitch":1, "volume":0.6},
-		"CAPITAL_SHIP":{"sounds":[0,1,2], "pitch":1, "volume":0.8},		
-	},	
+		"CAPITAL_SHIP":{"sounds":[0,1,2], "pitch":1, "volume":0.8},
+	},
 			
-		"loa_shield_high_raise":{
+	"loa_shield_high_raise":{
 		"sounds":[
 			{"file":"sounds/al_fx/hightech/loa_shield_high_raise_large.ogg","pitch":1,"volume":1},
 			{"file":"sounds/al_fx/hightech/loa_shield_high_raise_medium.ogg","pitch":1,"volume":1},
@@ -738,7 +735,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":1},
 	},
 	
-			"loa_shield_high_lower":{
+	"loa_shield_high_lower":{
 		"sounds":[
 			{"file":"sounds/al_fx/hightech/loa_shield_high_lower_large.ogg","pitch":1,"volume":1},
 			{"file":"sounds/al_fx/hightech/loa_shield_high_lower_medium.ogg","pitch":1,"volume":1},
@@ -752,7 +749,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":1},
 	},
 	
-				"loa_shield_high_burnout":{
+	"loa_shield_high_burnout":{
 		"sounds":[
 			{"file":"sounds/al_fx/hightech/loa_shield_high_burnout.ogg","pitch":1,"volume":1},
 		],
@@ -764,7 +761,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":1},
 	},
 	
-		"loa_shield_high_burnout_loop":{ # played to accompany the lighning arcs displayed when a ship is overloaded
+	"loa_shield_high_burnout_loop":{ # played to accompany the lighning arcs displayed when a ship is overloaded
 		"sounds":[
 			{"file":"sounds/al_fx/hightech/loa_shield_high_burnout_loop.ogg","pitch":1,"volume":1},
 		],
@@ -776,7 +773,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":0.8},		
 	},
 	
-			"loa_high_flux_loop":{ # played while a ship is venting flux
+	"loa_high_flux_loop":{ # played while a ship is venting flux
 		"sounds":[
 			{"file":"sounds/al_fx/hightech/loa_high_flux_loop.ogg","pitch":1,"volume":0.7},
 		],
@@ -797,25 +794,25 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":1},		
 	},
 	
-		# Midtech
-	
-		"loa_engine_loop_midtech":{
-		"sounds":[
-			{"file":"sounds/al_fx/midtech/loa_engine_mid_fighter_loop.ogg","pitch":1,"volume":1}, # index:  0
-			{"file":"sounds/al_fx/midtech/loa_engine_mid_frigate_loop.ogg","pitch":1,"volume":1}, # index:  1
-			{"file":"sounds/al_fx/midtech/loa_engine_mid_destroyer_loop.ogg","pitch":1,"volume":1}, # index:  2
-			{"file":"sounds/al_fx/midtech/loa_engine_mid_cruiser_loop.ogg","pitch":1,"volume":1}, # index:  3
-			{"file":"sounds/al_fx/midtech/loa_engine_mid_capital_loop.ogg","pitch":1,"volume":1}, # index:  4
-			],
+	# Midtech
 
-		"FIGHTER":{"sounds":[0], "pitch":1, "volume":0.1},
-		"FRIGATE":{"sounds":[1], "pitch":1, "volume":0.2},
-		"DESTROYER":{"sounds":[2], "pitch":1, "volume":0.3},
-		"CRUISER":{"sounds":[3], "pitch":1, "volume":0.3},
-		"CAPITAL_SHIP":{"sounds":[4], "pitch":1, "volume":0.3},	
-		},	
+	"loa_engine_loop_midtech":{
+	"sounds":[
+		{"file":"sounds/al_fx/midtech/loa_engine_mid_fighter_loop.ogg","pitch":1,"volume":1}, # index:  0
+		{"file":"sounds/al_fx/midtech/loa_engine_mid_frigate_loop.ogg","pitch":1,"volume":1}, # index:  1
+		{"file":"sounds/al_fx/midtech/loa_engine_mid_destroyer_loop.ogg","pitch":1,"volume":1}, # index:  2
+		{"file":"sounds/al_fx/midtech/loa_engine_mid_cruiser_loop.ogg","pitch":1,"volume":1}, # index:  3
+		{"file":"sounds/al_fx/midtech/loa_engine_mid_capital_loop.ogg","pitch":1,"volume":1}, # index:  4
+		],
+
+	"FIGHTER":{"sounds":[0], "pitch":1, "volume":0.1},
+	"FRIGATE":{"sounds":[1], "pitch":1, "volume":0.2},
+	"DESTROYER":{"sounds":[2], "pitch":1, "volume":0.3},
+	"CRUISER":{"sounds":[3], "pitch":1, "volume":0.3},
+	"CAPITAL_SHIP":{"sounds":[4], "pitch":1, "volume":0.3},
+	},
 	
-		"loa_engine_mid_accelerate":{ # played when ship receives an "engine boost" from having zero flux 
+	"loa_engine_mid_accelerate":{ # played when ship receives an "engine boost" from having zero flux
 		"sounds":[
 			{"file":"sounds/al_fx/midtech/loa_engine_mid_boost_01.ogg","pitch":1,"volume":1},
 			{"file":"sounds/al_fx/midtech/loa_engine_mid_boost_02.ogg","pitch":1,"volume":1},
@@ -825,10 +822,10 @@
 		"FRIGATE":{"sounds":[0,1,2], "pitch":1, "volume":0.4},
 		"DESTROYER":{"sounds":[0,1,2], "pitch":1, "volume":0.5},
 		"CRUISER":{"sounds":[0,1,2], "pitch":1, "volume":0.6},
-		"CAPITAL_SHIP":{"sounds":[0,1,2], "pitch":1, "volume":0.8},		
-		},	
+		"CAPITAL_SHIP":{"sounds":[0,1,2], "pitch":1, "volume":0.8},
+	},
 	
-		"loa_shield_mid_raise":{
+	"loa_shield_mid_raise":{
 		"sounds":[
 			{"file":"sounds/al_fx/midtech/loa_shield_mid_raise_large.ogg","pitch":1,"volume":1},
 			{"file":"sounds/al_fx/midtech/loa_shield_mid_raise_medium.ogg","pitch":1,"volume":1},
@@ -842,7 +839,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":1},
 	},
 	
-			"loa_shield_mid_lower":{
+	"loa_shield_mid_lower":{
 		"sounds":[
 			{"file":"sounds/al_fx/midtech/loa_shield_mid_lower_large.ogg","pitch":1,"volume":1},
 			{"file":"sounds/al_fx/midtech/loa_shield_mid_lower_medium.ogg","pitch":1,"volume":1},
@@ -856,7 +853,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":1},
 	},
 	
-			"loa_shield_mid_burnout":{
+	"loa_shield_mid_burnout":{
 		"sounds":[
 			{"file":"sounds/al_fx/midtech/loa_shield_mid_burnout.ogg","pitch":1,"volume":1},
 		],
@@ -868,7 +865,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":1},
 	},
 	
-			"loa_shield_mid_burnout_loop":{ # played to accompany the lighning arcs displayed when a ship is overloaded
+	"loa_shield_mid_burnout_loop":{ # played to accompany the lighning arcs displayed when a ship is overloaded
 		"sounds":[
 			{"file":"sounds/al_fx/midtech/loa_shield_mid_burnout_loop.ogg","pitch":1,"volume":1},
 		],
@@ -879,7 +876,7 @@
 		"CRUISER":{"sounds":[0], "pitch":1, "volume":0.7},
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":0.8},		
 	},
-		"loa_mid_flux_loop":{ # played while a ship is venting flux
+	"loa_mid_flux_loop":{ # played while a ship is venting flux
 		"sounds":[
 			{"file":"sounds/al_fx/midtech/loa_mid_flux_loop.ogg","pitch":1,"volume":0.8},
 		],
@@ -902,7 +899,7 @@
 	
 	# Lowtech
 	
-			"loa_engine_loop_lowtech":{
+	"loa_engine_loop_lowtech":{
 		"sounds":[
 			{"file":"sounds/al_fx/lowtech/loa_engine_low_fighter_loop.ogg","pitch":1,"volume":1}, # index:  0
 			{"file":"sounds/al_fx/lowtech/loa_engine_low_frigate_loop.ogg","pitch":1,"volume":1}, # index:  1
@@ -915,10 +912,10 @@
 		"FRIGATE":{"sounds":[1], "pitch":1, "volume":0.2},
 		"DESTROYER":{"sounds":[2], "pitch":1, "volume":0.3},
 		"CRUISER":{"sounds":[3], "pitch":1, "volume":0.3},
-		"CAPITAL_SHIP":{"sounds":[4], "pitch":1, "volume":0.3},	
-		},	
+		"CAPITAL_SHIP":{"sounds":[4], "pitch":1, "volume":0.3},
+	},
 	
-			"loa_engine_low_accelerate":{ # played when ship receives an "engine boost" from having zero flux 
+	"loa_engine_low_accelerate":{ # played when ship receives an "engine boost" from having zero flux
 		"sounds":[
 			{"file":"sounds/al_fx/lowtech/loa_engine_low_boost_01.ogg","pitch":1,"volume":0.8},
 			{"file":"sounds/al_fx/lowtech/loa_engine_low_boost_02.ogg","pitch":1,"volume":0.8},
@@ -929,9 +926,9 @@
 		"DESTROYER":{"sounds":[0,1,2], "pitch":1, "volume":0.5},
 		"CRUISER":{"sounds":[0,1,2], "pitch":1, "volume":0.6},
 		"CAPITAL_SHIP":{"sounds":[0,1,2], "pitch":1, "volume":0.8},		
-		},	
+	},
 	
-		"loa_shield_low_raise":{
+	"loa_shield_low_raise":{
 		"sounds":[
 			{"file":"sounds/al_fx/lowtech/loa_shield_low_raise_large.ogg","pitch":1,"volume":1},
 			{"file":"sounds/al_fx/lowtech/loa_shield_low_raise_medium.ogg","pitch":1,"volume":1},
@@ -945,7 +942,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":1},
 	},
 	
-			"loa_shield_low_lower":{
+	"loa_shield_low_lower":{
 		"sounds":[
 			{"file":"sounds/al_fx/lowtech/loa_shield_low_lower_large.ogg","pitch":1,"volume":1},
 			{"file":"sounds/al_fx/lowtech/loa_shield_low_lower_medium.ogg","pitch":1,"volume":1},
@@ -959,7 +956,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":1},
 	},
 	
-				"loa_shield_low_burnout":{
+	"loa_shield_low_burnout":{
 		"sounds":[
 			{"file":"sounds/al_fx/lowtech/loa_shield_low_burnout.ogg","pitch":1,"volume":1},
 		],
@@ -971,7 +968,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":1},
 	},
 	
-				"loa_shield_low_burnout_loop":{ # played to accompany the lighning arcs displayed when a ship is overloaded
+	"loa_shield_low_burnout_loop":{ # played to accompany the lighning arcs displayed when a ship is overloaded
 		"sounds":[
 			{"file":"sounds/al_fx/lowtech/loa_shield_low_burnout_loop.ogg","pitch":1,"volume":1},
 		],
@@ -983,7 +980,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":0.8},		
 	},
 	
-			"loa_low_flux_loop":{ # played while a ship is venting flux
+	"loa_low_flux_loop":{ # played while a ship is venting flux
 		"sounds":[
 			{"file":"sounds/al_fx/lowtech/loa_low_flux_loop.ogg","pitch":1,"volume":0.5},
 		],
@@ -1006,23 +1003,23 @@
 	
 	# Anargaia
 			
-		"loa_anarg_engine_loop":{
+	"loa_anarg_engine_loop":{
 		"sounds":[
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_engine_loop.ogg","pitch":1,"volume":1}, # index:  0
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_engine_loop.ogg","pitch":1,"volume":1}, # index:  1
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_engine_loop.ogg","pitch":1,"volume":1}, # index:  2
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_engine_loop.ogg","pitch":1,"volume":1}, # index:  3
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_engine_loop.ogg","pitch":1,"volume":1}, # index:  4
-			],
+		],
 
 		"FIGHTER":{"sounds":[0], "pitch":1, "volume":0.1},
 		"FRIGATE":{"sounds":[1], "pitch":1, "volume":0.3},
 		"DESTROYER":{"sounds":[2], "pitch":1, "volume":0.2},
 		"CRUISER":{"sounds":[3], "pitch":1, "volume":0.2},
-		"CAPITAL_SHIP":{"sounds":[4], "pitch":1, "volume":0.4},	
-		},				
+		"CAPITAL_SHIP":{"sounds":[4], "pitch":1, "volume":0.4},
+	},
 			
-		"loa_anarg_engine_boost":{ # played when ship receives an "engine boost" from having zero flux 
+	"loa_anarg_engine_boost":{ # played when ship receives an "engine boost" from having zero flux
 		"sounds":[
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_engine_boost_1.ogg","pitch":1,"volume":1},
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_engine_boost_2.ogg","pitch":1,"volume":1},
@@ -1035,7 +1032,7 @@
 		"CAPITAL_SHIP":{"sounds":[0,1,2], "pitch":1, "volume":0.8},		
 	},	
 			
-		"loa_anarg_shield_raise":{
+	"loa_anarg_shield_raise":{
 		"sounds":[
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_shield_raise.ogg","pitch":1,"volume":1},
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_shield_raise.ogg","pitch":1,"volume":1},
@@ -1049,7 +1046,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":1},
 	},
 	
-			"loa_anarg_shield_lower":{
+	"loa_anarg_shield_lower":{
 		"sounds":[
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_shield_lower.ogg","pitch":1,"volume":1},
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_shield_lower.ogg","pitch":1,"volume":1},
@@ -1063,7 +1060,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":1},
 	},
 	
-				"loa_anarg_shield_burnout":{
+	"loa_anarg_shield_burnout":{
 		"sounds":[
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_shield_burnout.ogg","pitch":1,"volume":1},
 		],
@@ -1075,7 +1072,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":1},
 	},
 	
-		"loa_anarg_shield_burnout_loop":{ # played to accompany the lighning arcs displayed when a ship is overloaded
+	"loa_anarg_shield_burnout_loop":{ # played to accompany the lighning arcs displayed when a ship is overloaded
 		"sounds":[
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_shield_burnout_loop.ogg","pitch":1,"volume":1},
 		],
@@ -1087,7 +1084,7 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":0.8},		
 	},
 	
-			"loa_anarg_flux_loop":{ # played while a ship is venting flux
+	"loa_anarg_flux_loop":{ # played while a ship is venting flux
 		"sounds":[
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_flux_loop.ogg","pitch":1,"volume":0.7},
 		],
@@ -1108,9 +1105,9 @@
 		"CAPITAL_SHIP":{"sounds":[0], "pitch":1, "volume":1},		
 	},
 	
-			# Explosions
+	# Explosions
 			
-				"loa_explosion_low":{ # when a fighter or ship explodes
+	"loa_explosion_low":{ # when a fighter or ship explodes
 		"sounds":[
 			{"file":"sounds/al_fx/lowtech/loa_explosion_low_1.ogg","pitch":1,"volume":1.0},
 			{"file":"sounds/al_fx/lowtech/loa_explosion_low_2.ogg","pitch":1,"volume":1.0},
@@ -1125,13 +1122,13 @@
 		"CAPITAL_SHIP":{"sounds":[0,1,3], "pitch":1.0, "volume":1.0},		
 	},
 	
-		"loa_anarg_explosion":{ # when a fighter or ship explodes
+	"loa_anarg_explosion":{ # when a fighter or ship explodes
 		"sounds":[
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_explosion.ogg","pitch":1,"volume":1.0},
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_explosion.ogg","pitch":1,"volume":1.0},
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_explosion.ogg","pitch":1,"volume":1.0},
 			{"file":"sounds/al_fx/custom/anargaia/loa_anarg_explosion.ogg","pitch":1,"volume":1.0},
-			],
+		],
 			
 		"FIGHTER":{"sounds":[2], "pitch":1, "volume":0.8},
 		"FRIGATE":{"sounds":[0,1,3], "pitch":1.0, "volume":1.0},
@@ -1155,7 +1152,7 @@
 		"CAPITAL_SHIP":{"sounds":[0,1,3], "pitch":1.0, "volume":1.0},		
 	},
 	
-		"loa_explosion_high":{ # when a fighter or ship explodes
+	"loa_explosion_high":{ # when a fighter or ship explodes
 		"sounds":[
 			{"file":"sounds/al_fx/hightech/loa_explosion_high_1.ogg","pitch":1,"volume":0.8},
 			{"file":"sounds/al_fx/hightech/loa_explosion_high_2.ogg","pitch":1,"volume":0.8},
@@ -1170,11 +1167,11 @@
 		"CAPITAL_SHIP":{"sounds":[0,1,3], "pitch":1.0, "volume":1.0},		
 	},
 	
-		"loa_explosionoverlay_1":[
+	"loa_explosionoverlay_1":[
         {"file":"sounds/al_fx/hightech/loa_explosionoverlay_1.ogg","pitch":1, "volume":2},
 	],	
 	
-			"loa_high_death_charge":[
+	"loa_high_death_charge":[
         {"file":"sounds/al_fx/hightech/loa_high_death_charge.ogg","pitch":1, "volume":1},
 	],	
 	
@@ -1186,27 +1183,27 @@
         {"file":"sounds/al_fx/custom/anargaia/loa_anarg_system_loop.ogg","pitch":1, "volume":1},
 	],	
 	
-				"loa_high_death_micro":[
+	"loa_high_death_micro":[
         {"file":"sounds/al_fx/hightech/loa_high_death_micro.ogg","pitch":0.8, "volume":0.1},
 		{"file":"sounds/al_fx/hightech/loa_high_death_micro.ogg","pitch":1, "volume":0.1},
 		{"file":"sounds/al_fx/hightech/loa_high_death_micro.ogg","pitch":1.2, "volume":0.1},
 	],	
-					"loa_high_death_arc":[
+	"loa_high_death_arc":[
         {"file":"sounds/al_fx/hightech/loa_high_death_arc.ogg","pitch":0.9, "volume":0.3},
 		{"file":"sounds/al_fx/hightech/loa_high_death_arc.ogg","pitch":1, "volume":0.3},
 		{"file":"sounds/al_fx/hightech/loa_high_death_arc.ogg","pitch":1.05, "volume":0.3},
 	],	
-					"loa_high_death_arc_big":[
+	"loa_high_death_arc_big":[
         {"file":"sounds/al_fx/hightech/loa_high_death_arc_big.ogg","pitch":0.8, "volume":1.4},
 		{"file":"sounds/al_fx/hightech/loa_high_death_arc_big.ogg","pitch":0.9, "volume":1.4},
 		{"file":"sounds/al_fx/hightech/loa_high_death_arc_big.ogg","pitch":1, "volume":1.4},
 	],	
 	
-						"loa_high_death_arc_big_fire":[
+	"loa_high_death_arc_big_fire":[
         {"file":"sounds/al_fx/hightech/loa_high_death_arc_big_fire.ogg","pitch":1, "volume":0},
 	],	
 	
-	    # Legacy of Arkgneisis UI sounds
+	# Legacy of Arkgneisis UI sounds
     "al_ui_test_mode_on":[
         {"file":"sounds/al_fx/interface/al_ui_test_mode_on.ogg","pitch":1.0,"volume":0.35},
     ],
