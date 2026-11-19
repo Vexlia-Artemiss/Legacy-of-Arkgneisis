@@ -4,7 +4,7 @@
 	"type":"BALLISTIC",
 	"size":"MEDIUM",
 	"displayArcRadius":250,
-	"everyFrameEffect": "loa.weapons.al_bassdrum_soundplayer",
+	"everyFrameEffect": "loa.weapons.LoA_BassDrum_SoundPlayer",
 	"turretSprite":"graphics/arkleg/weapons/al_bass_turret_base.png",
 	"hardpointSprite":"graphics/arkleg/weapons/al_bass_hardpoint_base.png",
 	"visualRecoil":1.0,  # the gun sprites are only used if this is non-0

@@ -4,7 +4,7 @@
 	"type":"BALLISTIC",
 	"size":"SMALL",
 	"displayArcRadius":250,
-	"everyFrameEffect": "loa.weapons.al_bongo_soundplayer",
+	"everyFrameEffect": "loa.weapons.LoA_Bongo_SoundPlayer",
 	"turretSprite":"graphics/arkleg/weapons/al_bongo_turret_base.png",
 	"hardpointSprite":"graphics/arkleg/weapons/al_bongo_hardpoint_base.png",
 	"visualRecoil":1.0,  # the gun sprites are only used if this is non-0

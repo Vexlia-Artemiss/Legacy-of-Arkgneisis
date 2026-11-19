@@ -7,7 +7,8 @@ import com.fs.starfarer.api.combat.WeaponAPI;
 import java.awt.Color;
 import org.lazywizard.lazylib.MathUtils;
 import org.lwjgl.util.vector.Vector2f;
- 
+
+@Deprecated
 public class al_pelletcannonmuzzleflash implements EveryFrameWeaponEffectPlugin
 {
     private static final Color MUZZLE_FLASH_COLOR = new Color(155, 255, 255, 255);

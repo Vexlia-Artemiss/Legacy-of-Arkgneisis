@@ -3,7 +3,7 @@
 	"specClass":"projectile",
 	"type":"ENERGY",
 	"size":"MEDIUM",
-	"everyFrameEffect": "loa.weapons.loa_her_flash",
+	"everyFrameEffect": "loa.weapons.LoA_Her_Flash",
 	"turretSprite":"graphics/arkleg/weapons/loa_her_turret_base.png",
 	"turretGunSprite":"graphics/arkleg/weapons/loa_her_turret_recoil.png",
 	"hardpointSprite":"graphics/arkleg/weapons/loa_her_hardpoint_base.png",

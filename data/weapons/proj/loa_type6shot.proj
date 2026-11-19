@@ -4,7 +4,7 @@
 	"spawnType":"BALLISTIC",
 	"collisionClass":"PROJECTILE_FF",
 	"collisionClassByFighter":"PROJECTILE_FIGHTER",
-	"onHitEffect":"loa.weapons.loa_type6_onhit",
+	"onHitEffect":"loa.weapons.LoA_Type6_OnHitEffect",
 	"length":125.0,
 	"hitGlowRadius":80,
 	"width":15,

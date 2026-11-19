@@ -175,7 +175,7 @@ public class LoA_LinkedHull extends BaseHullMod {
 //                for (String tmp : BLOCKED_OMNI) {
 //                    if (ship.getVariant().getHullMods().contains(tmp)) {
 //                        ship.getVariant().removeMod(tmp);
-//                        loa_BlockedHullmodDisplayScript.showBlocked(ship);
+//                        LoA_BlockedHullmodDisplayScript.showBlocked(ship);
 //                    }
 //                }
 //                break;
@@ -192,7 +192,7 @@ public class LoA_LinkedHull extends BaseHullMod {
 //                for (String tmp : BLOCKED_OTHER) {
 //                    if (ship.getVariant().getHullMods().contains(tmp)) {
 //                        ship.getVariant().removeMod(tmp);
-//                        loa_BlockedHullmodDisplayScript.showBlocked(ship);
+//                        LoA_BlockedHullmodDisplayScript.showBlocked(ship);
 //                    }
 //                }
 //                break;
@@ -209,7 +209,7 @@ public class LoA_LinkedHull extends BaseHullMod {
 //                for (String tmp : BLOCKED_OTHER_PLAYER_ONLY) {
 //                    if (ship.getVariant().getHullMods().contains(tmp)) {
 //                        ship.getVariant().removeMod(tmp);
-//                        loa_BlockedHullmodDisplayScript.showBlocked(ship);
+//                        LoA_BlockedHullmodDisplayScript.showBlocked(ship);
 //                    }
 //                }
 //                break;

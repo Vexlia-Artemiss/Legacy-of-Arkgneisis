@@ -3,7 +3,7 @@
     "type":"DECORATIVE",
     "specClass":"projectile",
     "size":"MEDIUM",
-	"everyFrameEffect":"loa.weapons.al_heatglows",
+	"everyFrameEffect":"loa.weapons.LoA_HeatGlows",
     "renderBelowAllWeapons":false,
     "renderHints":["RENDER_ADDITIVE"],
     "turretSprite":"graphics/arkleg/ships/king/al_king_heat00.png",

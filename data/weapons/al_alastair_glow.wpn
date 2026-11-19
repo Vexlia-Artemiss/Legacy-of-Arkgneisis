@@ -3,7 +3,7 @@
     "type":"DECORATIVE",
     "specClass":"projectile",
     "size":"LARGE",
-	"everyFrameEffect":"loa.weapons.al_empcore_glow",
+	"everyFrameEffect":"loa.weapons.LoA_EMPCore_Glow",
     "renderBelowAllWeapons":true,
     "renderHints":["RENDER_ADDITIVE"],
     "turretSprite":"graphics/arkleg/ships/alastair/al_alastair_glow00.png",

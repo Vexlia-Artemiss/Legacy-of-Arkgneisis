@@ -3,7 +3,7 @@
     "type":"DECORATIVE",
     "specClass":"projectile",
     "size":"LARGE",
-	"everyFrameEffect":"loa.weapons.loa_spinning_phasering",
+	"everyFrameEffect":"loa.weapons.LoA_Spinning_PhaseRing",
     "renderBelowAllWeapons":false,
     "renderHints":["RENDER_ADDITIVE"],
     "turretSprite":"graphics/arkleg/ships/qatol/loa_qatol_glow1.png",

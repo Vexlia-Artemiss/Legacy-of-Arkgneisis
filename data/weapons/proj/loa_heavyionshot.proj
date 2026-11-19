@@ -4,7 +4,7 @@
 	"spawnType":"BALLISTIC_AS_BEAM",
 	"collisionClass":"RAY",
 	"collisionClassByFighter":"RAY_FIGHTER",
-	"onHitEffect":"loa.weapons.loa_pike_onhit",
+	"onHitEffect":"loa.weapons.LoA_Pike_OnHitEffect",
 	"hitGlowRadius":25,
 	"length":75.0,
 	"width":25.0,

@@ -10,6 +10,7 @@ import java.awt.*;
 import java.util.HashMap;
 import java.util.Map;
 
+@Deprecated
 public class al_heavyplasmadriveralternator implements EveryFrameWeaponEffectPlugin {
     //These two maps are for setting the "actual" offsets of the weapon: the position of the offsets in the .wpn file are ignored, only the amount of offsets matter
     private static final Map<Integer, Vector2f> HARDPOINT_OFFSETS = new HashMap<Integer, Vector2f>();

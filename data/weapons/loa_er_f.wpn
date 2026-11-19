@@ -3,7 +3,7 @@
 	"specClass":"projectile",
 	"type":"ENERGY",
 	"size":"SMALL",
-	#"everyFrameEffect": "loa.weapons.loa_er_flash",
+	#"everyFrameEffect": "loa.weapons.LoA_Er_Flash",
 	"turretSprite":"graphics/arkleg/weapons/al_inviswep.png",
 	"hardpointSprite":"graphics/arkleg/weapons/al_inviswep.png",
 	"visualRecoil":4,  # the gun sprites are only used if this is non-0

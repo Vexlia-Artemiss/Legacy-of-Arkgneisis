@@ -9,6 +9,7 @@ import org.lwjgl.util.vector.Vector2f;
 
 import java.awt.*;
 
+@Deprecated
 public class al_ephcbehavior implements OnHitEffectPlugin {
     private static final float HOLE_DURATION = 0.5f;                            //How long does the hyperspace hole last before collapsing?
     private static final int BASE_ARC_COUNT = 1;                                //The number of EMP arcs we get as a base, without considering enemy armor

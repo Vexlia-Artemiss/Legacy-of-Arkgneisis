@@ -3,7 +3,7 @@
     "type":"DECORATIVE",
     "specClass":"projectile",
     "size":"MEDIUM",
-	"everyFrameEffect":"loa.weapons.loa_subspace_slug_deco_glow",
+	"everyFrameEffect":"loa.weapons.LoA_Subspace_Slug_Deco_Glow",
     "renderBelowAllWeapons":true,
     "renderHints":["RENDER_ADDITIVE"],
     "turretSprite":"graphics/arkleg/ships/sacchar/loa_sacchar_glow00.png",

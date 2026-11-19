@@ -4,7 +4,7 @@
 	"spawnType":"BALLISTIC",
 	"collisionClass":"PROJECTILE_FF",
 	"collisionClassByFighter":"PROJECTILE_FIGHTER",
-	"onFireEffect":"loa.weapons.loa_subspace_slug_onfireeffect",
+	"onFireEffect":"loa.weapons.LoA_Subspace_Slug_OnFireEffect",
 	"length":100.0,
 	"hitGlowRadius":60,
 	"width":20,

@@ -2,7 +2,7 @@
 	"id":"loa_her_shot",
 	"specClass":"projectile",
 	"spawnType":"PLASMA",
-	#"onHitEffect":"loa.weapons.loa_hypercannon_onhit",
+	#"onHitEffect":"loa.weapons.LoA_HyperCannon_OnHitEffect",
 	"collisionClass":"PROJECTILE_FF",
 	"collisionClassByFighter":"PROJECTILE_FIGHTER",
 	"length":200.0,

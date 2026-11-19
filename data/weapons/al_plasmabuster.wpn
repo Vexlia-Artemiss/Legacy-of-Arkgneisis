@@ -5,7 +5,7 @@
 	"size":"SMALL",
 	"collisionClass":"RAY",
 	"collisionClassByFighter":"RAY_FIGHTER",
-	"everyFrameEffect": "loa.weapons.loa_plasmabuster_flash",
+	"everyFrameEffect": "loa.weapons.LoA_PlasmaBuster_Flash",
 	"turretSprite":"graphics/arkleg/weapons/al_plasmabuster_turret_base.png",
 	"turretGlowSprite":"graphics/arkleg/weapons/al_plasmabuster_turret_glow.png",
 	"hardpointSprite":"graphics/arkleg/weapons/al_plasmabuster_hardpoint_base.png",

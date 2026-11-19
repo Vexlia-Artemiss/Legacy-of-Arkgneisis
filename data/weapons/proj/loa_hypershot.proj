@@ -2,7 +2,7 @@
 	"id":"loa_hypershot",
 	"specClass":"projectile",
 	"spawnType":"BALLISTIC",
-	"onHitEffect":"loa.weapons.loa_hypercannon_onhit",
+	"onHitEffect":"loa.weapons.LoA_HyperCannon_OnHitEffect",
 	"collisionClass":"PROJECTILE_FF",
 	"collisionClassByFighter":"PROJECTILE_FIGHTER",
 	"length":60.0,

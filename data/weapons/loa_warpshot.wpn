@@ -4,7 +4,7 @@
 	"type":"ENERGY",
 	"size":"SMALL",
 	"displayArcRadius":250,
-	"everyFrameEffect": "loa.weapons.loa_warpshot_everyframescript",
+	"everyFrameEffect": "loa.weapons.LoA_Warpshot_EveryFrameScript",
 	"turretSprite":"graphics/arkleg/weapons/warpshot/loa_warpshot_turret_base00.png",
 	"turretGlowSprite":"graphics/arkleg/weapons/warpshot/loa_warpshot_turret_glow.png",
 	"hardpointSprite":"graphics/arkleg/weapons/warpshot/loa_warpshot_hardpoint_base00.png",
