@@ -149,7 +149,7 @@ public class LoA_ModPlugin extends BaseModPlugin {
             anarakaadSystems.put(s, loc);
 
             Constellation constellar = LoA_AnarakaadConstellation.generate(sector, anarakaadSystems);
-
+            
             // Add the script that creates the first contact encounter
             List<String> systemIds = new ArrayList<>();
             for (StarSystemAPI system : constellar.getSystems()) systemIds.add(system.getId());
