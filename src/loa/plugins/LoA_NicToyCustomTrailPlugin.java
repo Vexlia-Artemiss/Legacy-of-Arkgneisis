@@ -21,7 +21,7 @@ import java.awt.Color;
   
 import static org.lwjgl.opengl.GL11.*;  
   
-public class NicToyCustomTrailPlugin extends BaseEveryFrameCombatPlugin {  
+public class LoA_NicToyCustomTrailPlugin extends BaseEveryFrameCombatPlugin {
     //Tracker for unique ID getting. Only use for this script, though: it's dangerous to use for other ID purposes, since it is so simple  
     //NOTE: IDs should be bigger than 0; lower than 0 IDs are used by the script for "cut" trails  
     private static float usedIDs = 0f;  
@@ -40,12 +40,12 @@ public class NicToyCustomTrailPlugin extends BaseEveryFrameCombatPlugin {
     @Override  
     public void init(CombatEngineAPI engine) {  
         //A quick check to *ensure* people don't rename this stuff. If you remove this, you are openly trying to ruin things for other modders.  
-        if (!this.getClass().getCanonicalName().equals("loa.plugins.NicToyCustomTrailPlugin")) {
-            throw new IllegalStateException("I TOLD YOU NOT TO RENAME THAT FILE: DO NOT CHANGE 'NicToyCustomTrailPlugin' AT ALL!");  
+        if (!this.getClass().getCanonicalName().equals("loa.plugins.LoA_NicToyCustomTrailPlugin")) {
+            throw new IllegalStateException("I TOLD YOU NOT TO RENAME THAT FILE: DO NOT CHANGE 'LoA_NicToyCustomTrailPlugin' AT ALL!");
         }  
   
         //Stores our plugin in an easy-to-reach location, so we can access it in different places  
-        engine.getCustomData().put("NicToyCustomTrailPlugin", this);  
+        engine.getCustomData().put("LoA_NicToyCustomTrailPlugin", this);
   
         usedIDs = 0f;  
         mainMap.clear();  
@@ -130,10 +130,10 @@ public class NicToyCustomTrailPlugin extends BaseEveryFrameCombatPlugin {
         //First, find the plugin  
         if (Global.getCombatEngine() == null) {  
             return;  
-        } else if (!(Global.getCombatEngine().getCustomData().get("NicToyCustomTrailPlugin") instanceof NicToyCustomTrailPlugin)) {  
+        } else if (!(Global.getCombatEngine().getCustomData().get("LoA_NicToyCustomTrailPlugin") instanceof LoA_NicToyCustomTrailPlugin)) {
             return;  
         }  
-        NicToyCustomTrailPlugin plugin = (NicToyCustomTrailPlugin)Global.getCombatEngine().getCustomData().get("NicToyCustomTrailPlugin");  
+        LoA_NicToyCustomTrailPlugin plugin = (LoA_NicToyCustomTrailPlugin)Global.getCombatEngine().getCustomData().get("LoA_NicToyCustomTrailPlugin");
   
         //Finds the correct maps, and ensures they are actually instantiated [and adds our ID to the cutting map]  
         int texID = sprite.getTextureId();  
@@ -232,10 +232,10 @@ public class NicToyCustomTrailPlugin extends BaseEveryFrameCombatPlugin {
         //First, find the plugin  
         if (Global.getCombatEngine() == null) {  
             return;  
-        } else if (!(Global.getCombatEngine().getCustomData().get("NicToyCustomTrailPlugin") instanceof NicToyCustomTrailPlugin)) {  
+        } else if (!(Global.getCombatEngine().getCustomData().get("LoA_NicToyCustomTrailPlugin") instanceof LoA_NicToyCustomTrailPlugin)) {
             return;  
         }  
-        NicToyCustomTrailPlugin plugin = (NicToyCustomTrailPlugin)Global.getCombatEngine().getCustomData().get("NicToyCustomTrailPlugin");  
+        LoA_NicToyCustomTrailPlugin plugin = (LoA_NicToyCustomTrailPlugin)Global.getCombatEngine().getCustomData().get("LoA_NicToyCustomTrailPlugin");
   
         //Finds the correct maps, and ensures they are actually instantiated  
         int texID = sprite.getTextureId();  
@@ -330,10 +330,10 @@ public class NicToyCustomTrailPlugin extends BaseEveryFrameCombatPlugin {
         //First, find the plugin  
         if (Global.getCombatEngine() == null) {  
             return;  
-        } else if (!(Global.getCombatEngine().getCustomData().get("NicToyCustomTrailPlugin") instanceof NicToyCustomTrailPlugin)) {  
+        } else if (!(Global.getCombatEngine().getCustomData().get("LoA_NicToyCustomTrailPlugin") instanceof LoA_NicToyCustomTrailPlugin)) {
             return;  
         }  
-        NicToyCustomTrailPlugin plugin = (NicToyCustomTrailPlugin)Global.getCombatEngine().getCustomData().get("NicToyCustomTrailPlugin");  
+        LoA_NicToyCustomTrailPlugin plugin = (LoA_NicToyCustomTrailPlugin)Global.getCombatEngine().getCustomData().get("LoA_NicToyCustomTrailPlugin");
   
         //Finds the correct maps, and ensures they are actually instantiated  
         if (plugin.animMap.get(ID) == null) {  
@@ -397,10 +397,10 @@ public class NicToyCustomTrailPlugin extends BaseEveryFrameCombatPlugin {
         //First, find the plugin  
         if (Global.getCombatEngine() == null) {  
             return;  
-        } else if (!(Global.getCombatEngine().getCustomData().get("NicToyCustomTrailPlugin") instanceof NicToyCustomTrailPlugin)) {  
+        } else if (!(Global.getCombatEngine().getCustomData().get("LoA_NicToyCustomTrailPlugin") instanceof LoA_NicToyCustomTrailPlugin)) {
             return;  
         }  
-        NicToyCustomTrailPlugin plugin = (NicToyCustomTrailPlugin)Global.getCombatEngine().getCustomData().get("NicToyCustomTrailPlugin");  
+        LoA_NicToyCustomTrailPlugin plugin = (LoA_NicToyCustomTrailPlugin)Global.getCombatEngine().getCustomData().get("LoA_NicToyCustomTrailPlugin");
   
         //Iterate over all textures in the main map...  
         for (Integer key : plugin.cuttingMap.keySet()) {  

@@ -4,6 +4,7 @@ import com.fs.starfarer.api.combat.BaseHullMod;
 import com.fs.starfarer.api.combat.MutableShipStatsAPI;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
 
+//Unfinished
 public class LoA_FuelBoobs extends BaseHullMod {
 
     public static final float AMMOUNT = 5f;

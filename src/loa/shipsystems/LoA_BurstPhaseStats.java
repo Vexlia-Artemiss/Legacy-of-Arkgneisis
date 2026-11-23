@@ -156,8 +156,8 @@ public class LoA_BurstPhaseStats extends BaseShipSystemScript {
     public boolean isUsable(ShipSystemAPI system, ShipAPI ship) {
         if (ship.getFluxTracker().isOverloadedOrVenting()) {
             return false;
-        } else if (ship.getFluxTracker().getCurrFlux() > ship.getFluxTracker().getMaxFlux() * (FLUX_CAP_FOR_USE)) {
-            return false;
+        } else if (ship.getFluxTracker().getHardFlux() > ship.getFluxTracker().getMaxFlux() * (FLUX_CAP_FOR_USE)) {
+            //return false;
         }
         return super.isUsable(system, ship);
     }

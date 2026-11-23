@@ -15,7 +15,7 @@
 		"loa_subspace_rift_manager":"loa.plugins.LoA_SubspaceRiftManager_Plugin",
 		"loa_warpshotparticles":"loa.plugins.LoA_WarpShotParticles",
 		"loa_zapflakplugin":"loa.plugins.LoA_ZapFlak_Plugin",
-		"NicToyCustomTrailPlugin":"loa.plugins.NicToyCustomTrailPlugin"
+		"NicToyCustomTrailPlugin":"loa.plugins.LoA_NicToyCustomTrailPlugin"
 
 	},
 	
@@ -44,6 +44,9 @@
 		"loa_intel":{
 			"loa_raid":"graphics/arkleg/factions/al_ars_crest.png", # 20x20
 			"loa_champ":"graphics/arkleg/factions/al_arkgneinstate_crest.png", # 20x20
+		},
+		"loa_missions":{
+			"loa_asoa":"graphics/arkleg/icons/missions/loa_a_scent_of_adventure.png", # 64x64
 		},
 		
 		"loa_combat":{

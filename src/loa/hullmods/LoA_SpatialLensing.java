@@ -1,4 +1,3 @@
-//By Nicke535, a simple hullmod that increases energy weapon ranges and increases beam OP costs
 package loa.hullmods;
 
 import com.fs.starfarer.api.Global;
@@ -7,9 +6,12 @@ import com.fs.starfarer.api.combat.MutableShipStatsAPI;
 import com.fs.starfarer.api.combat.ShipAPI;
 import com.fs.starfarer.api.combat.WeaponAPI;
 import com.fs.starfarer.api.combat.listeners.WeaponRangeModifier;
+import com.fs.starfarer.api.impl.campaign.ids.HullMods;
 import com.fs.starfarer.api.impl.campaign.ids.Stats;
+import com.fs.starfarer.api.loading.HullModSpecAPI;
 import com.fs.starfarer.api.util.Misc;
 import org.lazywizard.lazylib.MathUtils;
+import org.magiclib.util.MagicIncompatibleHullmods;
 
 import java.util.EnumMap;
 
@@ -17,22 +19,16 @@ import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 
+//By Nicke535, a simple hullmod that increases energy weapon ranges and increases beam OP costs
 public class LoA_SpatialLensing extends BaseHullMod {
 
     private final String ERROR = "loa_errormod";
     public static final float SHIELD_BONUS_TURN = 100f;
 
-    //This determines which non-energy hybrid weapon types the range bonus applies to
-    private static final boolean AFFECTS_SYNERGY = false;
-    private static final boolean AFFECTS_HYBRID = false;
-    private static final boolean AFFECTS_UNIVERSAL = false;
-
-    //A list of unique weapon IDs that ignore all other settings and always get the range bonus, regardless of weapon type
-    //  They still care about the damage limitations, however
-    public static final Set<String> ALWAYS_AFFECTED_WEAPONS = new HashSet<>();
-    static {
-        //ALWAYS_AFFECTED_WEAPONS.add("some_unique_id_that_doesnt_exist");
-    }
+    private static final float ENERGY_BONUS_RANGE = 100f;
+    private static final float ENERGY_BONUS_FLUX_COST = 0.9f;
+    private static final float ENERGY_BONUS_DAMAGE = 50f;
+    private static final float ENERGY_MINUS_ROF = 0.7f;
 
     //The sound the ship plays occasionally in combat, and the "bonus" sound played sometimes at low hull
     private static final String PERIODIC_SOUND = "loa_hightech_thrum";
@@ -46,67 +42,39 @@ public class LoA_SpatialLensing extends BaseHullMod {
     private static final float BONUS_SOUND_CHANCE_MAX_HULL = 0f;
     private static final float BONUS_SOUND_CHANCE_ZERO_HULL = 0.7f;
 
-    //The damage/shot and beam DPS values at which energy weapons get their maximum range bonus
-    private static final float DAMAGE_FOR_FULL_BONUS = 250f;
-    private static final float DPS_FOR_FULL_BONUS = 500f;
-
-    //The damage/shot and beam DPS values at which energy weapons have completely lost their range bonuses
-    private static final float DAMAGE_FOR_NO_BONUS = 1000f;
-    private static final float DPS_FOR_NO_BONUS = 1000f;
-
-    //List of range bonuses by hull size
-    //Note that this is the MAXIMUM possible bonus: depending on our Damage Limits and DPS limits specified above, the actual bonus varies linearly
-    public static Map<ShipAPI.HullSize, Float> ENERGY_RANGE_BONUSES = new EnumMap<ShipAPI.HullSize, Float>(ShipAPI.HullSize.class);
-    static {
-        ENERGY_RANGE_BONUSES.put(ShipAPI.HullSize.FIGHTER, 0f);
-        ENERGY_RANGE_BONUSES.put(ShipAPI.HullSize.FRIGATE, 0f);
-        ENERGY_RANGE_BONUSES.put(ShipAPI.HullSize.DESTROYER, 200f);
-        ENERGY_RANGE_BONUSES.put(ShipAPI.HullSize.CRUISER, 200f);
-        ENERGY_RANGE_BONUSES.put(ShipAPI.HullSize.CAPITAL_SHIP, 200f);
-    }
-
-    //List of OP cost increases for beam weapons
-    public static Map<WeaponAPI.WeaponSize, Integer> BEAM_COST_INCREASES = new EnumMap<WeaponAPI.WeaponSize, Integer>(WeaponAPI.WeaponSize.class);
-    static {
-        BEAM_COST_INCREASES.put(WeaponAPI.WeaponSize.SMALL, 0);
-        BEAM_COST_INCREASES.put(WeaponAPI.WeaponSize.MEDIUM, 0);
-        BEAM_COST_INCREASES.put(WeaponAPI.WeaponSize.LARGE, 0);
-    }
-
     //Disallowed hullmods on this ship
     private static final Set<String> BLOCKED_HULLMODS = new HashSet<>();
-    static
+    static //These hullmods will automatically be blocked from being added
     {
-        // These hullmods will automatically be removed
-        // This prevents unexplained hullmod blocking
-        BLOCKED_HULLMODS.add("advancedoptics");
+        BLOCKED_HULLMODS.add(HullMods.ADVANCEDOPTICS);
     }
+
+    @Override
+    public void init(HullModSpecAPI spec) {
+        super.init(spec);
+
+        for(String blocked_hmod : BLOCKED_HULLMODS) {
+            HullModSpecAPI blocked = Global.getSettings().getHullModSpec(blocked_hmod);
+            if(blocked != null) {
+                MagicIncompatibleHullmods.addIncompatibility(spec.getId(), HullMods.ADVANCEDOPTICS, "Incompatible with " + blocked.getDisplayName());
+                MagicIncompatibleHullmods.addIncompatibility(HullMods.ADVANCEDOPTICS, spec.getId(), "Incompatible with " + spec.getDisplayName());
+            }
+        }
+    }
+
 
     //Applies the effects
     @Override
     public void applyEffectsBeforeShipCreation(ShipAPI.HullSize hullSize, MutableShipStatsAPI stats, String id) {
-        stats.getShieldTurnRateMult().modifyPercent(id, SHIELD_BONUS_TURN);
-        stats.getDynamic().getMod(Stats.SMALL_BEAM_MOD).modifyFlat(id, BEAM_COST_INCREASES.get(WeaponAPI.WeaponSize.SMALL));
-        stats.getDynamic().getMod(Stats.MEDIUM_BEAM_MOD).modifyFlat(id, BEAM_COST_INCREASES.get(WeaponAPI.WeaponSize.MEDIUM));
-        stats.getDynamic().getMod(Stats.LARGE_BEAM_MOD).modifyFlat(id, BEAM_COST_INCREASES.get(WeaponAPI.WeaponSize.LARGE));
-    }
+        stats.getEnergyRoFMult().modifyMult(id, ENERGY_MINUS_ROF);
 
+        stats.getEnergyWeaponRangeBonus().modifyFlat(id, ENERGY_BONUS_RANGE);
+        stats.getEnergyWeaponDamageMult().modifyPercent(id, ENERGY_BONUS_DAMAGE);
+        //stats.getEnergyWeaponFluxCostMod().modifyMult(id, ENERGY_BONUS_FLUX_COST);
 
-    //Handles hullmod blocking, and our new fancy-pancy listener
-    @Override
-    public void applyEffectsAfterShipCreation(ShipAPI ship, String id){
-        for (String tmp : BLOCKED_HULLMODS) {
-            if (ship.getVariant().getHullMods().contains(tmp)) {
-                ship.getVariant().removeMod(tmp);
-                ship.getVariant().addMod(ERROR);
-            }
-        }
-
-        //The safety check shouldn't be needed, but it doesn't hurt since I'm not sure how vanilla handles it
-        //TODO: if later testing reveals this isn't needed, remove the if-case
-        if (!ship.hasListenerOfClass(SpatialLensingListener.class)) {
-            ship.addListener(new SpatialLensingListener());
-        }
+        stats.getBeamWeaponRangeBonus().modifyFlat(id, ENERGY_BONUS_RANGE);
+        stats.getBeamWeaponDamageMult().modifyPercent(id, ENERGY_BONUS_DAMAGE);
+        //stats.getBeamWeaponFluxCostMult().modifyMult(id, ENERGY_BONUS_FLUX_COST);
     }
 
     //Applies sound effects that the system causes
@@ -153,17 +121,46 @@ public class LoA_SpatialLensing extends BaseHullMod {
     //Adds the description strings: as it's written, intended to have "energy weapon range increases by %s/%s/%s, depending on hullsize." and "beam weapon costs %s/%s/%s more OP than usual, depending on weapon size"
     //somewhere in the description (or equivalent sentences)
     public String getDescriptionParam(int index, ShipAPI.HullSize hullSize) {
-        if (index == 0) return "" + (int)Math.floor(ENERGY_RANGE_BONUSES.get(ShipAPI.HullSize.CAPITAL_SHIP));
-        //if (index == 1) return "" + (int)Math.floor(BEAM_COST_INCREASES.get(WeaponAPI.WeaponSize.SMALL));
-        if (index == 1) return "Advanced Optics";
+        if (index == 0) return String.format("%.0f", ENERGY_BONUS_RANGE);
+        if (index == 1) return String.format("%.0f", ENERGY_BONUS_DAMAGE) + "%";
+        if (index == 2) return String.format("%.0f", 100-ENERGY_MINUS_ROF*100f) + "%";
         return null;
     }
 
-    //This hullmod affect OP costs
-    @Override
-    public boolean affectsOPCosts() {
-        return true;
+
+    //Vexlia: This is outdated, now hmod gives flat range bonus, keeping it here for sake of potential reuse
+
+    //This determines which non-energy hybrid weapon types the range bonus applies to
+    private static final boolean AFFECTS_SYNERGY = false;
+    private static final boolean AFFECTS_HYBRID = false;
+    private static final boolean AFFECTS_UNIVERSAL = false;
+
+    //A list of unique weapon IDs that ignore all other settings and always get the range bonus, regardless of weapon type
+    //  They still care about the damage limitations, however
+    public static final Set<String> ALWAYS_AFFECTED_WEAPONS = new HashSet<>();
+    static {
+        //ALWAYS_AFFECTED_WEAPONS.add("some_unique_id_that_doesnt_exist");
     }
+
+    //The damage/shot and beam DPS values at which energy weapons get their maximum range bonus
+    private static final float DAMAGE_FOR_FULL_BONUS = 250f;
+    private static final float DPS_FOR_FULL_BONUS = 500f;
+
+    //The damage/shot and beam DPS values at which energy weapons have completely lost their range bonuses
+    private static final float DAMAGE_FOR_NO_BONUS = 1000f;
+    private static final float DPS_FOR_NO_BONUS = 1000f;
+
+    //List of range bonuses by hull size
+    //Note that this is the MAXIMUM possible bonus: depending on our Damage Limits and DPS limits specified above, the actual bonus varies linearly
+    public static Map<ShipAPI.HullSize, Float> ENERGY_RANGE_BONUSES = new EnumMap<ShipAPI.HullSize, Float>(ShipAPI.HullSize.class);
+    static {
+        ENERGY_RANGE_BONUSES.put(ShipAPI.HullSize.FIGHTER, 0f);
+        ENERGY_RANGE_BONUSES.put(ShipAPI.HullSize.FRIGATE, 0f);
+        ENERGY_RANGE_BONUSES.put(ShipAPI.HullSize.DESTROYER, 200f);
+        ENERGY_RANGE_BONUSES.put(ShipAPI.HullSize.CRUISER, 200f);
+        ENERGY_RANGE_BONUSES.put(ShipAPI.HullSize.CAPITAL_SHIP, 200f);
+    }
+
 
 
     //Our new fancy-pancy range modifier listener!

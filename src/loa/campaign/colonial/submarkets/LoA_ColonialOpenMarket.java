@@ -3,7 +3,7 @@ package loa.campaign.colonial.submarkets;
 import com.fs.starfarer.api.fleet.FleetMemberAPI;
 import com.fs.starfarer.api.impl.campaign.submarkets.OpenMarketPlugin;
 import com.fs.starfarer.api.loading.VariantSource;
-import loa.ids.LoA_Ids.LoA_Hullmods;
+import loa.ids.LoA_Hullmods;
 
 /**
  * Author: SafariJohn

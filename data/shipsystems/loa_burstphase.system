@@ -1,6 +1,7 @@
 {
 	"id":"loa_burstphase",
 	"type":"PHASE_CLOAK",
+	#"type":"ENGINE_MOD",
 	"aiType":"CUSTOM",
 	
 	"aiScript":"loa.shipsystems.ai.LoA_PhaseDive_AI",
@@ -8,6 +9,8 @@
 	"runScriptWhilePaused":true, # only for the player's ship
 	"runScriptWhileIdle":true,  # this means unapply() never gets called
 	"blockActionsWhileChargingDown":false,
+	
+	"canNotCauseOverload":true,
 	
 	"phaseHighlight":"_glow1",
 	"phaseDiffuse":"_glow2",

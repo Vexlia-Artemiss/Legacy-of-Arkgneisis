@@ -87,7 +87,7 @@ public class LoA_RodMissile_AI_AI extends LoA_BaseMissile_AI
                 newMissile = (MissileAPI) Global.getCombatEngine().spawnProjectile(launchingShip,
                         missile.getWeapon(), STAGE_TWO_WEAPON_ID,
                         missile.getLocation(), missile.getFacing(), missile.getVelocity());
-                newMissile.setAngularVelocity(missile.getAngularVelocity());
+                //newMissile.setAngularVelocity(missile.getAngularVelocity());
             }
             else
             {
@@ -198,7 +198,7 @@ public class LoA_RodMissile_AI_AI extends LoA_BaseMissile_AI
                 newMissile = (MissileAPI) Global.getCombatEngine().spawnProjectile(launchingShip,
                         missile.getWeapon(), STAGE_TWO_WEAPON_ID,
                         missile.getLocation(), missile.getFacing(), missile.getVelocity());
-                newMissile.setAngularVelocity(missile.getAngularVelocity());
+                //newMissile.setAngularVelocity(missile.getAngularVelocity());
             }
             else
             {

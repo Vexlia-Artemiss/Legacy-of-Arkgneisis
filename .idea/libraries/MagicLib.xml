@@ -3,7 +3,9 @@
     <CLASSES>
       <root url="jar://$PROJECT_DIR$/../MagicLib/jars/MagicLib.jar!/" />
     </CLASSES>
-    <JAVADOC />
+    <JAVADOC>
+      <root url="https://magiclibstarsector.github.io/MagicLib/" />
+    </JAVADOC>
     <SOURCES>
       <root url="jar://$PROJECT_DIR$/../MagicLib/jars/MagicLib.jar!/" />
     </SOURCES>

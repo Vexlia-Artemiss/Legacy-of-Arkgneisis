@@ -11,7 +11,7 @@ import com.fs.starfarer.api.impl.campaign.ids.Tags;
 import com.fs.starfarer.api.impl.campaign.rulecmd.salvage.special.ShipRecoverySpecial;
 import com.fs.starfarer.api.util.Misc;
 import static loa.ids.LoA_Ids.LoA_Factions;
-import loa.ids.LoA_Ids.LoA_Hullmods;
+import loa.ids.LoA_Hullmods;
 import loa.ids.LoA_Ids.LoA_Tags;
 import java.util.HashSet;
 import java.util.Set;

@@ -6,7 +6,7 @@ import com.fs.starfarer.api.campaign.rules.MemoryAPI;
 import com.fs.starfarer.api.fleet.FleetMemberAPI;
 import com.fs.starfarer.api.impl.campaign.rulecmd.BaseCommandPlugin;
 import com.fs.starfarer.api.util.Misc;
-import loa.ids.LoA_Ids.LoA_Hullmods;
+import loa.ids.LoA_Hullmods;
 import java.util.List;
 import java.util.Map;
 

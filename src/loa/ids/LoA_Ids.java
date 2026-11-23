@@ -54,9 +54,7 @@ public class LoA_Ids {
         }
     }
 
-    public static class LoA_Hullmods {
-        public static final String XENO_ENVIROMENT = "loa_xenoEnviro";
-    }
+
 
     public static class LoA_Industries {
         public static final String ANARGAIA_STATION = "loa_anargaia_station";

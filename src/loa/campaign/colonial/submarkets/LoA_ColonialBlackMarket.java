@@ -3,6 +3,7 @@ package loa.campaign.colonial.submarkets;
 import com.fs.starfarer.api.fleet.FleetMemberAPI;
 import com.fs.starfarer.api.impl.campaign.submarkets.BlackMarketPlugin;
 import com.fs.starfarer.api.loading.VariantSource;
+import loa.ids.LoA_Hullmods;
 import loa.ids.LoA_Ids;
 
 /**
@@ -14,7 +15,7 @@ public class LoA_ColonialBlackMarket extends BlackMarketPlugin {
         FleetMemberAPI mem = super.addShip(variantOrWingId, withDmods, quality);
 
         mem.getVariant().setSource(VariantSource.REFIT);
-        mem.getVariant().addPermaMod(LoA_Ids.LoA_Hullmods.XENO_ENVIROMENT, false);
+        mem.getVariant().addPermaMod(LoA_Hullmods.XENO_ENVIROMENT, false);
 
         return mem;
     }

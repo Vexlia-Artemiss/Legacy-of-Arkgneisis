@@ -9,10 +9,10 @@
 	"collisionClass":"MISSILE_NO_FF",
 	"explosionColor":[200,100,55,255],  # purely visual, will get a white additively blended core on top of this color
 	"explosionRadius":75, # purely visual
-	"engineSpec":{"turnAcc":300,
-				  "turnRate":200,
+	"engineSpec":{"turnAcc":0,
+				  "turnRate":0,
 				  "acc":2000,
-				  "dec":2000},
+				  "dec":0},
 	"engineSlots":[{"id":"ES1",
 					"loc":[-9, 0],
 				    #"style":"MISSILE_HIGH_TECH",

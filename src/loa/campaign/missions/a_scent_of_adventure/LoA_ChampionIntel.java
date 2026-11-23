@@ -288,7 +288,7 @@ public class LoA_ChampionIntel extends BaseIntelPlugin implements FleetEventList
     // gets
     @Override
     public String getIcon() {
-        return Global.getSettings().getSpriteName("intel", "red_planet");
+        return Global.getSettings().getSpriteName("loa_missions", "loa_asoa");
     }
 
     // tags in the intel screen
