@@ -8,7 +8,7 @@
   "quality": 1,
   "permaMods": [],
   "hullMods": [
-    "loa_AsteroidChucker",
+    "loa_asteroidchucker",
     "hardenedshieldemitter",
     "extendedshieldemitter",
     "advancedshieldemitter"

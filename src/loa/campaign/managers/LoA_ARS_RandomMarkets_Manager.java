@@ -1,5 +1,5 @@
 //By Nicke535, spawns markets in the campaign similar to how Pirate and Pather bases are spawned
-package loa.world.procgen;
+package loa.campaign.managers;
 
 import com.fs.starfarer.api.EveryFrameScript;
 import com.fs.starfarer.api.Global;
@@ -20,17 +20,19 @@ import com.fs.starfarer.api.util.WeightedRandomPicker;
 import loa.LoA_ModPlugin;
 import exerelin.campaign.SectorManager;
 import loa.campaign.LoA_UpgradingMarket_Handler;
+import loa.ids.LoA_Ids;
 import org.apache.log4j.Logger;
 import org.lazywizard.lazylib.MathUtils;
 
 import java.util.*;
 
-public class LoA_SpawnRandomMarkets_Script implements EveryFrameScript {
+//Created and manages all ARS markets and connected effects
+public class LoA_ARS_RandomMarkets_Manager implements EveryFrameScript {
     //A debug logger to more easily track what the script is doing
-    public static Logger log = Global.getLogger(LoA_SpawnRandomMarkets_Script.class);
+    public static Logger log = Global.getLogger(LoA_ARS_RandomMarkets_Manager.class);
 
     //The faction which gets new markets added for them
-    static final public String OUR_FACTION = "al_ars";
+    static final public String OUR_FACTION = LoA_Ids.LoA_Factions.ARS;
 
     //Our faction will unlock this ship once all market slots are filled
     static final private String FACTION_SPECIAL_SHIP_UNLOCK = "loamt_gaillard";
@@ -40,7 +42,6 @@ public class LoA_SpawnRandomMarkets_Script implements EveryFrameScript {
     static {
         STARTING_INDUSTRIES.add("loa_asteroid_orbitalstation");
         STARTING_INDUSTRIES.add(Industries.SPACEPORT);
-        
     }
 
     //A whitelist for non-procgen systems that can get markets added to them
@@ -183,7 +184,7 @@ public class LoA_SpawnRandomMarkets_Script implements EveryFrameScript {
 
 
     //Initializer; just reads a headquarters
-    public LoA_SpawnRandomMarkets_Script(MarketAPI headquarters) {
+    public LoA_ARS_RandomMarkets_Manager(MarketAPI headquarters) {
         this.headquarters = headquarters;
         log.info(String.format("Successfully added the market spawner script; our headquarters is [%s]", headquarters.getName()));
     }
@@ -251,6 +252,15 @@ public class LoA_SpawnRandomMarkets_Script implements EveryFrameScript {
                 }
             }
 
+            //todo make it not kill important markets
+            //Rewamped logic
+            //Can't abandon 5+ size markets
+            //Can't abandon story important markets
+            //If market story important just raid it (unique condition: -stability, +upkeep, -accessability, short disrupts on industries decaying with time) and return to previous owner
+            //If market 5+ size but not story important raid it and flip it to pirates [10%], previous faction [30%], enemy of previous faction [30%], original owner [20%]
+            //If market is smaller and not protected:
+            //If market is Nex created colony despawn it
+            //If pre-generated, than flip it to any enemy of previous owner (and probably raid it too for good measure)
             for (MarketAPI market : toRemove) {
                 //Each removed market needs to be removed, but is also scavenged for a new base (with 1 month of upgrades per market size)
                 List<StarSystemAPI> validSystems = getValidSpawnSystems();

@@ -48,7 +48,7 @@ import loa.world.anarakaad.LoA_ModrakkaSystem;
 import loa.world.anarakaad.LoA_AnarakaadFactionsRelations;
 import loa.world.LoA_Anargaia;
 import loa.world.procgen.LoA_GenerateJunkTeaser_Script;
-import loa.world.procgen.LoA_SpawnRandomMarkets_Script;
+import loa.campaign.managers.LoA_ARS_RandomMarkets_Manager;
 import org.dark.shaders.light.LightData;
 import org.dark.shaders.util.ShaderLib;
 import org.dark.shaders.util.TextureData;
@@ -258,7 +258,7 @@ public class LoA_ModPlugin extends BaseModPlugin {
 
         //Also add in our special station generation and the Capitol
         MarketAPI Anargaia = new LoA_Anargaia().generate(Global.getSector());
-        Global.getSector().addScript(new LoA_SpawnRandomMarkets_Script(Anargaia));
+        Global.getSector().addScript(new LoA_ARS_RandomMarkets_Manager(Anargaia));
         Global.getSector().addScript(new LoA_MarketReveal_Handler());
     }
 

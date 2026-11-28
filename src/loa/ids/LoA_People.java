@@ -16,7 +16,7 @@ public class LoA_People {
 
     private static final Logger log = Logger.getLogger(LoA_People.class);
 
-    public static String ARS_AGI = "isotd_alzetari";
+    public static String ARS_ENIGMA = "loa_enigma";
 
     public static PersonAPI getPerson(String id) {
         return Global.getSector().getImportantPeople().getPerson(id);
@@ -31,7 +31,7 @@ public class LoA_People {
         MarketAPI market = null;
 
         //Enigma Core - mysterious guiding hand of ARS capitol
-        if(getPerson(ARS_AGI) == null) {
+        if(getPerson(ARS_ENIGMA) == null) {
             market = Global.getSector().getEconomy().getMarket("loa_anargaia_station_market");
             if (market != null) {
                 PersonAPI person = Global.getFactory().createPerson();
@@ -53,7 +53,7 @@ public class LoA_People {
                 market.getCommDirectory().getEntryForPerson(person).setHidden(false);
             }
             else {
-                log.info("Failed to create:" + ARS_AGI + ", because assigned market is null");
+                log.info("Failed to create: " + ARS_ENIGMA + " because assigned market is null");
             }
         }
 

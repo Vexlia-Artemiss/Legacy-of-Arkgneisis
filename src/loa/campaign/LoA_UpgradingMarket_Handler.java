@@ -12,7 +12,7 @@ import com.fs.starfarer.api.impl.campaign.ids.Factions;
 import com.fs.starfarer.api.impl.campaign.ids.Submarkets;
 import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
-import loa.world.procgen.LoA_SpawnRandomMarkets_Script;
+import loa.campaign.managers.LoA_ARS_RandomMarkets_Manager;
 import org.apache.log4j.Logger;
 
 import java.util.ArrayList;
@@ -96,7 +96,7 @@ public class LoA_UpgradingMarket_Handler implements FleetEventListener, EveryFra
     }
 
     //The plugin instance that spawned us
-    private LoA_SpawnRandomMarkets_Script plugin;
+    private LoA_ARS_RandomMarkets_Manager plugin;
 
     //The "permanent" part of our name, which isn't adapted to match our size
     private String name;
@@ -117,7 +117,7 @@ public class LoA_UpgradingMarket_Handler implements FleetEventListener, EveryFra
 
 
     //Instantiator
-    public LoA_UpgradingMarket_Handler(SectorEntityToken stationEntity, MarketAPI market, LoA_SpawnRandomMarkets_Script plugin, String name) {
+    public LoA_UpgradingMarket_Handler(SectorEntityToken stationEntity, MarketAPI market, LoA_ARS_RandomMarkets_Manager plugin, String name) {
         this.stationEntity = stationEntity;
         this.market = market;
         this.plugin = plugin;
@@ -173,7 +173,7 @@ public class LoA_UpgradingMarket_Handler implements FleetEventListener, EveryFra
         }
 
         //Finally, check if we've been captured. If so, we need to self-destruct [salted earth anyone?]
-        if (!LoA_SpawnRandomMarkets_Script.OUR_FACTION.equals(market.getFactionId()) && !isDone) {
+        if (!LoA_ARS_RandomMarkets_Manager.OUR_FACTION.equals(market.getFactionId()) && !isDone) {
             reportFleetDespawnedToListener(addedListenerTo, null, null);
         }
     }
