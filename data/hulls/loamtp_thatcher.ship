@@ -13,7 +13,7 @@
   "viewOffset": 0,
   "builtInMods": [
     "loa_monkeymodel",
-    "loamt_missilefix",
+    "loa_mt_missilefix",
     "converted_hangar"
   ],
   "builtInWeapons": {

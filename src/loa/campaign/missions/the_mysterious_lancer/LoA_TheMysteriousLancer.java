@@ -1,4 +1,4 @@
-package loa.campaign.missions.lancer;
+package loa.campaign.missions.the_mysterious_lancer;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.econ.MarketAPI;
@@ -9,8 +9,6 @@ import com.fs.starfarer.api.impl.campaign.ids.Tags;
 import com.fs.starfarer.api.impl.campaign.ids.Voices;
 import com.fs.starfarer.api.impl.campaign.missions.AngryVIPTransport;
 import com.fs.starfarer.api.impl.campaign.missions.academy.GACelestialObject;
-import com.fs.starfarer.api.impl.campaign.missions.hub.HubMission;
-import com.fs.starfarer.api.impl.campaign.missions.hub.HubMissionWithBarEvent;
 import com.fs.starfarer.api.impl.campaign.missions.hub.HubMissionWithTriggers;
 import com.fs.starfarer.api.ui.TooltipMakerAPI;
 import com.fs.starfarer.api.util.Misc;

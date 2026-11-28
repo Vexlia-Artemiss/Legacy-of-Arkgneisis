@@ -13,7 +13,7 @@
   "viewOffset": 0,
   "builtInMods": [
     "loa_integratedmounts",
-	"loamt_missilefix"
+	"loa_mt_missilefix"
   ],
   "builtInWeapons": {
     "WS0030": "loa_deco_gaillard_lower_left_mask",

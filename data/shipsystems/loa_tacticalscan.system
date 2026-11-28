@@ -1,9 +1,10 @@
 {
-	"id":"al_fluxoverride",
+	"id":"loa_tacticalscan",
 	"type":"STAT_MOD",
-	"aiType":"ENTROPY_AMPLIFIER",
+	"aiType":"CUSTOM",
 	
-	"statsScript":"loa.shipsystems.LoA_FluxOverrideStats",
+	"aiScript":"loa.shipsystems.ai.LoA_TacScan_AI",
+	"statsScript":"loa.shipsystems.LoA_TacScanStats",
 
 	#"runScriptWhilePaused":true, # only for the player's ship
 	"runScriptWhileIdle":true, # unapply() never gets called

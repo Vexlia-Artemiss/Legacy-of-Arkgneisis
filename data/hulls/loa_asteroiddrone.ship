@@ -12,7 +12,7 @@
   "shieldRadius": 66.5,
   "viewOffset": 0,
   "builtInMods": [
-    "loamt_missilefix",
+    "loa_mt_missilefix",
     "supercomputer"
   ],
   "builtInWeapons": {

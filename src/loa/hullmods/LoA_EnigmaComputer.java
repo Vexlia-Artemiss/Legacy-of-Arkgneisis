@@ -35,14 +35,13 @@ public class LoA_EnigmaComputer extends BaseHullMod {
 		
 		stats.getSightRadiusMod().modifyFlat(id, VISION_BONUS);
 		stats.getAutofireAimAccuracy().modifyFlat(id, AUTOFIRE_AIM);
-		
-		
-		
-		
+
 		stats.getMaxRecoilMult().modifyMult(id, 1f - (0.01f * RECOIL_BONUS));
 		stats.getRecoilPerShotMult().modifyMult(id, 1f - (0.01f * RECOIL_BONUS));
 		//stats.getProjectileSpeedMult().modifyPercent(id, PROJ_SPEED_BONUS);
 	}
+
+
 
 
 	

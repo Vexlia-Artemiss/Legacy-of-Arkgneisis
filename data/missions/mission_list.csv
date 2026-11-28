@@ -6,7 +6,9 @@ al_folly
 al_society_vs_all
 al_all_vs_society
 
-loa_test_ars
 loa_test_ars_rand
-loa_test_coa
+
+#indev stuff
+loa_test_indev
+
 loa_test_station

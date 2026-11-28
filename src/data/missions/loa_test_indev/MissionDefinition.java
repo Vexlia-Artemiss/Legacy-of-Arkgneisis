@@ -1,4 +1,4 @@
-package data.missions.loa_test_coa;
+package data.missions.loa_test_indev;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.ModSpecAPI;
@@ -13,21 +13,10 @@ import com.fs.starfarer.api.mission.FleetSide;
 import com.fs.starfarer.api.mission.MissionDefinitionAPI;
 import com.fs.starfarer.api.mission.MissionDefinitionPlugin;
 import com.fs.starfarer.api.util.ListMap;
-import com.fs.starfarer.api.util.Pair;
-import org.apache.log4j.Logger;
-
-import com.fs.starfarer.api.Global;
-import com.fs.starfarer.api.fleet.FleetMemberAPI;
-import com.fs.starfarer.api.fleet.FleetMemberType;
-import com.fs.starfarer.api.mission.FleetSide;
-import com.fs.starfarer.api.mission.MissionDefinitionAPI;
-import com.fs.starfarer.api.mission.MissionDefinitionPlugin;
-import com.fs.starfarer.api.util.Pair;
 import org.apache.log4j.Logger;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
-import org.lwjgl.input.Keyboard;
 
 import java.io.IOException;
 import java.util.*;

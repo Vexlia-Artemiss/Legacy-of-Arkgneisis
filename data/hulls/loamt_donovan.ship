@@ -13,7 +13,7 @@
   "viewOffset": 0,
   "builtInMods": [
     "eccm",
-    "loamt_missilefix"
+    "loa_mt_missilefix"
   ],
   "builtInWeapons": {
     "WS0019": "loa_blinker",

@@ -49,7 +49,7 @@
   ],
   "builtInMods": [
     "loa_monkeymodel",
-	"loamt_missilefix"
+	"loa_mt_missilefix"
   ],
   "builtInWeapons": {
     "WS0001": "al_deco_thatcher_g_mask"

@@ -28,7 +28,7 @@
     -15
   ],
   "builtInMods": [
-  "loamt_missilefix"
+  "loa_mt_missilefix"
   ],
   "builtInWeapons": {
     "WS0003": "loa_blinker",

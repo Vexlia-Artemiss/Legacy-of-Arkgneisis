@@ -39,7 +39,7 @@
   ],
   "builtInMods": [
     "loa_monkeymodel",
-	"loamt_missilefix"
+	"loa_mt_missilefix"
   ],
   "builtInWeapons": {
     "WS0009": "loa_hawke_lowermask_g",

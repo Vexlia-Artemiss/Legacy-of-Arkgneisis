@@ -35,7 +35,7 @@
   ],
   "builtInMods": [
     "loa_monkeymodel",
-	"loamt_missilefix"
+	"loa_mt_missilefix"
   ],
   "builtInWeapons": {
     "WS0007": "loa_fox_g_leftmask",

@@ -21,10 +21,6 @@ import java.util.Set;
 
 //By Nicke535, a simple hullmod that increases energy weapon ranges and increases beam OP costs
 public class LoA_SpatialLensing extends BaseHullMod {
-
-    private final String ERROR = "loa_errormod";
-    public static final float SHIELD_BONUS_TURN = 100f;
-
     private static final float ENERGY_BONUS_RANGE = 100f;
     private static final float ENERGY_BONUS_FLUX_COST = 0.9f;
     private static final float ENERGY_BONUS_DAMAGE = 50f;
@@ -56,8 +52,8 @@ public class LoA_SpatialLensing extends BaseHullMod {
         for(String blocked_hmod : BLOCKED_HULLMODS) {
             HullModSpecAPI blocked = Global.getSettings().getHullModSpec(blocked_hmod);
             if(blocked != null) {
-                MagicIncompatibleHullmods.addIncompatibility(spec.getId(), HullMods.ADVANCEDOPTICS, "Incompatible with " + blocked.getDisplayName());
-                MagicIncompatibleHullmods.addIncompatibility(HullMods.ADVANCEDOPTICS, spec.getId(), "Incompatible with " + spec.getDisplayName());
+                MagicIncompatibleHullmods.addIncompatibility(spec.getId(), blocked.getId(), "Incompatible with " + blocked.getDisplayName());
+                MagicIncompatibleHullmods.addIncompatibility(blocked.getId(), spec.getId(), "Incompatible with " + spec.getDisplayName());
             }
         }
     }

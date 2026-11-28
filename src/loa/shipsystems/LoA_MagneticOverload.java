@@ -3,7 +3,9 @@ package loa.shipsystems;
 
 import java.awt.Color;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.*;
@@ -21,7 +23,16 @@ public class LoA_MagneticOverload extends BaseShipSystemScript {
 
     public static float LIGHTNING_DAMAGE = 100f;
     public static float LIGHTNING_EMP_DAMAGE = 200f;
-    public static float LIGHTNING_RANGE = 500f;
+    //public static float LIGHTNING_RANGE = 500f;
+
+    private static final Map<ShipAPI.HullSize, Float> LIGHTNING_RANGE = new HashMap<>();
+    static {
+        LIGHTNING_RANGE.put(ShipAPI.HullSize.FRIGATE, 500f);
+        LIGHTNING_RANGE.put(ShipAPI.HullSize.DESTROYER, 600f);
+        LIGHTNING_RANGE.put(ShipAPI.HullSize.CRUISER, 700f);
+        LIGHTNING_RANGE.put(ShipAPI.HullSize.CAPITAL_SHIP, 800f);
+    }
+
     public static float ACCELERATION_MULT = 3f;
     public static float LIGHTNING_CHANCE_PER_SECOND_AND_MOUNT = 0.75f;
 
@@ -60,14 +71,14 @@ public class LoA_MagneticOverload extends BaseShipSystemScript {
             Vector2f point = weaponSlotAPI.computePosition(ship);
 
             CombatEntityAPI targetEntity = null;
-            List<ShipAPI> shipsWithinRange = CombatUtils.getShipsWithinRange(point, LIGHTNING_RANGE);
+            List<ShipAPI> shipsWithinRange = CombatUtils.getShipsWithinRange(point, (float) LIGHTNING_RANGE.get(ship.getHullSize()));
             List<CombatEntityAPI> removeList = new ArrayList<CombatEntityAPI>();
                        for (ShipAPI testShip : shipsWithinRange) {
                 if (testShip.getOwner() == ship.getOwner() || testShip.isPhased() || testShip.getCollisionClass().equals(CollisionClass.NONE)) {
                     removeList.add(testShip);
                 }
             }
-            List<MissileAPI> missilesWithinRange = CombatUtils.getMissilesWithinRange(point, LIGHTNING_RANGE);
+            List<MissileAPI> missilesWithinRange = CombatUtils.getMissilesWithinRange(point, (float) LIGHTNING_RANGE.get(ship.getHullSize()));
             for (MissileAPI testMissile : missilesWithinRange) {
                 if (testMissile.getOwner() == ship.getOwner() || testMissile.getCollisionClass().equals(CollisionClass.NONE)) {
                     removeList.add(testMissile);
@@ -92,7 +103,7 @@ public class LoA_MagneticOverload extends BaseShipSystemScript {
 
                 //Checks if we want random propagation or self-discharge as a visual indicator when no enemies are in range
                 if (FAR_PROPAGATION) {
-                    targetEntity = new SimpleEntity(MathUtils.getRandomPointOnCircumference(point, LIGHTNING_RANGE));
+                    targetEntity = new SimpleEntity(MathUtils.getRandomPointOnCircumference(point, (float) LIGHTNING_RANGE.get(ship.getHullSize())));
                 } else {
                     targetEntity = ship;
                 }

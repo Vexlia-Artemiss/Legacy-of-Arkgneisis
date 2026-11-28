@@ -1,5 +1,5 @@
 {
-	"id":"al_empdrone2",
+	"id":"loa_emp_drone2",
 	"type":"EMP",
 	"aiType":"EMP",
 	
@@ -13,9 +13,6 @@
 	"effectColor2":[175,175,255,255],
 	#"effectColor1":[255,150,255,200],
 	#"effectColor2":[255,175,255,255],
-
-
-
 
 	"impactSound":"al_emoverload_zap",
 	"outOfUsesSound":"gun_out_of_ammo",

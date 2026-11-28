@@ -1,13 +1,13 @@
 {
-	"id":"al_offensiveovercharge",
+	"id":"loa_kingsfury",
 	"type":"STAT_MOD",
 	"aiType":"WEAPON_BOOST",
 	
-	"statsScript":"loa.shipsystems.LoA_OffensiveOverchargeStats",
+	"statsScript":"loa.shipsystems.LoA_KingsFuryStats",
 	
 	"weaponGlowColor":[255,50,50,155],
 	"weaponTypes":[BALLISTIC, ENERGY],
 	
-	"useSound":"al_moe_start",
+	"useSound":"system_ammo_feeder",
 	"outOfUsesSound":"gun_out_of_ammo",
 }

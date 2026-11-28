@@ -52,7 +52,7 @@
     4
   ],
   "builtInMods": [
-  "loamt_missilefix"
+  "loa_mt_missilefix"
   ],
   "builtInWeapons": {
     "WS0010": "loa_osmond_leftmask",

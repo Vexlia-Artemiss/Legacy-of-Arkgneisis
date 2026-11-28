@@ -32,8 +32,6 @@ public class LoA_CloseAirSupport extends BaseHullMod {
         if (getSupportBonus(ship.getVariant()) <= 0) {
             ship.getVariant().removeMod(LoA_CloseAirSupport_Manager.HULLMOD_ID);
         }
-
-
     }
 
     //Actually applies the ground support bonus

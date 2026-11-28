@@ -7,20 +7,20 @@ Jack,loa_jack,,Exodus Initiative,,,300,75,200,,25,0,,225,200,150,100,200,30,NONE
 Ace,al_ace,,Exodus Initiative,,,500,100,200,,25,0,,225,200,150,100,200,40,NONE,,0,0,0,,,1,1,,,,,,,,,,,,,,,,,,,,,,0,,,,104
 Baron,loa_baron,,Exodus Initiative,,,650,200,500,,75,0,,150,175,75,40,60,100,OMNI,,180,0.2,1,,,4,4,,,,,,,,,,,,,,,,,,,,,,0,,,,104
 Duke,al_duke,,Exodus Initiative,,,850,150,800,,100,0,,200,200,75,50,70,125,OMNI,,180,0.2,0.8,,,4,4,,,,,,,,,,,,,,,,,,,,,,0,,,,104
-Earl,al_earl,,Exodus Initiative,al_chafflauncher,,600,100,800,,100,0,,175,80,40,40,180,70,FRONT,,90,0.9,1,,,2,2,,,,,,,,,,,,,,,,,,,,,,0,,,,104
+Earl,al_earl,,Exodus Initiative,loa_chafflauncher,,600,100,800,,100,0,,175,80,40,40,180,70,FRONT,,90,0.9,1,,,2,2,,,,,,,,,,,,,,,,,,,,,,0,,,,104
 Monodrone,al_monodrone,,Exodus Initiative,,,150,50,50,,25,0,,275,200,100,150,200,5,NONE,,0,0,0,,,0,0,,,,,,,,,,,,,,,,,,,,,,0,,,,104
 Babyhawk,loa_bidrone,,Exodus Initiative,,,350,100,100,,50,0,,200,200,100,125,150,5,NONE,,0,0,0,,,0,0,,,,,,,,,,,,,,,,,,,,,,0,,,,104
-EMP Disc,al_emdrone,,,al_empdrone,,100,40,100,,100,0,,450,350,350,300,600,5,NONE,,0,0,0,,,0,0,,,,,,,,,,,,,,,,,,,HIDE_IN_CODEX,,,0,,,,104
-EMP Disc,al_emdrone2,,,al_empdrone2,,100,40,100,,100,0,,450,350,350,300,600,5,NONE,,0,0,0,,,0,0,,,,,,,,,,,,,,,,,,,HIDE_IN_CODEX,,,0,,,,104
+EMP Disc,al_emdrone,,,loa_emp_drone,,100,40,100,,100,0,,450,350,350,300,600,5,NONE,,0,0,0,,,0,0,,,,,,,,,,,,,,,,,,,HIDE_IN_CODEX,,,0,,,,104
+EMP Disc,al_emdrone2,,,loa_emp_drone2,,100,40,100,,100,0,,450,350,350,300,600,5,NONE,,0,0,0,,,0,0,,,,,,,,,,,,,,,,,,,HIDE_IN_CODEX,,,0,,,,104
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 #-Frigates-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Fox,loamt_fox,Corvette,Exodus Initiative,al_magneticoverload,4,1000,100,1500,,75,35,,140,130,90,100,100,120,OMNI,,90,0.4,1,,,3,6,40,30,1,30,11,4500,5,10,200,0.25,2,2,,,,,,,,loa_ark2_bp,,0.75,2,2,,217
+Fox,loamt_fox,Corvette,Exodus Initiative,loa_magneticoverload,4,1000,100,1500,,75,35,,140,130,90,100,100,120,OMNI,,90,0.4,1,,,3,6,40,30,1,30,11,4500,5,10,200,0.25,2,2,,,,,,,,loa_ark2_bp,,0.75,2,2,,217
 Fox (SE),loamtg_fox,Corvette,Anarakis Reparations Society,maneuveringjets,4,1000,100,1500,,75,35,,140,130,90,100,100,120,OMNI,,90,0.4,1,,,3,6,40,30,1,30,11,4500,5,10,200,0.25,2,2,,,,,,,,loa_arkg_bp,,0.75,2,2,,217
 Fox (P),loamtp_fox,Corvette,Pirate,loa_redline,4,1000,200,1500,,75,45,,140,175,125,100,100,135,NONE,,0,0,0,,,3,6,40,30,1,30,11,4500,5,20,180,0.25,6,6,,,,,,,,loa_arkp_bp,,0.75,2,2,,217
 Walsh,loamt_walsh,Frigate,Exodus Initiative,loa_moe,7,1500,150,1250,,120,45,,130,125,85,60,80,200,OMNI,,90,0.4,1,,,10,15,75,35,1,35,10,12500,8,10,220,0.25,6,6,,,,,,,,loa_ark2_bp,,0.4,2,2,,204
-Walsh (SE),loamtg_walsh,Frigate,Anarakis Reparations Society,phasecloak,7,1500,150,1250,,120,45,,130,125,85,60,80,200,OMNI,,90,0.4,1,,,10,15,75,35,1,35,10,12500,8,10,220,0.25,6,6,,,,,,,,loa_arkg_bp,,0.4,2,2,,204
-Sherman,loamt_sherman,Frigate,Exodus Initiative,al_magplating,5,2250,600,1500,,100,50,,120,100,80,60,80,300,OMNI,,90,0.4,1,,,15,20,50,35,1,35,10,17500,8,10,240,0.25,4,4,,,,,,,,loa_ark1_bp,,0.4,2,2,,204
-Reid,loamt_reid,Heavy Frigate,Exodus Initiative,al_magneticoverload,8,2500,250,2000,,200,60,,120,90,50,40,55,300,OMNI,,90,0.4,1,,,25,35,50,70,2,35,10,27500,5,10,240,0.25,7,7,,,,,,,,loa_ark3_bp,0.25,0.5,2,3,,300
+Walsh (SE),loamtg_walsh,Frigate,Anarakis Reparations Society,ammofeed,7,1500,150,1250,,120,45,,130,125,85,60,80,200,OMNI,,90,0.4,1,,,10,15,75,35,1,35,10,12500,8,10,220,0.25,6,6,,,,,,,,loa_arkg_bp,,0.4,2,2,,204
+Sherman,loamt_sherman,Frigate,Exodus Initiative,loa_magplating,5,2250,600,1500,,100,50,,120,100,80,60,80,300,OMNI,,90,0.4,1,,,15,20,50,35,1,35,10,17500,8,10,240,0.25,4,4,,,,,,,,loa_ark1_bp,,0.4,2,2,,204
+Reid,loamt_reid,Heavy Frigate,Exodus Initiative,loa_magneticoverload,8,2500,250,2000,,200,60,,120,90,50,40,55,300,OMNI,,90,0.4,1,,,25,35,50,70,2,35,10,27500,5,10,240,0.25,7,7,,,,,,,,loa_ark3_bp,0.25,0.5,2,3,,300
 Edith,loamt_edith,AWACS Frigate,Exodus Initiative,loa_awacs,11,2000,200,1500,,100,25,,120,100,80,60,80,200,OMNI,,90,0.4,1,,,20,25,30,35,1,35,10,35000,8,10,300,0.25,10,5,,,,,,,,"loa_ark3_bp, no_autofit",,0.4,2,2,,204
 Ike,loa_ike,Assault Shuttle,Anarakis Reparations Society,maneuveringjets,4,2000,100,1250,,75,40,,120,125,85,40,50,250,OMNI,,90,0.4,1,,,5,55,50,35,1,35,10,20000,8,10,220,0.25,3,3,,,,,,,,loa_ark1_bp,,0.4,2,2,,204
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -31,7 +31,7 @@ Taylor,loamt_thatcher,Light Destroyer,Exodus Initiative,loa_moe,9,3500,300,4000,
 Taylor (SE),loamtg_thatcher,Light Destroyer,Anarakis Reparations Society,maneuveringjets,9,3500,300,4000,,150,85,,90,60,40,35,45,350,OMNI,,90,0.4,1,,,30,35,90,70,2,35,10,36000,5,12,360,0.25,8,8,,,,,,,,loa_arkg_bp,,0.4,2,3,,303
 Taylor (P),loamtp_thatcher,Escort Carrier,Pirate,fastmissileracks,9,3500,300,4000,,150,90,,90,60,40,35,45,350,OMNI,,90,0.4,1,,,30,35,25,70,2,35,10,36000,5,12,360,0.25,8,8,,,,,,,,loa_arkp_bp,,0.4,2,3,,303
 Norwood,loamt_norwood,Combat Tanker,Exodus Initiative,loa_hotracks,9,4000,350,3000,,100,60,,80,50,25,25,30,400,OMNI,,90,0.4,1,,,40,45,50,300,2,150,9,36000,5,12,360,0.25,9,9,,,,,,,,loa_ark1_bp,,0.4,2,3,,303
-Victoria,loamt_victoria,Destroyer,Exodus Initiative,al_tacticalscan,11,5000,400,4000,,250,105,,90,60,30,30,40,400,OMNI,,90,0.4,1,,,35,40,100,70,2,35,9,42500,5,12,360,0.25,10,10,,,,,,,,loa_ark1_bp,,0.5,2,3,,300
+Victoria,loamt_victoria,Destroyer,Exodus Initiative,loa_tacticalscan,11,5000,400,4000,,250,105,,90,60,30,30,40,400,OMNI,,90,0.4,1,,,35,40,100,70,2,35,9,42500,5,12,360,0.25,10,10,,,,,,,,loa_ark1_bp,,0.5,2,3,,300
 Osmond,loamt_osmond,Heavy Destroyer,Exodus Initiative,loa_osmondsweb,12,5500,500,5000,,300,120,,85,50,25,25,30,600,OMNI,,90,0.4,1,,,50,60,120,70,2,35,9,60000,5,15,360,0.25,13,13,,,,,,,,loa_osmond_bp,0.5,0.5,2,3,,300
 Caswell,loamt_caswell,Light Carrier,Exodus Initiative,loa_flakmine,11,4500,400,3000,,150,95,2,75,40,20,20,30,450,OMNI,,90,0.4,1,,,80,130,85,70,2,35,9,51000,5,15,360,0.25,12,12,,,,,,,"CARRIER, COMBAT",loa_ark2_bp,,0.5,2,3,,318
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -40,10 +40,10 @@ Hawke,loamt_hawke,Drone Carrier,Exodus Initiative,reservewing,12,6000,700,6000,,
 Hawke (SE),loamtg_hawke,Light Cruiser,Anarakis Reparations Society,targetingfeed,12,6000,700,6000,,300,110,1,75,50,30,30,30,1000,OMNI,,90,0.4,1,,,80,100,120,80,2.5,32,9,82500,4,12,480,0.25,15,15,,,,,,,,loa_arkg_bp,,0.5,2,3,,400
 Hawke (P),loamtp_hawke,Light Cruiser,Pirate,maneuveringjets,12,6000,700,7500,,400,145,,85,50,30,30,30,1000,OMNI,,90,0.4,1,,,80,100,100,80,2.5,32,9,82500,4,12,480,0.25,15,15,,,,,,,,loa_arkp_bp,,0.5,2,3,,400
 Jameson,loamt_jameson,Freighter,Exodus Initiative,targetingfeed,11,7000,500,3000,,150,65,2,50,30,15,5,7,1200,OMNI,,90,0.4,1,,,150,200,600,100,3,33,8,50000,3,12,400,0.25,12,12,,,,,,,CARRIER,loa_ark1_bp,,0.5,2,3,,407
-Lyons,loamt_lyons,Cruiser,Exodus Initiative,al_magplating,15,9000,1200,7000,,300,145,2,50,30,20,10,10,1200,OMNI,,90,0.4,1,,,150,200,100,100,3,33,8,130000,3,12,450,0.25,22,22,,,,,,,,loa_ark1_bp,,0.5,2,3,,407
-CA(L) - 01 - (PS),loamt_lyons_ps,Light Cruiser,Exodus Initiative,al_magplating,11,8000,1000,8000,,500,125,,80,50,30,20,20,1100,OMNI,,90,0.4,1,,,90,120,100,90,3,30,8,75000,3,12,450,0.25,13,13,,,,,,,,loa_colonialcorpobp_1,,0.5,2,3,,407
+Lyons,loamt_lyons,Cruiser,Exodus Initiative,loa_magplating,15,9000,1200,7000,,300,145,2,50,30,20,10,10,1200,OMNI,,90,0.4,1,,,150,200,100,100,3,33,8,130000,3,12,450,0.25,22,22,,,,,,,,loa_ark1_bp,,0.5,2,3,,407
+CA(L) - 01 - (PS),loamt_lyons_ps,Light Cruiser,Exodus Initiative,loa_magplating,11,8000,1000,8000,,500,125,,80,50,30,20,20,1100,OMNI,,90,0.4,1,,,90,120,100,90,3,30,8,75000,3,12,450,0.25,13,13,,,,,,,,loa_colonialcorpobp_1,,0.5,2,3,,407
 King,loamt_king,Cruiser,Exodus Initiative,loa_moe,14,8000,800,9000,,400,145,,65,45,25,20,20,1000,OMNI,,90,0.4,1,,,90,110,150,100,3,33,8,115000,4,12,450,0.25,20,20,,,,,,,,loa_ark2_bp,,0.5,2,3,,400
-Macnamara,loamt_macnamara,Heavy Cruiser,Exodus Initiative,al_magneticoverloadc,17,10000,900,10000,,550,160,,60,40,20,15,20,1800,OMNI,,90,0.4,1,,,125,150,150,175,5,35,8,150000,3,12,480,0.25,25,25,,,,,,,,loa_ark3_bp,0.25,0.4,2,3,,404
+Macnamara,loamt_macnamara,Heavy Cruiser,Exodus Initiative,loa_magneticoverload,17,10000,900,10000,,550,160,,60,40,20,15,20,1800,OMNI,,90,0.4,1,,,125,150,150,175,5,35,8,150000,3,12,480,0.25,25,25,,,,,,,,loa_ark3_bp,0.25,0.4,2,3,,404
 #pirate bounty Lyons,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Big Mac,loamtp_macnamara_boss,Mod-Cruiser,Pirate,loa_bigmac_system,17,12000,1000,15000,,750,170,,70,60,30,30,25,1850,OMNI,,90,0.3,1,,,100,110,150,200,6,33,9,350000,3,18,480,0.25,35,35,,,,,,,HIDE_IN_CODEX,"no_autofit, no_drop, no_bp_drop",0.25,0.4,2,3,,404
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -77,11 +77,11 @@ Regolith,loa_asteroiddrone,Drone,Anarakis Reparations Society,,,2500,1000,5000,,
 #-Frigates-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Oogik,loalt_oogik,Patrol Ship,Colonial Initiative,loa_warspeed,5,1750,300,2000,,150,40,,120,110,90,60,90,200,OMNI,,90,0.4,1,,,15,25,30,25,1,25,10,9000,8,10,240,0.25,4,4,,,,,,,,loa_colonialbp_1,,0.4,2,2,,204
 ???,loalt_oogik_r,Frigate,Colonial Initiative,loa_warspeed,5,1750,300,2000,,150,40,,120,110,90,60,90,200,OMNI,,90,0.4,1,,,15,25,30,25,1,25,10,20000,8,10,240,0.25,4,4,,,,,,,HIDE_IN_CODEX,,,0.4,2,2,,204
-Taath,loalt_taath,Heavy Patrol Ship,Colonial Initiative,al_chafflauncher,8,2250,500,4500,,350,50,,100,90,70,50,80,250,OMNI,,120,0.4,1.2,,,20,40,40,20,1,20,9,11000,8,10,300,0.25,5,5,,,,,,,,loa_colonialbp_1,,0.4,2,2,,204
-????,loalt_taath_r,Heavy Frigate,Colonial Initiative,al_chafflauncher,8,2250,500,4500,,350,50,,100,90,70,50,80,250,OMNI,,120,0.4,1.2,,,20,40,40,20,1,20,9,11000,8,10,300,0.25,5,5,,,,,,,HIDE_IN_CODEX,,,0.4,2,2,,204
+Taath,loalt_taath,Heavy Patrol Ship,Colonial Initiative,loa_chafflauncher,8,2250,500,4500,,350,50,,100,90,70,50,80,250,OMNI,,120,0.4,1.2,,,20,40,40,20,1,20,9,11000,8,10,300,0.25,5,5,,,,,,,,loa_colonialbp_1,,0.4,2,2,,204
+????,loalt_taath_r,Heavy Frigate,Colonial Initiative,loa_chafflauncher,8,2250,500,4500,,350,50,,100,90,70,50,80,250,OMNI,,120,0.4,1.2,,,20,40,40,20,1,20,9,11000,8,10,300,0.25,5,5,,,,,,,HIDE_IN_CODEX,,,0.4,2,2,,204
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 #-Destroyers-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Taht,loalt_taht,Light Destroyer,Colonial Initiative,al_magplating,9,3000,750,5000,,350,70,,100,80,60,50,70,350,FRONT,,270,0.4,1.2,,,35,60,90,90,3,30,9,25000,5,12,300,0.25,9,9,,,,,,,,loa_colonialbp_1,,0.4,2,3,,303
+Taht,loalt_taht,Light Destroyer,Colonial Initiative,loa_magplating,9,3000,750,5000,,350,70,,100,80,60,50,70,350,FRONT,,270,0.4,1.2,,,35,60,90,90,3,30,9,25000,5,12,300,0.25,9,9,,,,,,,,loa_colonialbp_1,,0.4,2,3,,303
 Nicke,loalt_nicke,Destroyer,Colonial Initiative,loa_ammo_swap,10,5000,750,7500,,450,85,,75,40,20,30,20,475,FRONT,,150,0.4,1.2,,,50,80,90,90,3,30,9,38000,5,12,420,0.25,10,10,,,,,,,,loa_colonialbp_1,,0.4,2,3,,303
 ?????,loalt_nicke_r,Destroyer,Colonial Initiative,loa_ammo_swap,10,5000,750,7500,,450,85,,75,40,20,30,20,475,FRONT,,150,0.4,1.2,,,50,80,90,90,3,30,9,65000,5,12,420,0.25,10,10,,,,,,,HIDE_IN_CODEX,,,0.4,2,3,,303
 Mudhak,loalt_mudhak,Destroyer,Colonial Initiative,loa_modeswitch,15,4000,600,11000,,650,120,,75,35,20,45,40,475,OMNI,,180,0.4,1,,,25,25,50,90,3,30,9,125000,5,12,420,0.25,15,15,,,,,,,,loa_colonialbp_1,,0.4,2,3,,303
@@ -95,10 +95,10 @@ Eylamn,loalt_eylamn,Cruiser,Colonial Initiative,loa_warspeed3,14,8000,1200,10000
 Daiqa,loalt_daiqa,Carrier,Colonial Initiative,loa_hotracks,14,6000,1000,5000,,300,110,2,50,30,20,25,30,900,OMNI,,180,0.4,1,,,150,250,100,125,5,25,8,120000,3,12,420,0.25,20,20,,,,,,,"CARRIER, COMBAT",loa_colonialbp_1,,0.5,2,3,,407
 Buquina,loalt_buquina,Cruiser,Colonial Initiative,loa_shield_disruptor,15,8000,1500,8000,,500,110,,40,20,15,7,10,1900,FRONT,,120,0.4,1,,,100,150,100,150,5,30,8,120000,4,12,480,0.25,25,25,,,,,,,,loa_colonialbp_1,,0.5,2,3,,400
 Alniyin,loalt_alniyin,War Cruiser,Colonial Initiative,loa_fleet_interface,20,12500,1500,17500,,900,175,,100,50,40,15,20,1900,FRONT,,150,0.4,1,,,200,300,150,225,8,28,9,250000,4,15,600,0.25,40,40,,,,,,,,loa_colonialbp_1,,0.5,2,3,,400
-Rassol,loalt_rassol,Armored Freighter,Colonial Initiative,al_magplating,12,10000,1250,5000,,250,75,,35,20,15,20,25,1500,OMNI,,120,0.4,1,,,45,80,900,125,5,25,8,80000,4,12,480,0.25,8,8,,,,,,,,loa_colonialbp_1,,0.5,2,3,,400
+Rassol,loalt_rassol,Armored Freighter,Colonial Initiative,loa_magplating,12,10000,1250,5000,,250,75,,35,20,15,20,25,1500,OMNI,,120,0.4,1,,,45,80,900,125,5,25,8,80000,4,12,480,0.25,8,8,,,,,,,,loa_colonialbp_1,,0.5,2,3,,400
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 #-Capitals-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Commerce - 31,loaltc_commerce31,Superfreighter,Colonial Initiative,al_chafflauncher,7,10000,500,4000,,200,70,,25,5,2,3,2,3000,NONE,,,,,,,50,100,2500,400,6,67,6,75000,2,20,720,0.25,13,13,,,,,,,"CIVILIAN, FREIGHTER",loa_colonialbp_1,,0.7,2,4,,502
+Commerce - 31,loaltc_commerce31,Superfreighter,Colonial Initiative,loa_chafflauncher,7,10000,500,4000,,200,70,,25,5,2,3,2,3000,NONE,,,,,,,50,100,2500,400,6,67,6,75000,2,20,720,0.25,13,13,,,,,,,"CIVILIAN, FREIGHTER",loa_colonialbp_1,,0.7,2,4,,502
 Alanqil,loalt_alanqil,Carrier,Colonial Initiative,loa_fighter_loadout_swapper,26,15000,1500,15000,,600,220,5,30,15,10,7,10,2250,OMNI,,180,0.4,1,,,700,1500,250,400,15,26,7,300000,3,15,600,0.25,40,40,,,,,,,CARRIER,loa_colonialbp_1,,0.5,2,3,,400
 Thlos,loalt_thlos,Battleship,Colonial Initiative,loa_load_subspace_slug,28,20000,1750,20000,,1200,330,,30,15,10,5,5,2750,FRONT,,180,0.4,1.2,,,500,1000,300,300,15,20,7,275000,3,15,720,0.25,40,40,,,,,,,,loa_colonialbp_1,,0.5,2,3,,400
 Sacchar,loalt_sacchar,Battlecarrier,Colonial Initiative,loa_fortressarmor,30,25000,2000,22500,,800,290,4,25,10,5,5,5,2750,FRONT,,270,0.4,1.2,,,750,2000,300,300,15,20,6,450000,3,20,720,0.25,60,60,,,,,,,,loa_colonialbp_1,,0.5,2,3,,400
@@ -109,7 +109,7 @@ Sacchar,loalt_sacchar,Battlecarrier,Colonial Initiative,loa_fortressarmor,30,250
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 #Cruisers,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Patron,loaltp_patriarch,Monarch,Colonial Pirate,highenergyfocus,14,9000,200,6000,,300,125,,80,40,40,35,40,1000,OMNI,,180,0.5,0.8,,,75,100,25,75,5,15,9,100000,4,12,420,0.25,20,20,,,,,,,,loa_colonialpiratebp_1,,0.5,2,3,,400
-Matron,loaltp_matron,Monarch,Colonial Pirate,al_chafflauncher,16,10000,250,2000,,150,90,4,45,20,10,7,15,1200,FRONT,,360,0.5,0.6,,,125,300,25,75,5,15,9,125000,4,15,420,0.25,20,20,,,,,,,CARRIER,loa_colonialpiratebp_1,,0.5,2,3,,400
+Matron,loaltp_matron,Monarch,Colonial Pirate,loa_chafflauncher,16,10000,250,2000,,150,90,4,45,20,10,7,15,1200,FRONT,,360,0.5,0.6,,,125,300,25,75,5,15,9,125000,4,15,420,0.25,20,20,,,,,,,CARRIER,loa_colonialpiratebp_1,,0.5,2,3,,400
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 #|------------|,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

@@ -1,4 +1,4 @@
-package loa.campaign.missions.lancer;
+package loa.campaign.missions.the_mysterious_lancer;
 
 import com.fs.starfarer.api.EveryFrameScript;
 import com.fs.starfarer.api.Global;

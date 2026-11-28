@@ -17,7 +17,8 @@ import com.fs.starfarer.api.impl.campaign.intel.bar.events.BarEventManager;
 import com.fs.starfarer.api.impl.campaign.procgen.Constellation;
 import com.fs.starfarer.api.impl.campaign.procgen.StarAge;
 import com.fs.starfarer.api.impl.campaign.shared.SharedData;
-import loa.campaign.missions.lancer.LoA_ChampBlueprint_Script;
+import loa.campaign.LoA_MarketReveal_Handler;
+import loa.campaign.missions.the_mysterious_lancer.LoA_ChampBlueprint_Script;
 import loa.ids.LoA_Ids;
 import loa.ids.LoA_Ids.LoA_Entities;
 import loa.ids.LoA_People;
@@ -188,14 +189,17 @@ public class LoA_ModPlugin extends BaseModPlugin {
         //Also, add a transient script to handle our Close Air Support fighters
         sector.addTransientScript(new LoA_CloseAirSupport_Manager());
 
-        // For Xeno Work Environment hullmod
-        sector.addTransientScript(new LoA_ColonialXenoFleet());
-        sector.addTransientListener(new LoA_ColonialXenoDerelict());
+        //Change the value to false for Constellation testing
+        if(!hide_anakaraad) {
+            // For Xeno Work Environment hullmod
+            sector.addTransientScript(new LoA_ColonialXenoFleet());
+            sector.addTransientListener(new LoA_ColonialXenoDerelict());
 
-        sector.registerPlugin(new LoA_CampaignPlugin());
+            sector.registerPlugin(new LoA_CampaignPlugin());
 
-        Map events = LoA_ColonialDevelopmentTracker.loadColonialDevelopmentEvents();
-        sector.getMemoryWithoutUpdate().set(LoA_ColonialDevelopmentTracker.EVENTS_KEY, events);
+            Map events = LoA_ColonialDevelopmentTracker.loadColonialDevelopmentEvents();
+            sector.getMemoryWithoutUpdate().set(LoA_ColonialDevelopmentTracker.EVENTS_KEY, events);
+        }
     }
 
     protected void addBarEvents() {
