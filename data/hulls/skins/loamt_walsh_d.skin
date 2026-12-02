@@ -1,6 +1,6 @@
 {
-	"baseHullId":"loamt_walsh",
-	"skinHullId":"loamt_walsh_d",
+	"baseHullId":"loa_mt_walsh",
+	"skinHullId":"loa_mt_walsh_d",
 	"hullName":"Walsh (D)",
 	#"descriptionId":"",  # optional
 	"restoreToBaseHull":true,

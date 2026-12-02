@@ -37,10 +37,10 @@
 	[["loa_arkmidw_package", ""]],
 	],
  
-    "startShipsSolo":[["loamt_reid_basic"]],
-    "startShipsCombatSmall":[["loamt_victoria_support", "loamt_fox_basic", "loamt_fox_basic"]],
-    "startShipsCarrierSmall":[["loamt_caswell_basic", "loamt_sherman_support", "loamt_walsh_basic"]],
-    "startShipsCombatLarge":[["loamt_king_assault", "loamt_walsh_elite", "loamt_fox_support", "loamt_fox_support"]],
+    "startShipsSolo":[["loa_mt_reid_basic"]],
+    "startShipsCombatSmall":[["loa_mt_victoria_support", "loa_mt_fox_basic", "loa_mt_fox_basic"]],
+    "startShipsCarrierSmall":[["loa_mt_caswell_basic", "loa_mt_sherman_support", "loa_mt_walsh_basic"]],
+    "startShipsCombatLarge":[["loa_mt_king_assault", "loa_mt_walsh_elite", "loa_mt_fox_support", "loa_mt_fox_support"]],
 	
 	"defenceStations":[
         {"ids":["orbitalstation", "battlestation", "starfortress"]},

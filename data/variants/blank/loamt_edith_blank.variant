@@ -2,11 +2,11 @@
   "displayName": "Edith",
   "fluxCapacitors": 0,
   "fluxVents": 0,
-  "hullId": "loamt_edith",
+  "hullId": "loa_mt_edith",
   "hullMods": [],
   "permaMods": [],
   "quality": 0,
-  "variantId": "loamt_edith_blank",
+  "variantId": "loa_mt_edith_blank",
   "weaponGroups": [
     {
       "autofire": false,

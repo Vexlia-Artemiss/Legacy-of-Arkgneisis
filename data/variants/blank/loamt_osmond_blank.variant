@@ -2,11 +2,11 @@
   "displayName": "Osmond",
   "fluxCapacitors": 0,
   "fluxVents": 0,
-  "hullId": "loamt_osmond",
+  "hullId": "loa_mt_osmond",
   "hullMods": [],
   "permaMods": [],
   "quality": 0,
-  "variantId": "loamt_osmond_blank",
+  "variantId": "loa_mt_osmond_blank",
   "weaponGroups": [
     {
       "autofire": false,

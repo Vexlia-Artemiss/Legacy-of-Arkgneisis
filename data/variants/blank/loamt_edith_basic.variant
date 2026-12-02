@@ -2,12 +2,12 @@
     "displayName": "Basic",
     "fluxCapacitors": 0,
     "fluxVents": 8,
-    "hullId": "loamt_edith",
+    "hullId": "loa_mt_edith",
 	"goalVariant": true,
 	"quality": 0.5,
     "hullMods": ["nav_relay"],
     "permaMods": [],
-    "variantId": "loamt_edith_basic",
+    "variantId": "loa_mt_edith_basic",
     "weaponGroups": [
         {
             "autofire": false,

@@ -2,11 +2,11 @@
   "displayName": "Blank",
   "fluxCapacitors": 0,
   "fluxVents": 0,
-  "hullId": "loamt_norwood",
+  "hullId": "loa_mt_norwood",
   "hullMods": [],
   "permaMods": [],
   "quality": 0,
-  "variantId": "loamt_norwood_blank",
+  "variantId": "loa_mt_norwood_blank",
   "weaponGroups": [
     {
       "autofire": false,

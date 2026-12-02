@@ -2,11 +2,11 @@
   "displayName": "Derelict",
   "fluxCapacitors": 0,
   "fluxVents": 0,
-  "hullId": "loamt_alastair_d",
+  "hullId": "loa_mt_alastair_d",
   "hullMods": [],
   "permaMods": [],
   "quality": 0,
-  "variantId": "loamt_alastair_d_blank",
+  "variantId": "loa_mt_alastair_d_blank",
   "weaponGroups": [
     {
       "autofire": false,

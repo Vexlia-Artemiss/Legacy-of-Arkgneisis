@@ -132,7 +132,7 @@ public class LoA_Adjust_Markets_Script implements EveryFrameScript {
                 CargoAPI cargo = market.getSubmarket(Submarkets.GENERIC_MILITARY).getCargo();
                 List<FleetMemberAPI> toRemove = new ArrayList<>();
                 for (FleetMemberAPI ship : cargo.getMothballedShips().getMembersListCopy()) {
-                    if (ship.getHullId().contains("loamt_alastair") && Math.random() < ALASTAIR_REMOVAL_PERCENT) {
+                    if (ship.getHullId().contains("loa_mt_alastair") && Math.random() < ALASTAIR_REMOVAL_PERCENT) {
                         toRemove.add(ship);
                     }
                 }

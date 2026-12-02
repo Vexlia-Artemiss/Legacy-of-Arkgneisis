@@ -2,10 +2,10 @@
   "displayName": "Macnamara",
   "fluxCapacitors": 0,
   "fluxVents": 0,
-  "hullId": "loamt_macnamara",
+  "hullId": "loa_mt_macnamara",
   "hullMods": [],
   "quality": 0,
-  "variantId": "loamt_macnamara_blank",
+  "variantId": "loa_mt_macnamara_blank",
   "weaponGroups": [
     {
       "autofire": false,

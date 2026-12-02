@@ -179,7 +179,7 @@ public class LoA_GenerateChampion_Script {
 
         //Then, we spawn the champion itself, with defenders
         DefenderDataOverride defenders = new DefenderDataOverride(Factions.DERELICT, 1f,championDefenderStrengthMin,championDefenderStrengthMax);
-        LoA_GenUtils.addDerelict(system, system.getCenter(), "loaht_champion1_d_wreck", ShipRecoverySpecial.ShipCondition.BATTERED, orbitRadius, orbitTime,
+        LoA_GenUtils.addDerelict(system, system.getCenter(), "loa_ht_lancer_d_wreck", ShipRecoverySpecial.ShipCondition.BATTERED, orbitRadius, orbitTime,
                 championAngle, true, defenders);
 
         //And lastly, we add all the non-salvageable derelicts

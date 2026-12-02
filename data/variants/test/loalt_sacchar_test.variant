@@ -63,9 +63,9 @@
         }
     ],
     "wings": [
-        "duke_wing",
-        "duke_wing",
-        "jack_wing",
-        "jack_wing"
+        "loa_mt_duke_wing",
+        "loa_mt_duke_wing",
+        "loa_mt_jack_wing",
+        "loa_mt_jack_wing"
     ]
 }

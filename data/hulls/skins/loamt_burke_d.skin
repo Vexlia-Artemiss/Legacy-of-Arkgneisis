@@ -1,6 +1,6 @@
 {
-	"baseHullId":"loamt_burke",
-	"skinHullId":"loamt_burke_d",
+	"baseHullId":"loa_mt_burke",
+	"skinHullId":"loa_mt_burke_d",
 	"hullName":"Burke (D)",
 	#"descriptionId":"",  # optional
 	"restoreToBaseHull":true,

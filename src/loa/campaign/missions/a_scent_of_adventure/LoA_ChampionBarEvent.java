@@ -170,8 +170,8 @@ public class LoA_ChampionBarEvent extends BaseBarEventWithPerson {
         TextPanelAPI text = dialog.getTextPanel();
         text.addPara(pickDescription());
 
-        Color c = Misc.getBasePlayerColor();
-        //Color c = Misc.getHighlightColor();
+        //Color c = Misc.getBasePlayerColor();
+        Color c = Misc.getHighlightColor();
 
         dialog.getOptionPanel().addOption(pickPrompt(), this,
                 c, null);
@@ -422,7 +422,7 @@ public class LoA_ChampionBarEvent extends BaseBarEventWithPerson {
 
         //Then, we spawn the champion itself, with defenders
         DefenderDataOverride defenders = new DefenderDataOverride(Factions.DERELICT, 1f,championDefenderStrengthMin,championDefenderStrengthMax);
-        SectorEntityToken champion = addDerelict(system, system.getCenter(), "loaht_champion1_d_wreck", ShipRecoverySpecial.ShipCondition.BATTERED, orbitRadius, orbitTime,
+        SectorEntityToken champion = addDerelict(system, system.getCenter(), "loa_ht_lancer_d_wreck", ShipRecoverySpecial.ShipCondition.BATTERED, orbitRadius, orbitTime,
                 championAngle, true, defenders);
 
         // Raccoon modification: give the Champion a key so we can track it down later

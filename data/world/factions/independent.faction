@@ -8,7 +8,7 @@
 	},
 	"knownFighters":{
 		"fighters":[
-			"monodrone_wing",
+			"loa_mt_monodrone_wing",
 		],
 	},
 	# multiplier for how often hulls show up in the faction's fleets

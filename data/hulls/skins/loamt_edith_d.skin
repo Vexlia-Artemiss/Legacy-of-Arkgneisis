@@ -1,6 +1,6 @@
 {
-	"baseHullId":"loamt_edith",
-	"skinHullId":"loamt_edith_d",
+	"baseHullId":"loa_mt_edith",
+	"skinHullId":"loa_mt_edith_d",
 	"hullName":"Edith (D)",
 	#"descriptionId":"",  # optional
 	"restoreToBaseHull":true,

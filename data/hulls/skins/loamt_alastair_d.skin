@@ -1,6 +1,6 @@
 {
-	"baseHullId":"loamt_alastair",
-	"skinHullId":"loamt_alastair_d",
+	"baseHullId":"loa_mt_alastair",
+	"skinHullId":"loa_mt_alastair_d",
 	"hullName":"Alastair (D)",
 	#"descriptionId":"",  # optional
 	"restoreToBaseHull":true,

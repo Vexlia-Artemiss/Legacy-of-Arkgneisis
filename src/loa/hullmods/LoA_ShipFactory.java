@@ -24,13 +24,13 @@ public class LoA_ShipFactory extends BaseHullMod {
     //All the possible groups of ships to spawn with the hullmod. Also contains weights, so they can be of varying rarity
     private static final WeightedRandomPicker<List<String>> SPAWN_POSSIBILITIES = new WeightedRandomPicker<>();
     static {
-        SPAWN_POSSIBILITIES.add(Arrays.asList("loamt_fox", "loamt_reid", "loamt_fox"), 10f);
-        SPAWN_POSSIBILITIES.add(Arrays.asList("loamt_sherman", "loamt_walsh"), 10f);
-        SPAWN_POSSIBILITIES.add(Arrays.asList("loamt_thatcher", "loamt_fox"), 10f);
-        SPAWN_POSSIBILITIES.add(Arrays.asList("loamt_edith"), 10f);
-        SPAWN_POSSIBILITIES.add(Arrays.asList("loamt_victoria"), 10f);
-        SPAWN_POSSIBILITIES.add(Arrays.asList("loamt_caswell"), 10f);
-        SPAWN_POSSIBILITIES.add(Arrays.asList("loamt_osmond"), 10f);
+        SPAWN_POSSIBILITIES.add(Arrays.asList("loa_mt_fox", "loa_mt_reid", "loa_mt_fox"), 10f);
+        SPAWN_POSSIBILITIES.add(Arrays.asList("loa_mt_sherman", "loa_mt_walsh"), 10f);
+        SPAWN_POSSIBILITIES.add(Arrays.asList("loa_mt_thatcher", "loa_mt_fox"), 10f);
+        SPAWN_POSSIBILITIES.add(Arrays.asList("loa_mt_edith"), 10f);
+        SPAWN_POSSIBILITIES.add(Arrays.asList("loa_mt_victoria"), 10f);
+        SPAWN_POSSIBILITIES.add(Arrays.asList("loa_mt_caswell"), 10f);
+        SPAWN_POSSIBILITIES.add(Arrays.asList("loa_mt_osmond"), 10f);
 
     }
 

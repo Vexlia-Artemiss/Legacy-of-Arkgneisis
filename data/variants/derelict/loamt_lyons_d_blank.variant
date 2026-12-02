@@ -2,11 +2,11 @@
   "displayName": "Derelict",
   "fluxCapacitors": 0,
   "fluxVents": 0,
-  "hullId": "loamt_lyons_d",
+  "hullId": "loa_mt_lyons_d",
   "hullMods": [],
   "permaMods": [],
   "quality": 0.5,
-  "variantId": "loamt_lyons_d_blank",
+  "variantId": "loa_mt_lyons_d_blank",
   "weaponGroups": [
     {
       "autofire": false,

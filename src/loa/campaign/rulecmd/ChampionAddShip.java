@@ -17,6 +17,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Random;
 
+//todo Better to reformat to be universal -_-
 public class ChampionAddShip extends BaseCommandPlugin
 {
     protected SectorEntityToken entity;
@@ -31,7 +32,7 @@ public class ChampionAddShip extends BaseCommandPlugin
         entity = dialog.getInteractionTarget();
 
 
-        FleetMemberAPI member = Global.getFactory().createFleetMember(FleetMemberType.SHIP, "loaht_champion1_d_wreck");
+        FleetMemberAPI member = Global.getFactory().createFleetMember(FleetMemberType.SHIP, "loa_ht_lancer_d_wreck");
         playerFleet.getFleetData().addFleetMember(member);
         //DModManager.addDMods(member, true, 7, random);
         AddRemoveCommodity.addFleetMemberGainText(member, dialog.getTextPanel());

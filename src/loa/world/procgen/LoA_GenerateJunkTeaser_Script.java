@@ -34,15 +34,15 @@ public class LoA_GenerateJunkTeaser_Script {
         SHIP_SPAWNS.add(new Pair<>("loalt_taath_d_blank", 2));
         SHIP_SPAWNS.add(new Pair<>("loalt_nicke_d_blank", 1));
         SHIP_SPAWNS.add(new Pair<>("loalt_eylamn_d_blank", 1));
-        SHIP_SPAWNS.add(new Pair<>("loamt_walsh_d_blank", 3));
-        SHIP_SPAWNS.add(new Pair<>("loamt_sherman_d_blank", 2));
-        SHIP_SPAWNS.add(new Pair<>("loamt_edith_d_blank", 1));
-        SHIP_SPAWNS.add(new Pair<>("loamt_thatcher_d_blank", 2));
-        SHIP_SPAWNS.add(new Pair<>("loamt_victoria_d_blank", 1));
-        SHIP_SPAWNS.add(new Pair<>("loamt_burke_d_blank", 2));
-        SHIP_SPAWNS.add(new Pair<>("loamt_lyons_d_blank", 1));
-        SHIP_SPAWNS.add(new Pair<>("loamt_king_d_blank", 1));
-        SHIP_SPAWNS.add(new Pair<>("loamt_alastair_d_blank", 1));
+        SHIP_SPAWNS.add(new Pair<>("loa_mt_walsh_d_blank", 3));
+        SHIP_SPAWNS.add(new Pair<>("loa_mt_sherman_d_blank", 2));
+        SHIP_SPAWNS.add(new Pair<>("loa_mt_edith_d_blank", 1));
+        SHIP_SPAWNS.add(new Pair<>("loa_mt_thatcher_d_blank", 2));
+        SHIP_SPAWNS.add(new Pair<>("loa_mt_victoria_d_blank", 1));
+        SHIP_SPAWNS.add(new Pair<>("loa_mt_burke_d_blank", 2));
+        SHIP_SPAWNS.add(new Pair<>("loa_mt_lyons_d_blank", 1));
+        SHIP_SPAWNS.add(new Pair<>("loa_mt_king_d_blank", 1));
+        SHIP_SPAWNS.add(new Pair<>("loa_mt_alastair_d_blank", 1));
     }
 
     //Systems that can never get a teaser ship spawned in them

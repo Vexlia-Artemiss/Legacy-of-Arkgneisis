@@ -32,7 +32,7 @@
   ],
   "modules": [],
   "wings": [
-    "duke_wing",
-    "duke_wing"
+    "loa_mt_duke_wing",
+    "loa_mt_duke_wing"
   ]
 }

@@ -28,7 +28,7 @@ public class ChampionShowWreck extends BaseCommandPlugin
         if (localMemory == null) return false;
         CampaignFleetAPI recoverable = Global.getFactory().createEmptyFleet(Factions.NEUTRAL, FleetTypes.PATROL_SMALL, true);
 
-        FleetMemberAPI member = Global.getFactory().createFleetMember(FleetMemberType.SHIP, "loaht_champion1_d_wreck");
+        FleetMemberAPI member = Global.getFactory().createFleetMember(FleetMemberType.SHIP, "loa_ht_lancer_d_wreck");
         recoverable.getFleetData().addFleetMember(member);
         for (int i = 0; i < 12; i++) {
             member.getStatus().applyDamage(1000000f);

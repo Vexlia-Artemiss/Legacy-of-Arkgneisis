@@ -78,7 +78,7 @@ Increases the cooldown after deactivating phase by %s.",,graphics/arkleg/hullmod
 Xeno Work Environment,loa_xenoEnviro,,,,dmod,,,,TRUE,,0,0,0,0,loa.hullmods.LoA_XenoEnvironment,"This hull is configured for arkarans. Everything is a little off for humans. Minimum crew required is increased to maximum or %s of minimum, whichever is lower.",,graphics/hullmods/degraded_life_support.png
 ,,,,,,,,,,,,,,,,,,
 Spatial Lensing,loa_spatiallensing,,,Salvation Initiative,,,,,TRUE,,0,0,0,0,loa.hullmods.LoA_SpatialLensing,A networked subsystem which focuses and extends the effective range of directed energy weapons by warping the fabric of spacetime. The range of energy weapons increased by %s and their damage increased by %s. Spatial Lensing requires highly calibrated weapons and as such the rate of fire of energy weapons is reduced by %s.,,graphics/arkleg/hullmods/loa_spatiallensing.png
-Restore Hull,loa_restore_hull,,,,,,,,TRUE,,0,0,0,0,loa.hullmods.LoA_RestoreHull,"You shouldn't see this in game.
+Restore Hull,loa_restore_hull,,,,dmod,,,,TRUE,,0,0,0,0,loa.hullmods.LoA_RestoreHull,"You shouldn't see this in game.
 Hidden hullmod to perform now removed restore functionality. Make sure ship has a base hull to restore to.",,graphics/hullmods/generic_mod.png
 ,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,

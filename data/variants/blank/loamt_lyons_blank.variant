@@ -2,11 +2,11 @@
   "displayName": "Blank Lyons",
   "fluxCapacitors": 0,
   "fluxVents": 0,
-  "hullId": "loamt_lyons",
+  "hullId": "loa_mt_lyons",
   "hullMods": [],
   "permaMods": [],
   "quality": 0.5,
-  "variantId": "loamt_lyons_blank",
+  "variantId": "loa_mt_lyons_blank",
   "weaponGroups": [
     {
       "autofire": false,

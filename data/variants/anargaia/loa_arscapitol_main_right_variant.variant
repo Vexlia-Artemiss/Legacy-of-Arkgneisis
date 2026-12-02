@@ -46,9 +46,9 @@
         }
     ],
     "wings": [
-        "earl_wing",
-        "earl_wing",
-        "ace_wing",
-        "ace_wing"
+        "loa_mt_earl_wing",
+        "loa_mt_earl_wing",
+        "loa_mt_ace_wing",
+        "loa_mt_ace_wing"
     ]
 }

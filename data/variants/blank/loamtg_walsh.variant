@@ -2,11 +2,11 @@
   "displayName": "Blank",
   "fluxCapacitors": 0,
   "fluxVents": 0,
-  "hullId": "loamtg_walsh",
+  "hullId": "loa_mt_walsh_g",
   "hullMods": [],
   "permaMods": [],
   "quality": 0,
-  "variantId": "loamtg_walsh_blank",
+  "variantId": "loa_mt_walsh_g_blank",
   "weaponGroups": [
     {
       "autofire": false,

@@ -1,6 +1,6 @@
 {
-	"baseHullId":"loamt_victoria",
-	"skinHullId":"loamt_victoria_d",
+	"baseHullId":"loa_mt_victoria",
+	"skinHullId":"loa_mt_victoria_d",
 	"hullName":"Victoria (D)",
 	#"descriptionId":"",  # optional
 	"restoreToBaseHull":true,

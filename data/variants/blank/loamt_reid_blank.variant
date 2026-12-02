@@ -2,11 +2,11 @@
   "displayName": "Blank",
   "fluxCapacitors": 0,
   "fluxVents": 0,
-  "hullId": "loamt_reid",
+  "hullId": "loa_mt_reid",
   "hullMods": [],
   "permaMods": [],
   "quality": 0,
-  "variantId": "loamt_reid_blank",
+  "variantId": "loa_mt_reid_blank",
   "weaponGroups": [
     {
       "autofire": false,

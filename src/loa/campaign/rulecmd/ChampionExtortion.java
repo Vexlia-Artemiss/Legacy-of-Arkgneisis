@@ -34,7 +34,7 @@ public class ChampionExtortion extends BaseCommandPlugin {
             }
 
             //Then, check the ID
-            if (member.getHullId().contains("loaht_champion1")) {
+            if (member.getHullId().contains("loa_ht_lancer")) {
                 addFleetMemberLossText(member.getVariant(), dialog.getTextPanel());
                 other.getFleetData().addFleetMember(member);
                 playerFleet.getFleetData().removeFleetMember(member);

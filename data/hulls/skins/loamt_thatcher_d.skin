@@ -1,6 +1,6 @@
 {
-	"baseHullId":"loamt_thatcher",
-	"skinHullId":"loamt_thatcher_d",
+	"baseHullId":"loa_mt_thatcher",
+	"skinHullId":"loa_mt_thatcher_d",
 	"hullName":"Thatcher (D)",
 	#"descriptionId":"",  # optional
 	"restoreToBaseHull":true,

@@ -2,10 +2,10 @@
   "displayName": "Blank Victoria",
   "fluxCapacitors": 0,
   "fluxVents": 0,
-  "hullId": "loamt_victoria",
+  "hullId": "loa_mt_victoria",
   "hullMods": [],
   "quality": 0,
-  "variantId": "loamt_victoria_blank",
+  "variantId": "loa_mt_victoria_blank",
   "weaponGroups": [
   ]
 }

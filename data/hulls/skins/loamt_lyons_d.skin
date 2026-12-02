@@ -1,6 +1,6 @@
 {
-	"baseHullId":"loamt_lyons",
-	"skinHullId":"loamt_lyons_d",
+	"baseHullId":"loa_mt_lyons",
+	"skinHullId":"loa_mt_lyons_d",
 	"hullName":"Lyons (D)",
 	#"descriptionId":"",  # optional
 	"restoreToBaseHull":true,

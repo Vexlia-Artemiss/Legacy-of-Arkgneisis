@@ -22,9 +22,9 @@ public class LoA_CloseAirSupport extends BaseHullMod {
     //IDs, displayed names and ground support bonuses of the fighters that gives bonuses.
     private static final List<CASData> CAS_DATA = new ArrayList<>();
     static {
-        CAS_DATA.add(new CASData("ace_wing", "Ace Wing", 10));
-        CAS_DATA.add(new CASData("baron_wing", "Baron Wing", 15));
-        CAS_DATA.add(new CASData("duke_wing", "Duke Wing", 25));
+        CAS_DATA.add(new CASData("loa_mt_ace_wing", "Ace Wing", 10));
+        CAS_DATA.add(new CASData("loa_mt_baron_wing", "Baron Wing", 15));
+        CAS_DATA.add(new CASData("loa_mt_duke_wing", "Duke Wing", 25));
     }
 
     @Override

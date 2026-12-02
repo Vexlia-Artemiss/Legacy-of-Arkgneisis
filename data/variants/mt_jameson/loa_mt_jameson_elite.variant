@@ -1,0 +1,24 @@
+{
+    "displayName": "Elite",
+    "fluxCapacitors": 0,
+    "fluxVents": 1,
+    "hullId": "loa_mt_jameson",
+	"goalVariant": false,
+	"quality": 0.5,
+    "hullMods": ["expanded_deck_crew"],
+    "permaMods": [],
+    "variantId": "loa_mt_jameson_elite",
+    "weaponGroups": [{
+        "autofire": true,
+        "mode": "LINKED",
+        "weapons": {
+            "WS0001": "pdburst",
+            "WS0002": "pdburst",
+            "WS0003": "pdburst"
+        }
+    }],
+    "wings": [
+        "loa_mt_duke_wing",
+        "loa_mt_duke_wing"
+    ]
+}

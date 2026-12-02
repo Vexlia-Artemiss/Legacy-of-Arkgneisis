@@ -2,11 +2,11 @@
   "displayName": "Derelict",
   "fluxCapacitors": 0,
   "fluxVents": 0,
-  "hullId": "loamt_thatcher_d",
+  "hullId": "loa_mt_thatcher_d",
   "hullMods": [],
   "permaMods": [],
   "quality": 0,
-  "variantId": "loamt_thatcher_d_blank",
+  "variantId": "loa_mt_thatcher_d_blank",
   "weaponGroups": [
     {
       "autofire": false,

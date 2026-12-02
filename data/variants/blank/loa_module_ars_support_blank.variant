@@ -37,9 +37,9 @@
   ],
   "modules": [],
   "wings": [
-    "duke_wing",
-    "baron_wing",
-    "jack_wing",
-    "jack_wing"
+    "loa_mt_duke_wing",
+    "loa_mt_baron_wing",
+    "loa_mt_jack_wing",
+    "loa_mt_jack_wing"
   ]
 }

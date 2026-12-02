@@ -51,6 +51,34 @@ $id == loa_anargaia_station","AddText "" In contrast to most other Society Insta
 loa_saveSectorInfo,InitNewGameChoices,,LoA_SaveSectorData,,,
 loa_colonialPreSalvage,LoA_ColonialXenoRecovery,,LoA_ColonialXenoRecoveryAddMod,,,
 ,,,,,,
+#Lancer bar event,,,,,,
+loa_lancer1_mission_addBaroption,AddBarEvents,"$faction.id != hegemony
+!$global.loa_lancer_started
+LoA_Lancer1_CanStart",FireBest loa_lancer_bar_intro,,,
+loa_lancer1_mission_addBaroption_a,loa_lancer_bar_intro,,SetOptionColor loa_lancer1_barevent_option hColor,"A veteran spacer is leaned against a support beam, casting an appraising glance into the throngs of bar patrons.","99:loa_lancer1_barevent_option:Wait until the spacer's eyes meet your own, return a curious glare and move to join them.",
+loa_lancer1_mission_addBaroption_b,loa_lancer_bar_intro,,SetOptionColor loa_lancer1_barevent_option hColor,"An unkempt looking spacer sits slouched over the drink, occasionally tilting their head up to glare into the crowd.",99:loa_lancer1_barevent_option:Grab a pair of drinks from the bar and try to break the ice with the spacer.,
+loa_lancer1_mission_addBaroption_c,loa_lancer_bar_intro,,SetOptionColor loa_lancer1_barevent_option hColor,"A gritty looking spacer shuffles by, almost running into you as they scan each booth along their path, sizing up the people sitting in them.","99:loa_lancer1_barevent_option:Try to grab the spacers attention and make your way over to them.""",
+loa_lancer1_mission_bar1,DialogOptionSelected,$option == loa_lancer1_barevent_option,SetShortcut defaultBarReturn ESCAPE,"You approach the spacer and they take note of you, a disarming smile and cocked brow marking their expression. 
+""Well well, someone's got a nose for opportunity, don't they?""","loa_lancer1_bar_inquire_option:Return their smile and nod, before inquiring further.
+defaultBarReturn:Apologize, stating that you mistook them for someone else, and take your leave.",
+loa_lancer1_mission_bar2_havecredit,DialogOptionSelected,$option == loa_lancer1_bar_inquire_option,SetTextHighlights credits hcolor,"""I'm a scav, I'm sure you know all about what that entails, so I'll spare you the introduction. The part you care about will probably relate to this."" They pull out a Tripad and turn the screen towards you. On its display is a wall of data readouts, and a slideshow of blurry, unfocused pictures and sensor renderings, showing what appears to be some kind of ship. It's hard to make out, but it's certainly not a hull configuration you've ever seen.
+
+""I stumbled across this little mystery out in the frontier, no clue what it is, but it looks weird, and people around here pay good money for weird."" 
+
+The spacer takes back their Tripad and pulls out a chip from one of its external ports. ""It was absolutely crawling with those old drones though, a bit too hot for my blood, but for a modest finders fee of $global.lancer_price credits, I'd be happy to tell you where it is.""","loa_lancer1_bar_agree1_option:The smell of adventure fills your nostrils, agree to the terms and take the data chip.
+defaultBarReturn:Appear to mull it over a bit before declining.",
+loa_lancer1_mission_bar2_nocredit,DialogOptionSelected,"$option == loa_lancer1_bar_inquire_option
+$player.credits < 7500",SetTextHighlights $global.lancer_price,"""I'm a scav, I'm sure you know all about what that entails, so I'll spare you the introduction. The part you care about will probably relate to this."" They pull out a Tripad and turn the screen towards you. On its display is a wall of data readouts, and a slideshow of blurry, unfocused pictures and sensor renderings, showing what appears to be some kind of ship. It's hard to make out, but it's certainly not a hull configuration you've ever seen.
+""I stumbled across this little mystery out in the frontier, no clue what it is, but it looks weird, and people around here pay good money for weird."" The spacer takes back their Tripad and pulls out a chip from one of its external ports. ""It was absolutely crawling with those old drones though, a bit too hot for my blood, but for a modest finders fee of $global.lancer_price credits, I'd be happy to tell you where it is.""","loa_lancer1_bar_agree1_option:The smell of adventure fills your nostrils, agree to the terms and take the data chip.
+defaultBarReturn:Appear to mull it over a bit before declining.",
+loa_lancer1_mission_bar3,DialogOptionSelected,$option == loa_lancer1_bar_agree1_option,,"With a genuine grin, the spacer says: ""It's been a pleasure, maybe if we run into each other again you can tell me about what you found, hm?""",loa_lancer1_bar_agree2_option:Continue.,
+loa_lancer1_mission_bar4,DialogOptionSelected,$option == loa_lancer1_bar_agree2_option,SetShortcut defaultBarReturn ESCAPE,"You curtly nod to scav, who, satisfied with their earnings, disappears into the crowd of patrons.
+
+You slot the chip into your own Tripad, checking over the data. All appears to be intact and you manage to retrieve the star system the ship should be in.",defaultBarReturn:Leave.,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
 # champion quest,,,,,,
 loa_championPostBattle,BeatDefendersContinue,$tag:ChampionDerelict score:1000,,Your $shipOrFleet finishes its approach to the $nameInText without further incident.,0:loa_championBeatDefendersContinue:Continue,
 loa_championBeatDefendersContinue,DialogOptionSelected,$option == loa_championBeatDefendersContinue,FireBest ChampionOptions,,,
@@ -65,10 +93,35 @@ $ChampOpeningConv = true 0
 $ChampionOpeningTalkDone = true 7",,,
 loa_championOpenConv,OpenCommLink,$entity.ChampOpeningConv score:100,"SetTextHighlights ""Champion-class cruiser""
 $entity.ignorePlayerCommRequests = true 1","The comlink opens up, the static clearing to reveal an all-too-familiar face, wearing an unfamiliar ear to ear grin. ""Well well, fancy meeting you here, I guess I won't need to ask you about this strange little find after all, since I'll be taking it now."" The pirate looks over at a console next to their chair before looking back to you. ""It's in quite a rough shape too isn't it? I'll need about...lets say half of your fuel and supplies to get it back to the core worlds intact."" The pirate leans forward and gives you a piercing glare. ""Of course I don't think you're in any condition to stop me, so if you just hand it all over, I'd be inclined not to add murder to my list of deeds for this expedition, your choice.""","loa_championGiveShipAndSupplies:Ascede to their demands, handing over the ship and half of your fuel and supplies
-cutCommLink:Cut the comm link",
+cutCommLink:Cut the comm link
+loa_lancer1_offerCredits_option:Offer 100 000 credits instead of the ship.",
 loa_championGiveShipAndSupplies,DialogOptionSelected,$option == loa_championGiveShipAndSupplies,"ChampionExtortion
 MakeOtherFleetNonHostile ChampionGaveCargo true 30
 CallEvent $champion_eventRef finish","""Pleasure doing business with you captain, I'm thinking I might name this thing 'gullible idiot' in your honor, what do you think?"" The traitorous bastard's wicked grin returns before the comlink abruptly cuts out. At the very least, the pirate fleet begins assuming a more neutral posture, presumably you are no longer worth the expenditure of ammunition.",cutCommLink:Cut the comm link,
+loa_lancer1_offerCredits1,DialogOptionSelected,$option == loa_lancer1_offerCredits1_option,,"Pirate captain noticably raises eyebrow, considering offer for a second before smirk returning on his face.
+""You really want to bribe me? I maybe a pirate but I have reputation to uphold""
+Captain returns to their smug just as before, clearly satisfied with their responce.
+""But I repeat my generous offer if you so inclined on negotiations. Ship and half of your supplies and fuel. And you better not keep me waiting.""","loa_championGiveShipAndSupplies:Ascede to their demands, handing over the ship and half of your fuel and supplies
+cutCommLink:Cut the comm link
+loa_lancer1_offerCredits2_option:Offer 300,000 credits instead of the ship.",
+loa_lancer1_offerCredits2,DialogOptionSelected,$option == loa_lancer1_offerCredits2_option,,"Comm link remains quiet for few long seconds. 
+Captain finally ask singular question: ""Seriously?""
+You can see uncertantly in their words. But something makes them hesitant still.","loa_championGiveShipAndSupplies:Ascede to their demands, handing over the ship and half of your fuel and supplies
+cutCommLink:Cut the comm link
+loa_lancer1_offerCredits2_option:Offer 500,000 credits instead of the ship.",
+loa_lancer1_offerCredits3,DialogOptionSelected,$option == loa_lancer1_offerCredits3_option,,"Pirate's face visibly distorts into such a big grin that face loses all semblance of human and turns entirely alien.
+They practically jump with excitement as they finally focus their gaze on you.
+""My friend, why didn't you say that you are my client right away, of course I accept my payment for recovering the ship for you.""
+Excitement practically jumps from every lie they present to you.
+""I know it just a small minimal fee for my serveces, but I have family to feed, fleet to support, it nothing more than small commission to cover my expences.""
+""Don't worry about anything, your ship is in pristine condition, just transfer payment and we can go our own ways.""
+They push themselves back against the rugged command chair and with anticipation gaze on you.","loa_lancer1_offerCredits3_option:Pay 500,000 credits instead of the ship.
+loa_championGiveShipAndSupplies:Ascede to their demands, handing over the ship and half of your fuel and supplies
+cutCommLink:Cut the comm link",
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
 #END champion quest,,,,,,
 ,,,,,,
 # Colonial First Contact,,,,,,

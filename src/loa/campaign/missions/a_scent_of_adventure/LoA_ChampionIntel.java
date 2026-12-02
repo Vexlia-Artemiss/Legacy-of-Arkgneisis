@@ -184,7 +184,7 @@ public class LoA_ChampionIntel extends BaseIntelPlugin implements FleetEventList
                 }
 
                 //Then, check the ID. If we've got a Champion, end as done.
-                if (member.getHullId().contains("loaht_champion1")) {
+                if (member.getHullId().contains("loa_ht_lancer")) {
                     stage = ChampionStage.DONE;
                     endAfterDelay();
                     sendUpdateIfPlayerHasIntel(ChampionStage.DONE, false);

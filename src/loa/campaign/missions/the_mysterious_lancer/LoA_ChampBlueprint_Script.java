@@ -18,7 +18,7 @@ import java.util.Map;
 
 public class LoA_ChampBlueprint_Script implements EveryFrameScript {
     //This is the hull ID string the ship has to contain to trigger the script
-    private final static String HULL_ID = "loaht_champion1";
+    private final static String HULL_ID = "loa_ht_lancer";
 
     //This denotes whether we have 0: not gotten the ship yet, 1: got the ship in our fleet or 2: got and subsequently lost the ship
     private int stateOfScript = 0;

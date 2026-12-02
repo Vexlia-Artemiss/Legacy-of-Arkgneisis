@@ -1,6 +1,6 @@
 {
-  "variantId": "loa_ike_blank",
-  "hullId": "loa_ike",
+  "variantId": "loa_mt_ike_blank",
+  "hullId": "loa_mt_ike",
   "displayName": "Ike",
   "goalVariant": false,
   "fluxCapacitors": 0,

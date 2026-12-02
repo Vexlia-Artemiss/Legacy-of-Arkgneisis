@@ -35,7 +35,7 @@ public class LoA_ARS_RandomMarkets_Manager implements EveryFrameScript {
     static final public String OUR_FACTION = LoA_Ids.LoA_Factions.ARS;
 
     //Our faction will unlock this ship once all market slots are filled
-    static final private String FACTION_SPECIAL_SHIP_UNLOCK = "loamt_gaillard";
+    static final private String FACTION_SPECIAL_SHIP_UNLOCK = "loa_mt_gaillard";
 
     //The industries all markets start with when spawned
     static final private List<String> STARTING_INDUSTRIES = new ArrayList<>();

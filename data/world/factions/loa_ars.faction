@@ -107,37 +107,37 @@
 		"gremlin":0, # Who the fuck wants gremlins?
 		"buffalo2":0, # None of this.
 		"condor":0, # Or this.
-		"loamt_fox":0.35, # Or else a lot of these show up due to their low cost.
+		"loa_mt_fox":0.35, # Or else a lot of these show up due to their low cost.
 		"loa_buffalo_ars":5, #Not even the ARS can escape the ubiquity of the Buffalo
-		"loamt_alastair":0.6, # The Donovan makes up the bulk of the ARS capital fleet.
-		"loamt_osmond":0.2, # Sharing a lot of parts with the Alastair, the two ships often compete with one another for parts during assembly.
-		"loamt_reid":0.5, # An advanced frigate that is more difficult to assemble than most.
-		"loamt_macnamara":0.5, # An advanced heavy cruiser that is more difficult to assemble than most.
-		"loamt_edith":0.5, # A combat support ship that buffs its allies, having too many in one fleet would be a detriment.
-		#"loamt_edith":0, # For testing purposes.
-		#"loaht_savior":2, # For testing purposes.
+		"loa_mt_alastair":0.6, # The Donovan makes up the bulk of the ARS capital fleet.
+		"loa_mt_osmond":0.2, # Sharing a lot of parts with the Alastair, the two ships often compete with one another for parts during assembly.
+		"loa_mt_reid":0.5, # An advanced frigate that is more difficult to assemble than most.
+		"loa_mt_macnamara":0.5, # An advanced heavy cruiser that is more difficult to assemble than most.
+		"loa_mt_edith":0.5, # A combat support ship that buffs its allies, having too many in one fleet would be a detriment.
+		#"loa_mt_edith":0, # For testing purposes.
+		#"loa_ht_savior":2, # For testing purposes.
 		},
 	},
 	# ships the faction gets access to when importing S&W out-of-faction
 	"shipsWhenImporting":{
 		"tags":["loa_ark1_bp", "loa_ark2_bp", "loa_ark3_bp", "loa_osmond_bp", "loa_alastair_bp"],
 		"hulls":[
-		"loamt_gaillard"
+		"loa_mt_gaillard"
 		],
 	},
 	"knownShips":{
 		"tags":["loa_ark1_bp", "loa_ark2_bp", "loa_ark3_bp", "loa_osmond_bp", "loa_alastair_bp"],
 		"hulls":[
-		#"loaht_savior"
-		"loamt_gaillard"
+		#"loa_ht_savior"
+		"loa_mt_gaillard"
 		],
 	},
 	# listing ships here will make the faction mostly use them even if other hulls become available
 	"priorityShips":{
 		"tags":["loa_ark1_bp", "loa_ark2_bp", "loa_ark3_bp", "loa_osmond_bp", "loa_alastair_bp"],
 		"hulls":[
-		#"loaht_savior"
-		"loamt_gaillard"
+		#"loa_ht_savior"
+		"loa_mt_gaillard"
 		],
 	},
 	"knownFighters":{
