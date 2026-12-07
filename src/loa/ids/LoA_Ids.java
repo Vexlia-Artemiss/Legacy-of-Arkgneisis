@@ -16,6 +16,9 @@ public class LoA_Ids {
 
     public static class LoA_Conditions {
         public static final String RAID_ECONOMY = "loa_raid_economy";
+        public static final String RECENT_RAID = "loa_recent_raid";
+        public static final String ARS_GOVERMENT = "loa_ars_overseer_gov";
+
         public static final String ARKARAN_MAJORITY = "loa_arkaran_majority";
         public static final String ARKARAN_REACTION = "loa_arkaran_reaction";
         public static final String TAG_MANIA = "loa_mania";

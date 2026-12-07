@@ -91,7 +91,6 @@ public class LoA_ChampBlueprint_Intel extends BaseIntelPlugin {
         super.notifyEnding();
     }
 
-
     //The function for adding all bullet-points in the Intel tooltip.
     protected void addBulletPoints(TooltipMakerAPI info, ListInfoMode mode) {
 
@@ -111,8 +110,9 @@ public class LoA_ChampBlueprint_Intel extends BaseIntelPlugin {
         //Use a slightly different bullet list if we're finished with the blueprints
         if (stage != QUEST_STAGE.END_OF_BLUEPRINTS) {
             info.addPara("Keep the %s in your fleet to continue decrypting its databanks", initPad, h, "Lancer");
-        } else {
-            info.addPara("You've succesfully recovered all intact data from the %s databanks", initPad, h, "Lancer's");
+        }
+        else {
+            info.addPara("You've successfully recovered all intact data from the %s databanks", initPad, h, "Lancer's");
         }
 
         unindent(info);
@@ -125,6 +125,7 @@ public class LoA_ChampBlueprint_Intel extends BaseIntelPlugin {
         info.setParaSmallInsignia();
         info.addPara(getName(), c, 0f);
         info.setParaFontDefault();
+
         addBulletPoints(info, mode);
     }
 
@@ -146,8 +147,50 @@ public class LoA_ChampBlueprint_Intel extends BaseIntelPlugin {
             info.addPara("You've found a strange vessel drifting in a debris field, its secrets appear well encrypted. Recovering them will take some time.", opad);
         }
 
-        addBulletPoints(info, ListInfoMode.IN_DESC);
+        if (stage == QUEST_STAGE.SECOND_BLUEPRINT) {
+            String nameToPrint = "\"Warpshot Repeater\"";
+            info.addPara("You have recovered a blueprint of " + nameToPrint +
+                            " from the Lancer's databanks and downloaded it onto a hacked production chip. " +
+                            "However analysis indicates there is still more data to be recovered.",
+                    opad, h, nameToPrint);
 
+            info.addPara("Keep the %s in your fleet to continue decrypting its databanks", opad, h, "Lancer");
+        }
+        else if (stage == QUEST_STAGE.THIRD_BLUEPRINT) {
+            String nameToPrint = "\"Warpshot Repeater\"";
+            String nameToPrint2 = "\"Electrostatic Autocannon\"";
+            info.addPara("You have recovered a blueprints of %s and %s " +
+                            "from the %s databanks and downloaded them onto a hacked production chips. " +
+                            "However analysis indicates there is still more data to be recovered.",
+                    opad, h, nameToPrint, nameToPrint2, "Lancer's");
+
+            info.addPara("Keep the %s in your fleet to continue decrypting its databanks", opad, h, "Lancer");
+        }
+        else if (stage == QUEST_STAGE.FOURTH_BLUEPRINT) {
+            String nameToPrint = "\"Warpshot Repeater\"";
+            String nameToPrint2 = "\"Warpshot Repeater\"";
+            String nameToPrint3 = "\"Rupture Cannon\"";
+            info.addPara("You have recovered a blueprints of %s, %s and %s " +
+                            "from the %s databanks and downloaded them onto a hacked production chips. " +
+                            "However analysis indicates there is still more data to be recovered.",
+                    opad, h, nameToPrint, nameToPrint2, nameToPrint3, "Lancer's");
+
+            info.addPara("Keep the %s in your fleet to continue decrypting its databanks", opad, h, "Lancer");
+        }
+        else if (stage == QUEST_STAGE.END_OF_BLUEPRINTS){
+            String nameToPrint = "\"Warpshot Repeater\"";
+            String nameToPrint2 = "\"Warpshot Repeater\"";
+            String nameToPrint3 = "\"Rupture Cannon\"";
+            String nameToPrint4 = "\"Rift Projector\"";
+            info.addPara("You've recovered all intact data from the %s databanks. " +
+                            "It consisted of blueprints of %s, %s, %s and %s. " +
+                            "Analysis indicates there no more data to be recovered.",
+                    opad, h, "Lancer's", nameToPrint, nameToPrint2, nameToPrint3, nameToPrint4);
+
+            info.addPara("You've successfully recovered all intact data from the %s databanks", opad, h, "Lancer's");
+        }
+
+        //addBulletPoints(info, ListInfoMode.IN_DESC);
     }
 
     //Sets which icon the Intel screen should display. Can vary based on circumstances, but a single one often works just fine

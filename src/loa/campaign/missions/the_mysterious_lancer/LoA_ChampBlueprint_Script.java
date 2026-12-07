@@ -257,14 +257,14 @@ public class LoA_ChampBlueprint_Script implements EveryFrameScript {
         String nameToPrint = UNLOCK_NAMES.get(blueprintID);
         if (wasFinalBlueprint) {
             Global.getSector().getCampaignUI().addMessage(
-                    "You have succesfully recovered one last blueprint from the Lancer's databanks and spliced it onto a hacked production chip. The data identifies it as the " + nameToPrint + ".",
+                    "You have successfully recovered one last blueprint from the Lancer's databanks and spliced it onto a hacked production chip. The data identifies it as the " + nameToPrint + ".",
                     Global.getSettings().getColor("standardTextColor"),
                     "one last",nameToPrint,
                     Global.getSettings().getColor("flatRedTextColor"),
                     Global.getSettings().getColor("yellowTextColor"));
         } else {
             Global.getSector().getCampaignUI().addMessage(
-                    "You have succesfully recovered what seems to be a blueprint from the Lancer's databanks and downloaded it onto a hacked production chip. The data in question identifies the item as a " + nameToPrint + ". Analysis indicates there is still more data to be recovered, however...",
+                    "You have successfully recovered what seems to be a blueprint from the Lancer's databanks and downloaded it onto a hacked production chip. The data in question identifies the item as a " + nameToPrint + ". Analysis indicates there is still more data to be recovered, however...",
                     Global.getSettings().getColor("standardTextColor"),
                     nameToPrint,"still more blueprints to be recovered",
                     Global.getSettings().getColor("yellowTextColor"),

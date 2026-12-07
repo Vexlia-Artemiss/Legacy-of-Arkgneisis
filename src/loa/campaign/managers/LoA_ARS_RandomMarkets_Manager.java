@@ -3,13 +3,11 @@ package loa.campaign.managers;
 
 import com.fs.starfarer.api.EveryFrameScript;
 import com.fs.starfarer.api.Global;
-import com.fs.starfarer.api.campaign.JumpPointAPI;
-import com.fs.starfarer.api.campaign.SectorEntityToken;
-import com.fs.starfarer.api.campaign.SpecialItemData;
-import com.fs.starfarer.api.campaign.StarSystemAPI;
+import com.fs.starfarer.api.campaign.*;
 import com.fs.starfarer.api.campaign.econ.CommodityOnMarketAPI;
 import com.fs.starfarer.api.campaign.econ.EconomyAPI;
 import com.fs.starfarer.api.campaign.econ.MarketAPI;
+import com.fs.starfarer.api.campaign.econ.MarketConditionAPI;
 import com.fs.starfarer.api.combat.MutableStat;
 import com.fs.starfarer.api.impl.campaign.CoreLifecyclePluginImpl;
 import com.fs.starfarer.api.impl.campaign.ids.*;
@@ -17,9 +15,11 @@ import com.fs.starfarer.api.impl.campaign.intel.deciv.DecivTracker;
 import com.fs.starfarer.api.impl.campaign.procgen.themes.BaseThemeGenerator;
 import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.WeightedRandomPicker;
+import com.fs.starfarer.campaign.Faction;
 import loa.LoA_ModPlugin;
 import exerelin.campaign.SectorManager;
 import loa.campaign.LoA_UpgradingMarket_Handler;
+import loa.campaign.econ.conditions.LoA_RecentRaid;
 import loa.ids.LoA_Ids;
 import org.apache.log4j.Logger;
 import org.lazywizard.lazylib.MathUtils;
@@ -245,6 +245,11 @@ public class LoA_ARS_RandomMarkets_Manager implements EveryFrameScript {
                             existing = true;
                             break;
                         }
+                        //if market for some reason starts owned by ARS, it'd be silly to abandon it
+                        if(market.getMemoryWithoutUpdate().get("$startingFactionId") == OUR_FACTION){
+                            existing = true;
+                            break;
+                        }
                     }
                     if (!existing) {
                         toRemove.add(market);
@@ -252,9 +257,30 @@ public class LoA_ARS_RandomMarkets_Manager implements EveryFrameScript {
                 }
             }
 
+            boolean keep_markets = false;
+            //if at full strength no use to raid and scrap market
+            //todo make these market count for faction strength
+            if (existingMarkets.size() >= MAX_MARKETS_SPAWNED) {
+                //Sneaky re-use here: if we don't have room to upgrade to tier 2 or 3, it means those tiers are full
+                if (headquarters != null
+                        && !roomToUpgradeToTier(2, null)
+                        && !roomToUpgradeToTier(3, null)) {
+                    keep_markets = true;
+                }
+            }
+
+            if(keep_markets){
+                for (MarketAPI market : toRemove) {
+                    if(!market.hasCondition(LoA_Ids.LoA_Conditions.ARS_GOVERMENT)){
+                        market.addCondition(LoA_Ids.LoA_Conditions.ARS_GOVERMENT);
+                    }
+                }
+                return;
+            }
+
             //todo make it not kill important markets
-            //Rewamped logic
-            //Can't abandon 5+ size markets
+            //Rewamped logic - not fully implemented
+            //Can't abandon 5+ size markets - done
             //Can't abandon story important markets
             //If market story important just raid it (unique condition: -stability, +upkeep, -accessability, short disrupts on industries decaying with time) and return to previous owner
             //If market 5+ size but not story important raid it and flip it to pirates [10%], previous faction [30%], enemy of previous faction [30%], original owner [20%]
@@ -291,10 +317,64 @@ public class LoA_ARS_RandomMarkets_Manager implements EveryFrameScript {
                     }
                 }
 
-                //The actual market removal runs here
-                log.info(Global.getSector().getFaction(OUR_FACTION).getDisplayNameWithArticle()+" has abandoned the market "+market.getName());
-                DecivTracker.removeColony(market, false);
-                factionMarkets.remove(market);
+                boolean raid = false;
+                if(market.getMemoryWithoutUpdate().getBoolean("$story_critical")
+                        || market.getSize() >= 5
+                        || !market.getMemoryWithoutUpdate().getBoolean("$nex_npcColony")){
+                    raid = true;
+                }
+
+                //The actual market logic starts here
+                FactionAPI anarkasisFaction = Global.getSector().getFaction(OUR_FACTION);
+
+                if(raid){
+                    String turnToFaction = market.getMemoryWithoutUpdate().getString("$nex_previousOwnerForInvasionRestriction"); //for testing
+                    if(turnToFaction == null || turnToFaction.isEmpty()){
+                        turnToFaction = Factions.PIRATES;
+                    }
+                    market.setFactionId(turnToFaction);
+                    for(SectorEntityToken entity : market.getConnectedEntities()){
+                        entity.setFaction(turnToFaction);
+                    }
+
+                    if(!market.hasCondition(LoA_Ids.LoA_Conditions.RECENT_RAID)){
+                        market.addCondition(LoA_Ids.LoA_Conditions.RECENT_RAID);
+                    }
+
+                    if(market.hasCondition(LoA_Ids.LoA_Conditions.ARS_GOVERMENT)){
+                        market.removeCondition(LoA_Ids.LoA_Conditions.ARS_GOVERMENT);
+                    }
+
+
+                    //Inform player
+                    Global.getSector().getCampaignUI().addMessage(
+                            anarkasisFaction.getDisplayNameWithArticle() + " has raided the" + market.getName() + ".\n" +
+                                    "As result market got returned to " + market.getFaction().getDisplayNameWithArticle(),
+                            Misc.getTextColor(),
+                            "" + anarkasisFaction.getDisplayName(), "" + market.getFaction().getDisplayNameWithArticle(),
+                            anarkasisFaction.getBaseUIColor(),
+                            market.getFaction().getBaseUIColor());
+
+                    log.info(Global.getSector().getFaction(OUR_FACTION).getDisplayNameWithArticle() + " has raided the market " + market.getName());
+
+                    factionMarkets.remove(market);
+                }
+                else {
+                    //Inform player
+                    Global.getSector().getCampaignUI().addMessage(
+                            anarkasisFaction.getDisplayNameWithArticle() + " has abandoned the market " + market.getName() + ".",
+                            Misc.getTextColor(),
+                            anarkasisFaction.getDisplayName(),market.getName(),
+                            anarkasisFaction.getBaseUIColor(),
+                            market.getFaction().getBaseUIColor());
+
+                    log.info(Global.getSector().getFaction(OUR_FACTION).getDisplayNameWithArticle()+" has abandoned the market "+market.getName());
+                    DecivTracker.removeColony(market, false);
+                    factionMarkets.remove(market);
+                }
+
+
+
             }
 
             //In addition, on the same timer, also check if we can currently unlock the special ship we get for having full market capacity
@@ -561,6 +641,19 @@ public class LoA_ARS_RandomMarkets_Manager implements EveryFrameScript {
         return true;
     }
 
+    //todo
+    private boolean isAtFullStrenght(List<MarketAPI> faction_markets){
+        if (existingMarkets.size() >= MAX_MARKETS_SPAWNED) {
+            //Sneaky re-use here: if we don't have room to upgrade to tier 2 or 3, it means those tiers are full
+            if (headquarters != null
+                    && !roomToUpgradeToTier(2, null)
+                    && !roomToUpgradeToTier(3, null)) {
+                return  true;
+            }
+        }
+
+        return false;
+    }
 
     //No running while paused, there's simply no point
     @Override

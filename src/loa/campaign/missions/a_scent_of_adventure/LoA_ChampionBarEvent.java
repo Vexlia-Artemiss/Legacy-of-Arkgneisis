@@ -109,7 +109,10 @@ public class LoA_ChampionBarEvent extends BaseBarEventWithPerson {
     protected void generate() {
         WeightedRandomPicker<StarSystemAPI> picker = new WeightedRandomPicker<StarSystemAPI>(random);
         for (StarSystemAPI system : Global.getSector().getStarSystems()) {
-            if (system.hasTag(Tags.THEME_CORE_POPULATED) || system.hasTag(Tags.THEME_CORE_UNPOPULATED) || system.isNebula()) continue;
+            if (system.hasTag(Tags.THEME_CORE_POPULATED) || system.hasTag(Tags.THEME_CORE_UNPOPULATED) || system.isNebula()
+                || system.hasTag(Tags.SYSTEM_ABYSSAL) || system.hasTag(Tags.PK_SYSTEM) || system.hasTag(Tags.THEME_HIDDEN) ) {
+                continue;
+            }
             float w = 10000f;
             // do not pick unless there's absolutely nothing else
             if (system.hasTag(Tags.THEME_REMNANT) || system.hasTag("breakers")) {

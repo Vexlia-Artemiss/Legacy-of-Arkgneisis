@@ -128,6 +128,7 @@ public class LoA_ModPlugin extends BaseModPlugin {
         sector.getMemoryWithoutUpdate().set(SECTOR_AGE_KEY, SECTOR_AGE);
         sector.getMemoryWithoutUpdate().set(SECTOR_SIZE_KEY, SECTOR_SIZE);
 
+
         //Change the value to false for Constellation testing
         if(!hide_anakaraad) {
             // Place hand-made systems into a map to pass to the constellation generator
@@ -170,6 +171,13 @@ public class LoA_ModPlugin extends BaseModPlugin {
     @Override
     public void onNewGameAfterEconomyLoad() {
         LoA_People.create();
+
+        Global.getSector().getEconomy().getMarket("chicomoztoc").addCondition(LoA_Ids.LoA_Conditions.RECENT_RAID);
+
+        Global.getSector().getEconomy().getMarket("coatl").getPrimaryEntity().setFaction(LoA_Ids.LoA_Factions.ARS);
+        Global.getSector().getEconomy().getMarket("coatl").setFactionId(LoA_Ids.LoA_Factions.ARS);
+        Global.getSector().getEconomy().getMarket("coatl").addCondition(LoA_Ids.LoA_Conditions.ARS_GOVERMENT, 3);
+
     }
 
     public void onGameLoad(boolean newGame) {

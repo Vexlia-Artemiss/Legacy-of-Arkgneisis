@@ -1,6 +1,9 @@
-name,id,planetary,decivRemove,script,desc,icon,order
-Raid Economy,loa_raid_economy,,TRUE,loa.campaign.econ.conditions.LoA_RaidEconomy,"Raiding constitutes an appreciable portion of this station's economy, resulting in a lot of foreign equipment stocking its markets.",graphics/arkleg/icons/markets/loa_raideconomy.png,142
-,,,,,,,
-Arkaran Majority,loa_arkaran_majority,,TRUE,loa.campaign.econ.conditions.LoA_ArkaranMajority,"Arkarans produce Deli Meats and Abductees, demand Persean Media and Human Meat",graphics/arkleg/icons/markets/loa_raideconomy.png,143
-Arkaran Reaction,loa_arkaran_reaction,,TRUE,loa.campaign.econ.conditions.LoA_ArkaranReaction,Ppl react to Arkaran first contact,graphics/arkleg/icons/markets/loa_raideconomy.png,144
-Arkaran Contraband,loa_arkaran_contraband,,TRUE,loa.campaign.econ.conditions.LoA_ArkaranContraband,Some Arkarans are humanitarians,graphics/arkleg/icons/markets/loa_raideconomy.png,145
+name,id,tags,planetary,decivRemove,script,desc,icon,order
+Raid Economy,loa_raid_economy,show_in_codex,,TRUE,loa.campaign.econ.conditions.LoA_RaidEconomy,"Raiding constitutes an appreciable portion of this station's economy, resulting in a lot of foreign equipment stocking its markets.",graphics/arkleg/icons/markets/loa_raideconomy.png,142
+Overseer Goverment,loa_ars_overseer_gov,show_in_codex,,TRUE,loa.campaign.econ.conditions.LoA_ARS_OverseerGovernment,"$Market has come under control of the Anarakis Reparations Society. Faction does not intend to overly invest into market development and keeps only enough power in place to keep any opposition at bay. ARS will not hesitate to abandon the $Market in case political situation changes, not forgetting to scrap anything valuable in the process.",graphics/arkleg/icons/markets/loa_ars_overseer_gov.png,143
+Recently Raided,loa_recent_raid,show_in_codex,,TRUE,loa.campaign.econ.conditions.LoA_RecentRaid,"$Market suffered a devastating raid from the Anarakis Reparations Society. The Anarakis troops descended on the surface, managed to take control of the main population centers and stripped anything valuable that they could find. It will take a great time until the market fully recovers.",graphics/arkleg/icons/markets/loa_raideconomy.png,144
+,,,,,,,,
+,,,,,,,,
+Arkaran Majority,loa_arkaran_majority,,,TRUE,loa.campaign.econ.conditions.LoA_ArkaranMajority,"Arkarans produce Deli Meats and Abductees, demand Persean Media and Human Meat",graphics/arkleg/icons/markets/loa_raideconomy.png,145
+Arkaran Reaction,loa_arkaran_reaction,,,TRUE,loa.campaign.econ.conditions.LoA_ArkaranReaction,Ppl react to Arkaran first contact,graphics/arkleg/icons/markets/loa_raideconomy.png,146
+Arkaran Contraband,loa_arkaran_contraband,,,TRUE,loa.campaign.econ.conditions.LoA_ArkaranContraband,Some Arkarans are humanitarians,graphics/arkleg/icons/markets/loa_raideconomy.png,147

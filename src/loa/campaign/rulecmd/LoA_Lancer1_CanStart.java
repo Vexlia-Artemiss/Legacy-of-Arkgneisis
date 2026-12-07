@@ -13,9 +13,10 @@ import java.util.Map;
 //Requires player level 7+ and 60 days since campaign start
 public class LoA_Lancer1_CanStart extends BaseCommandPlugin {
 
+    //todo functionally disabled without devmode for pre release
     @Override
     public boolean execute(String ruleId, InteractionDialogAPI dialog, List<Misc.Token> params, Map<String, MemoryAPI> memoryMap) {
-        if(Global.getSector().getPlayerStats().getLevel() >= 7 &&
+        if(Global.getSector().getPlayerStats().getLevel() >= 1000 &&
                 Global.getSector().getClock().getElapsedDaysSince(0) > 60) {
             return true;
         }

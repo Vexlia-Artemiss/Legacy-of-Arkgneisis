@@ -1,0 +1,36 @@
+# 2.0 - Legacy Reignited 
+
+Based on LoA 2.0 Dev version
+
+## Gameplay
+
+- All generation of Anarakaad (lizard people) star systems and related events should be disabled 
+- Reduced spawn weights for ARS exports to all importing factions
+- Added generic comm people to ARS station markets.
+- New custom Icon for "A Scent of Adventure" quest.
+- Pirate interceptor fleet in "A Scent of Adventure" no longer appears on top of the player. 
+- Lancer in "A Scent of Adventure" now won't be able to spawn in abyssal, hidden and some other star systems.
+- A Mysterious Lancer quest now contains more intel info in its intel description.
+
+- Improved Lancer:
+  1. Reworked Spatial Lensing hullmod: now trades fire rate for increased damage, allowing small energy weapons punch better against armor
+  2. Phase Dive gets +1 charge and generates half of it's hard flux cost while active.
+
+Nex changes
+- Reworked market abandonment mechanic of ARS
+  1. Now ARS can keep markets it captures if it at full strength already. Still will discard them if ARS loses strength.
+  2. If market size is 5+ or it's story critical ARS will  "raid" market either if discarding it after losing strength or if market was captured while under full strength, returning it to previous owner and inflicting timed debuff condition. 
+  3. Nex created colonies if captured by ARS captures can still be abandoned fully if they under size 5
+  4. Added pop up on campaign UI when ARS abandons or raids market. 
+
+## Bugfixes
+
+- Fixed bug with Void Extraction failing to get description for AI core effects
+- 
+- Reduced deviation chance for Rod missiles on high game speed and/or with ECCM
+
+## Backend 
+
+- Most of src was reorganized and standardized.
+- Most of ships, hullmods, ship systems and so on been changed to use loa_ prefix
+- ARS and Salvation initiative ships use updated id format (ex: `loa_mt_fox_g`), Anarakaad ships are pending for similar change
