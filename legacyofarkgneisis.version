@@ -1,7 +1,7 @@
 {			
 	"masterVersionFile":"https://raw.githubusercontent.com/Vexlia-Artemiss/Legacy-of-Arkgneisis/refs/heads/main/legacyofarkgneisis.version",
-	"directDownloadURL":"https://github.com/Histidine91/Nexerelin/releases/download/v0.12.3c/Nexerelin_0.12.3c.zip",
-	"changelogURL":"https://raw.githubusercontent.com/Histidine91/Nexerelin/release/changelog.txt"
+	"directDownloadURL":"https://github.com/Vexlia-Artemiss/Indies-Expansion-Voidship-Start/releases/latest/download/Voidfaring_Hubship_Start.zip",
+	"changelogURL": "https://raw.githubusercontent.com/Vexlia-Artemiss/Legacy-of-Arkgneisis/refs/heads/main/changelog.txt",
 	"modName":"Legacy of Arkgneisis",
 	"modThreadId":13667,
 	"modVersion":
@@ -10,5 +10,5 @@
 		"minor":0,
 		"patch":0
 	},
-	"starsectorVersion":"0.98.5a-RC8",
+	"starsectorVersion":"0.98.5a-RC8"
 }

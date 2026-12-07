@@ -1,6 +1,4 @@
-# 2.0 - Legacy Reignited 
-
-Based on LoA 2.0 Dev version
+# 2.0 - Legacy Reignited - Based on LoA 2.0 Dev version
 
 ## Gameplay
 
@@ -10,11 +8,12 @@ Based on LoA 2.0 Dev version
 - New custom Icon for "A Scent of Adventure" quest.
 - Pirate interceptor fleet in "A Scent of Adventure" no longer appears on top of the player. 
 - Lancer in "A Scent of Adventure" now won't be able to spawn in abyssal, hidden and some other star systems.
-- A Mysterious Lancer quest now contains more intel info in its intel description.
+- "A Mysterious Lancer" quest now contains more intel info in its intel description.
 
-- Improved Lancer:
+- Improved Lancer-class:
   1. Reworked Spatial Lensing hullmod: now trades fire rate for increased damage, allowing small energy weapons punch better against armor
-  2. Phase Dive gets +1 charge and generates half of it's hard flux cost while active.
+  2. Phase Dive gets +1 charge and generates half of its hard flux cost while active.
+  3. Phase Dive also now can't cause overload and can be activated on any flux level.
 
 Nex changes
 - Reworked market abandonment mechanic of ARS

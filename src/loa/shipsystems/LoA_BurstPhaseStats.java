@@ -150,8 +150,8 @@ public class LoA_BurstPhaseStats extends BaseShipSystemScript {
     public StatusData getStatusData(int index, State state, float effectLevel) {
         return null;
     }
-    
-        //Makes the system unusable while overloading and when flux is too high
+
+    //Makes the system unusable while overloading and when flux is too high
     @Override
     public boolean isUsable(ShipSystemAPI system, ShipAPI ship) {
         if (ship.getFluxTracker().isOverloadedOrVenting()) {
