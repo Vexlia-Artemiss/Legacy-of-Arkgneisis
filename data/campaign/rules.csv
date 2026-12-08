@@ -93,11 +93,11 @@ $ChampOpeningConv = true 0
 $ChampionOpeningTalkDone = true 7",,,
 loa_championOpenConv,OpenCommLink,$entity.ChampOpeningConv score:100,"SetTextHighlights ""Champion-class cruiser""
 $entity.ignorePlayerCommRequests = true 1","The comlink opens up, the static clearing to reveal an all-too-familiar face, wearing an unfamiliar ear to ear grin. ""Well well, fancy meeting you here, I guess I won't need to ask you about this strange little find after all, since I'll be taking it now."" The pirate looks over at a console next to their chair before looking back to you. ""It's in quite a rough shape too isn't it? I'll need about...lets say half of your fuel and supplies to get it back to the core worlds intact."" The pirate leans forward and gives you a piercing glare. ""Of course I don't think you're in any condition to stop me, so if you just hand it all over, I'd be inclined not to add murder to my list of deeds for this expedition, your choice.""","loa_championGiveShipAndSupplies:Ascede to their demands, handing over the ship and half of your fuel and supplies
-cutCommLink:Cut the comm link
-loa_lancer1_offerCredits_option:Offer 100 000 credits instead of the ship.",
+cutCommLink:Cut the comm link",
 loa_championGiveShipAndSupplies,DialogOptionSelected,$option == loa_championGiveShipAndSupplies,"ChampionExtortion
 MakeOtherFleetNonHostile ChampionGaveCargo true 30
 CallEvent $champion_eventRef finish","""Pleasure doing business with you captain, I'm thinking I might name this thing 'gullible idiot' in your honor, what do you think?"" The traitorous bastard's wicked grin returns before the comlink abruptly cuts out. At the very least, the pirate fleet begins assuming a more neutral posture, presumably you are no longer worth the expenditure of ammunition.",cutCommLink:Cut the comm link,
+,,,,,,
 loa_lancer1_offerCredits1,DialogOptionSelected,$option == loa_lancer1_offerCredits1_option,,"Pirate captain noticably raises eyebrow, considering offer for a second before smirk returning on his face.
 ""You really want to bribe me? I maybe a pirate but I have reputation to uphold""
 Captain returns to their smug just as before, clearly satisfied with their responce.
