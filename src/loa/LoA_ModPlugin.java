@@ -58,6 +58,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import org.json.JSONException;
+import org.magiclib.campaign.MagicDeferredDHullRestore;
 
 public class LoA_ModPlugin extends BaseModPlugin {
     public static final String SECTOR_AGE_KEY = "$LoA_sectorAge";
@@ -98,6 +99,12 @@ public class LoA_ModPlugin extends BaseModPlugin {
         if (!hasMagicLib) {
             throw new RuntimeException("Legacy of Arkgneisis requires MagicLib!"
                     + "\nGet it at http://fractalsoftworks.com/forum/index.php?topic=13718.0");
+        }
+
+        try { // Remind user to update MagicLib as this feature only exists in MagicLib 1.6.2. The try/catch can be removed later when MagicLib is expected to be updated by most users.
+            MagicDeferredDHullRestore.enableForMod(LoA_Ids.MOD_ID); // Replace MOD_ID with the id of your mod
+        } catch (Exception e) {
+            throw new RuntimeException("Need to update MagicLib", e);
         }
 
         boolean hasShaderLib = Global.getSettings().getModManager().isModEnabled("shaderLib");
@@ -171,13 +178,6 @@ public class LoA_ModPlugin extends BaseModPlugin {
     @Override
     public void onNewGameAfterEconomyLoad() {
         LoA_People.create();
-
-        Global.getSector().getEconomy().getMarket("chicomoztoc").addCondition(LoA_Ids.LoA_Conditions.RECENT_RAID);
-
-        Global.getSector().getEconomy().getMarket("coatl").getPrimaryEntity().setFaction(LoA_Ids.LoA_Factions.ARS);
-        Global.getSector().getEconomy().getMarket("coatl").setFactionId(LoA_Ids.LoA_Factions.ARS);
-        Global.getSector().getEconomy().getMarket("coatl").addCondition(LoA_Ids.LoA_Conditions.ARS_GOVERMENT, 3);
-
     }
 
     public void onGameLoad(boolean newGame) {

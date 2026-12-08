@@ -21,8 +21,8 @@
             "autofire": false,
             "mode": "ALTERNATING",
             "weapons": {
-                "WS0008": "al_rod",
-                "WS0009": "al_rod"
+                "WS0008": "loa_rod_miss",
+                "WS0009": "loa_rod_miss"
             }
         },
         {
@@ -38,8 +38,8 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "loa_er",
-                "WS0002": "loa_er"
+                "WS0001": "loa_electron_rifle",
+                "WS0002": "loa_electron_rifle"
             }
         }
     ],

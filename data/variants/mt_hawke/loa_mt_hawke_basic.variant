@@ -35,14 +35,14 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0004": "al_lightplasmadriver"
+        "WS0004": "loa_plasmadriver_light"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0003": "al_bongo"
+        "WS0003": "loa_bongo"
       }
     }
   ],

@@ -32,7 +32,7 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0003": "al_bullpup"
+        "WS0003": "loa_bullpup_ac"
       }
     },
     {

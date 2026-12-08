@@ -16,7 +16,7 @@
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0001": "al_pelletcannon"}
+            "weapons": {"WS0001": "loa_pelletcannon"}
         },
         {
             "autofire": true,

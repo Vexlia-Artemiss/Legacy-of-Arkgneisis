@@ -12,7 +12,7 @@
   "shieldRadius": 30,
   "viewOffset": 0,
   "builtInWeapons": {
-    "WS 002": "al_plasmabuster_f",
+    "WS 002": "loa_plasmabuster_f",
     "WS0001": "loa_rangefinder"
   },
   "weaponSlots": [

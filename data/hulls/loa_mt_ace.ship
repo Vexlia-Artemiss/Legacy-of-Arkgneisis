@@ -14,8 +14,8 @@
     3
   ],
   "builtInWeapons": {
-    "WS0001": "al_plasmadriver_f_left",
-    "WS0002": "al_plasmadriver_f_right",
+    "WS0001": "loa_plasmadriver_f_left",
+    "WS0002": "loa_plasmadriver_f_right",
     "WS0003": "al_deco_ace"
   },
   "builtInMods": [

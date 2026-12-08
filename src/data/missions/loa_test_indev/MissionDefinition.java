@@ -13,6 +13,7 @@ import com.fs.starfarer.api.mission.FleetSide;
 import com.fs.starfarer.api.mission.MissionDefinitionAPI;
 import com.fs.starfarer.api.mission.MissionDefinitionPlugin;
 import com.fs.starfarer.api.util.ListMap;
+import loa.ids.LoA_Ids;
 import org.apache.log4j.Logger;
 import org.json.JSONArray;
 import org.json.JSONException;
@@ -30,20 +31,15 @@ import java.util.TreeSet;
 public class MissionDefinition implements MissionDefinitionPlugin {
     private static final Logger log = Global.getLogger(MissionDefinition.class);
 
-    private static String MOD_ID = "LegacyOfArkgneisis";
+    private static final String MOD_ID = LoA_Ids.MOD_ID;
 
     public static Set<String> allModules = new HashSet<>();
     public static ListMap<String> modToHull = new ListMap<>();
 
-    private static boolean firstLoad = true;
-    private static int currentSelection;
+    //private static boolean firstLoad = true;
+    //private static int currentSelection;
 
     public void defineMission(MissionDefinitionAPI api) {
-
-//        if(!Global.getSettings().isDevMode()){
-//            return;
-//        }
-
         allModules = getAllModuleIds();
         modToHull = getModToHullListMap(allModules);
 

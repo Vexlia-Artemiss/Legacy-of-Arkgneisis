@@ -10,19 +10,19 @@
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0001": "al_bulldog"}
+            "weapons": {"WS0001": "loa_bulldog_ac"}
         },
         {
             "autofire": false,
             "mode": "LINKED",
-            "weapons": {"WS0004": "loa_siegecannon_w"}
+            "weapons": {"WS0004": "loa_siegecannon_walsh"}
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0005": "al_pelletdriver",
-                "WS0006": "al_pelletdriver"
+                "WS0005": "loa_pelletdriver",
+                "WS0006": "loa_pelletdriver"
             }
         }
     ]

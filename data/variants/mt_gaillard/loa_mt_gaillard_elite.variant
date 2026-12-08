@@ -15,12 +15,12 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0006": "al_pelletgun",
-                "WS0007": "al_pelletgun",
-                "WS0008": "al_pelletgun",
-                "WS0019": "al_pelletgun",
-                "WS0020": "al_pelletgun",
-                "WS0021": "al_pelletgun",
+                "WS0006": "loa_pelletgun",
+                "WS0007": "loa_pelletgun",
+                "WS0008": "loa_pelletgun",
+                "WS0019": "loa_pelletgun",
+                "WS0020": "loa_pelletgun",
+                "WS0021": "loa_pelletgun",
                 "WS0022": "loa_can_launcher",
                 "WS0023": "loa_can_launcher",
                 "WS0024": "loa_can_launcher",
@@ -35,21 +35,21 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "al_plasmadriver",
-                "WS0013": "al_plasmadriver",
-                "WS0014": "al_plasmadriver",
-                "WS0015": "al_plasmadriver",
-                "WS0016": "al_plasmadriver"
+                "WS0001": "loa_plasmadriver",
+                "WS0013": "loa_plasmadriver",
+                "WS0014": "loa_plasmadriver",
+                "WS0015": "loa_plasmadriver",
+                "WS0016": "loa_plasmadriver"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0009": "al_monorail",
-                "WS0010": "al_monorail",
-                "WS0011": "al_monorail",
-                "WS0012": "al_monorail"
+                "WS0009": "loa_mono_railgun",
+                "WS0010": "loa_mono_railgun",
+                "WS0011": "loa_mono_railgun",
+                "WS0012": "loa_mono_railgun"
             }
         },
         {
@@ -58,10 +58,10 @@
             "weapons": {
                 "WS0002": "vulcan",
                 "WS0003": "vulcan",
-                "WS0004": "loa_er",
-                "WS0005": "loa_er",
-                "WS0017": "loa_er",
-                "WS0018": "loa_er"
+                "WS0004": "loa_electron_rifle",
+                "WS0005": "loa_electron_rifle",
+                "WS0017": "loa_electron_rifle",
+                "WS0018": "loa_electron_rifle"
             }
         }
     ]

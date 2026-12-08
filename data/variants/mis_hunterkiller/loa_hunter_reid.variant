@@ -28,7 +28,7 @@
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0011": "al_lightplasmadriver"}
+            "weapons": {"WS0011": "loa_plasmadriver_light"}
         }
     ]
 }

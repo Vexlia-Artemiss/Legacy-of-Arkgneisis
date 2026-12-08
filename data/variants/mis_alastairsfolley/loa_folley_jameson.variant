@@ -10,9 +10,9 @@
         "autofire": true,
         "mode": "LINKED",
         "weapons": {
-            "WS0001": "loa_er",
-            "WS0002": "loa_er",
-            "WS0003": "loa_er"
+            "WS0001": "loa_electron_rifle",
+            "WS0002": "loa_electron_rifle",
+            "WS0003": "loa_electron_rifle"
         }
     }],
     "wings": [

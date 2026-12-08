@@ -24,15 +24,15 @@
       "autofire": false,
       "mode": "LINKED",
       "weapons": {
-        "WS0004": "loa_siegecannon_v"
+        "WS0004": "loa_siegecannon_victoria"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0002": "al_bullpup",
-        "WS0009": "al_bullpup"
+        "WS0002": "loa_bullpup_ac",
+        "WS0009": "loa_bullpup_ac"
       }
     },
     {
@@ -48,8 +48,8 @@
       "mode": "LINKED",
       "weapons": {
         "WS0003": "loa_flashlight",
-        "WS0006": "loa_er",
-        "WS0007": "loa_er",
+        "WS0006": "loa_electron_rifle",
+        "WS0007": "loa_electron_rifle",
         "WS0010": "loa_flashlight"
       }
     }

@@ -22,16 +22,16 @@
             "autofire": false,
             "mode": "ALTERNATING",
             "weapons": {
-                "WS0008": "al_rod",
-                "WS0009": "al_rod"
+                "WS0008": "loa_rod_miss",
+                "WS0009": "loa_rod_miss"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0006": "al_bongo",
-                "WS0007": "al_bongo"
+                "WS0006": "loa_bongo",
+                "WS0007": "loa_bongo"
             }
         },
         {

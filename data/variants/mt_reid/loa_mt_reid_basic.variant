@@ -36,7 +36,7 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0011": "al_bongo"
+        "WS0011": "loa_bongo"
       }
     }
   ],

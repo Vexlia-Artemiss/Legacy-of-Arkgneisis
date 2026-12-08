@@ -11,7 +11,7 @@
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0001": "loa_er"}
+            "weapons": {"WS0001": "loa_electron_rifle"}
         },
         {
             "autofire": false,

@@ -22,7 +22,7 @@
         "WS0016": "loa_mosaic_torpedo",
         "WS0017": "loa_mosaic_torpedo",
         "WS0018": "loa_mosaic_torpedo",
-        "WS0043": "al_nuclearburstcannon"
+        "WS0043": "loa_siegecannon_burst"
       }
     },
     {
@@ -51,13 +51,13 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0006": "al_lightplasmadriver",
-        "WS0007": "al_lightplasmadriver",
-        "WS0008": "al_lightplasmadriver",
-        "WS0009": "al_bongo",
-        "WS0010": "al_bongo",
-        "WS0011": "al_bongo",
-        "WS0012": "al_bongo"
+        "WS0006": "loa_plasmadriver_light",
+        "WS0007": "loa_plasmadriver_light",
+        "WS0008": "loa_plasmadriver_light",
+        "WS0009": "loa_bongo",
+        "WS0010": "loa_bongo",
+        "WS0011": "loa_bongo",
+        "WS0012": "loa_bongo"
       }
     }
   ],

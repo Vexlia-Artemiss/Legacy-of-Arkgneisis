@@ -15,8 +15,8 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "al_pelletdriver",
-                "WS0002": "al_pelletdriver",
+                "WS0001": "loa_pelletdriver",
+                "WS0002": "loa_pelletdriver",
                 "WS0008": "loa_can_launcher",
                 "WS0009": "loa_can_launcher",
                 "WS0010": "loa_can_launcher",

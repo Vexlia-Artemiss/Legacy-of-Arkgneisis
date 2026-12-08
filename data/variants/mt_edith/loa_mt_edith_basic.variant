@@ -13,8 +13,8 @@
             "autofire": false,
             "mode": "LINKED",
             "weapons": {
-                "WS0003": "al_monorail",
-                "WS0004": "al_monorail"
+                "WS0003": "loa_mono_railgun",
+                "WS0004": "loa_mono_railgun"
             }
         },
         {

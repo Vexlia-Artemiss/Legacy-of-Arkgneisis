@@ -11,11 +11,11 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0007": "al_pelletcannon",
-                "WS0008": "al_cone",
-                "WS0009": "al_cone",
-                "WS0010": "al_cone",
-                "WS0011": "al_cone"
+                "WS0007": "loa_pelletcannon",
+                "WS0008": "loa_cone_miss",
+                "WS0009": "loa_cone_miss",
+                "WS0010": "loa_cone_miss",
+                "WS0011": "loa_cone_miss"
             }
         },
         {
@@ -30,16 +30,16 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0003": "al_lightplasmadriver",
-                "WS0004": "al_lightplasmadriver"
+                "WS0003": "loa_plasmadriver_light",
+                "WS0004": "loa_plasmadriver_light"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "loa_er",
-                "WS0002": "loa_er"
+                "WS0001": "loa_electron_rifle",
+                "WS0002": "loa_electron_rifle"
             }
         }
     ]

@@ -24,8 +24,8 @@
             "autofire": false,
             "mode": "ALTERNATING",
             "weapons": {
-                "WS0001": "al_rod",
-                "WS0002": "al_rod"
+                "WS0001": "loa_rod_miss",
+                "WS0002": "loa_rod_miss"
             }
         },
         {

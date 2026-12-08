@@ -21,14 +21,14 @@
             "autofire": false,
             "mode": "ALTERNATING",
             "weapons": {
-                "WS0009": "al_string",
-                "WS0010": "al_string"
+                "WS0009": "loa_string_miss",
+                "WS0010": "loa_string_miss"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0004": "al_pelletgun"}
+            "weapons": {"WS0004": "loa_pelletgun"}
         },
         {
             "autofire": true,

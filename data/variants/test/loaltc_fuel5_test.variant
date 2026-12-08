@@ -14,12 +14,12 @@
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0001": "al_lightplasmadriver"}
+            "weapons": {"WS0001": "loa_plasmadriver_light"}
         },
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0011": "loa_er"}
+            "weapons": {"WS0011": "loa_electron_rifle"}
         }
     ]
 }

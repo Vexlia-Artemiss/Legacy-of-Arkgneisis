@@ -11,16 +11,16 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0010": "al_heavyplasmadriver",
-                "WS0011": "al_heavyplasmadriver"
+                "WS0010": "loa_plasmadriver_heavy",
+                "WS0011": "loa_plasmadriver_heavy"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0004": "loa_heavyionpike",
-                "WS0006": "loa_heavyionpike"
+                "WS0004": "loa_ionpike_heavy",
+                "WS0006": "loa_ionpike_heavy"
             }
         },
         {
@@ -35,8 +35,8 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "al_bongo",
-                "WS0002": "al_bongo"
+                "WS0001": "loa_bongo",
+                "WS0002": "loa_bongo"
             }
         }
     ]

@@ -1,9 +1,9 @@
 {			
 	"masterVersionFile":"https://raw.githubusercontent.com/Vexlia-Artemiss/Legacy-of-Arkgneisis/refs/heads/main/legacyofarkgneisis.version",
-	"directDownloadURL":"https://github.com/Vexlia-Artemiss/Indies-Expansion-Voidship-Start/releases/latest/download/Voidfaring_Hubship_Start.zip",
-	"changelogURL": "https://raw.githubusercontent.com/Vexlia-Artemiss/Legacy-of-Arkgneisis/refs/heads/main/changelog.txt",
+	#"directDownloadURL":"https://github.com/Vexlia-Artemiss/Indies-Expansion-Voidship-Start/releases/latest/download/Voidfaring_Hubship_Start.zip",
+	#"changelogURL": "https://raw.githubusercontent.com/Vexlia-Artemiss/Legacy-of-Arkgneisis/refs/heads/main/changelog.txt",
 	"modName":"Legacy of Arkgneisis",
-	"modThreadId":13667,
+	#"modThreadId":13667,
 	"modVersion":
 	{
 		"major":2,

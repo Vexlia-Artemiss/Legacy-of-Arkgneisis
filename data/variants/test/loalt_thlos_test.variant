@@ -72,8 +72,8 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0017": "loa_her",
-                "WS0018": "loa_her"
+                "WS0017": "loa_electron_rifle_heavy",
+                "WS0018": "loa_electron_rifle_heavy"
             }
         }
     ]

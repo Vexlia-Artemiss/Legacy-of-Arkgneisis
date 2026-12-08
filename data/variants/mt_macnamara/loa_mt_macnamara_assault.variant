@@ -24,10 +24,10 @@
       "autofire": false,
       "mode": "ALTERNATING",
       "weapons": {
-        "WS0008": "al_string",
-        "WS0009": "al_string",
-        "WS0010": "al_string",
-        "WS0011": "al_string"
+        "WS0008": "loa_string_miss",
+        "WS0009": "loa_string_miss",
+        "WS0010": "loa_string_miss",
+        "WS0011": "loa_string_miss"
       }
     },
     {

@@ -19,9 +19,9 @@
   ],
   "builtInWeapons": {
     "WS0001": "al_deco_duke",
-    "WS0002": "al_bongo_f",
-    "WS0003": "al_pelletgun_f",
-    "WS0004": "al_rod_f"
+    "WS0002": "loa_bongo_f",
+    "WS0003": "loa_pelletgun_f",
+    "WS0004": "loa_rod_miss_f"
   },
   "builtInMods": [
     "loa_closeairsupport_fake"

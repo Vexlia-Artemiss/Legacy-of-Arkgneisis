@@ -14,22 +14,22 @@
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0007": "al_monorail"}
+            "weapons": {"WS0007": "loa_mono_railgun"}
         },
         {
             "autofire": false,
             "mode": "ALTERNATING",
             "weapons": {
-                "WS0001": "al_string",
-                "WS0002": "al_string"
+                "WS0001": "loa_string_miss",
+                "WS0002": "loa_string_miss"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0008": "al_lightplasmadriver",
-                "WS0009": "al_lightplasmadriver"
+                "WS0008": "loa_plasmadriver_light",
+                "WS0009": "loa_plasmadriver_light"
             }
         }
     ]

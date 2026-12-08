@@ -16,26 +16,26 @@
         {
             "autofire": false,
             "mode": "LINKED",
-            "weapons": {"WS0043": "al_nuclearburstcannon"}
+            "weapons": {"WS0043": "loa_siegecannon_burst"}
         },
         {
             "autofire": false,
             "mode": "ALTERNATING",
             "weapons": {
-                "WS0013": "al_rod",
-                "WS0014": "al_rod",
-                "WS0015": "al_rod",
-                "WS0016": "al_rod",
-                "WS0017": "al_rod",
-                "WS0018": "al_rod"
+                "WS0013": "loa_rod_miss",
+                "WS0014": "loa_rod_miss",
+                "WS0015": "loa_rod_miss",
+                "WS0016": "loa_rod_miss",
+                "WS0017": "loa_rod_miss",
+                "WS0018": "loa_rod_miss"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "al_heavyplasmadriver",
-                "WS0002": "al_heavyplasmadriver"
+                "WS0001": "loa_plasmadriver_heavy",
+                "WS0002": "loa_plasmadriver_heavy"
             }
         },
         {
@@ -51,9 +51,9 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0006": "al_bongo",
-                "WS0007": "al_bongo",
-                "WS0008": "al_bongo",
+                "WS0006": "loa_bongo",
+                "WS0007": "loa_bongo",
+                "WS0008": "loa_bongo",
                 "WS0009": "loa_flashlight",
                 "WS0010": "loa_flashlight",
                 "WS0011": "flak",

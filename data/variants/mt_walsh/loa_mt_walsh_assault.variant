@@ -11,12 +11,12 @@
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0001": "loa_her"}
+            "weapons": {"WS0001": "loa_electron_rifle_heavy"}
         },
         {
             "autofire": false,
             "mode": "LINKED",
-            "weapons": {"WS0004": "loa_siegecannon_w"}
+            "weapons": {"WS0004": "loa_siegecannon_walsh"}
         },
         {
             "autofire": true,

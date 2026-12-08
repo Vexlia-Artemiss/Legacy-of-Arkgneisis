@@ -18,16 +18,16 @@
             "autofire": false,
             "mode": "ALTERNATING",
             "weapons": {
-                "WS0008": "al_cone",
-                "WS0009": "al_cone"
+                "WS0008": "loa_cone_miss",
+                "WS0009": "loa_cone_miss"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0004": "al_pelletdriver",
-                "WS0005": "al_pelletdriver"
+                "WS0004": "loa_pelletdriver",
+                "WS0005": "loa_pelletdriver"
             }
         },
         {

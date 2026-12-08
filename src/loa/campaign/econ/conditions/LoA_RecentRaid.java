@@ -76,23 +76,23 @@ public class LoA_RecentRaid extends BaseHazardCondition implements MarketImmigra
         float opad = 10f;
 
         if (Global.CODEX_TOOLTIP_MODE) {
-            tooltip.addPara("A penalty to stability that goes down by %s point every three months.",
+            tooltip.addPara("A penalty to stability that goes down by %s point every two months.",
                     opad, Misc.getHighlightColor(),
                     "" + (int) STABILITY_PENALTY_PER_LEVEL);
-            tooltip.addPara("A penalty to accessibility that goes down by %s points every three months.",
+            tooltip.addPara("A penalty to accessibility that goes down by %s points every two months.",
                     opad, Misc.getHighlightColor(),
                     "" + (int) ACCESSIBILITY_PENALTY_PER_LEVEL);
-            tooltip.addPara("A penalty to population growth that goes down by %s points every three months.",
+            tooltip.addPara("A penalty to population growth that goes down by %s points every two months.",
                     opad, Misc.getHighlightColor(),
                     "" + (int) POP_GROWTH_PENALTY_PER_LEVEL);
         } else {
-            tooltip.addPara("%s stability. Goes down by %s point every three months.",
+            tooltip.addPara("%s stability. Goes down by %s point every two months.",
                     opad, Misc.getHighlightColor(),
                     "-" + (int) STABILITY_PENALTY_PER_LEVEL*penalty, "" + (int) STABILITY_PENALTY_PER_LEVEL);
-            tooltip.addPara("%s accessibility. Goes down by %s points every three months.",
+            tooltip.addPara("%s accessibility. Goes down by %s points every two months.",
                     opad, Misc.getHighlightColor(),
                     "-" + (int) ACCESSIBILITY_PENALTY_PER_LEVEL*penalty, "" + (int) ACCESSIBILITY_PENALTY_PER_LEVEL);
-            tooltip.addPara("%s population growth. Goes down by %s points every three months.",
+            tooltip.addPara("%s population growth. Goes down by %s points every two months.",
                     opad, Misc.getHighlightColor(),
                     "-" + (int) POP_GROWTH_PENALTY_PER_LEVEL, "" + (int) POP_GROWTH_PENALTY_PER_LEVEL);
 
@@ -106,7 +106,7 @@ public class LoA_RecentRaid extends BaseHazardCondition implements MarketImmigra
 
     }
 
-    public static float DECREASE_DAYS = 10f;
+    public static float DECREASE_DAYS = 60f;
 
     protected int penalty = 3;
     protected float untilDecrease = DECREASE_DAYS;

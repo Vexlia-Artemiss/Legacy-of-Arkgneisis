@@ -1,8 +1,8 @@
 {
-  "id": "LegacyOfArkgneisis",
+  "id": "loa",
   "name": "Legacy of Arkgneisis",
   "author": "Vexlia Artemiss, Purple Nebula (original by Gwyvern)",
-  "version": "v2.0a",
+  "version": "2.0.0",
   "description": "Adds the Anarakis Reparations Society, a band of privateers playing soldier in fast and fragile hulls of striking blue.",
   "gameVersion": "0.98.5a-RC8",
   "jars": [
@@ -18,7 +18,7 @@
     {
         "id": "MagicLib",
         "name": "MagicLib",
-        #"version": "0.34"
+        "version": "1.6.3"
     },
 	{
         "id": "shaderLib",

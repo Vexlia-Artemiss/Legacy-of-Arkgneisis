@@ -19,18 +19,18 @@
         {
             "autofire": false,
             "mode": "LINKED",
-            "weapons": {"WS0043": "al_nuclearburstcannon"}
+            "weapons": {"WS0043": "loa_siegecannon_burst"}
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0003": "al_pelletgun",
-                "WS0004": "al_pelletgun",
-                "WS0005": "al_pelletgun",
-                "WS0006": "al_monorail",
-                "WS0007": "al_monorail",
-                "WS0008": "al_monorail"
+                "WS0003": "loa_pelletgun",
+                "WS0004": "loa_pelletgun",
+                "WS0005": "loa_pelletgun",
+                "WS0006": "loa_mono_railgun",
+                "WS0007": "loa_mono_railgun",
+                "WS0008": "loa_mono_railgun"
             }
         },
         {
@@ -49,8 +49,8 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0009": "al_lightplasmadriver",
-                "WS0010": "al_lightplasmadriver",
+                "WS0009": "loa_plasmadriver_light",
+                "WS0010": "loa_plasmadriver_light",
                 "WS0011": "flak",
                 "WS0012": "flak"
             }

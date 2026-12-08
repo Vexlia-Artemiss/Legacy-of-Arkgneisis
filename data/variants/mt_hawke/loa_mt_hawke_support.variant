@@ -15,20 +15,20 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0001": "al_pelletgun",
-        "WS0002": "al_pelletgun",
-        "WS0005": "al_string",
-        "WS0006": "al_string",
-        "WS0007": "al_string",
-        "WS0008": "al_string"
+        "WS0001": "loa_pelletgun",
+        "WS0002": "loa_pelletgun",
+        "WS0005": "loa_string_miss",
+        "WS0006": "loa_string_miss",
+        "WS0007": "loa_string_miss",
+        "WS0008": "loa_string_miss"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0003": "loa_er",
-        "WS0004": "loa_er"
+        "WS0003": "loa_electron_rifle",
+        "WS0004": "loa_electron_rifle"
       }
     }
   ],

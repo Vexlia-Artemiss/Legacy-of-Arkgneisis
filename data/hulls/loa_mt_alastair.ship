@@ -89,7 +89,7 @@
 	"MS4": "al_deco_ala_missileshadow_right",
 	"MS5": "al_deco_ala_missileshadow_right",
 	"MS6": "al_deco_ala_missileshadow_right",
-    "WS0043": "al_nuclearburstcannon"
+    "WS0043": "loa_siegecannon_burst"
   },
   "builtInWings": [],
   "center": [

@@ -172,8 +172,8 @@
 	"priorityWeapons":{
 		"tags":[],
 		"weapons":[
-		"al_rod",
-		"al_string",
+		"loa_rod_miss",
+		"loa_string_miss",
 		"loa_can_launcher",
 		"loa_needle",
 		"loa_mosaic_torpedo",

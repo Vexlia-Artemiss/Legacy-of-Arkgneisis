@@ -22,41 +22,41 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "al_pelletgun",
-                "WS0006": "al_pelletgun",
+                "WS0001": "loa_pelletgun",
+                "WS0006": "loa_pelletgun",
                 "WS0007": "heavymauler",
                 "WS0008": "heavymauler",
-                "WS0013": "al_pelletgun",
-                "WS0016": "al_pelletgun",
+                "WS0013": "loa_pelletgun",
+                "WS0016": "loa_pelletgun",
                 "WS0019": "heavymauler",
                 "WS0020": "heavymauler",
-                "WS0021": "al_pelletgun",
-                "WS0026": "al_string",
-                "WS0027": "al_string",
-                "WS0028": "al_string",
-                "WS0029": "al_string"
+                "WS0021": "loa_pelletgun",
+                "WS0026": "loa_string_miss",
+                "WS0027": "loa_string_miss",
+                "WS0028": "loa_string_miss",
+                "WS0029": "loa_string_miss"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0004": "al_monorail",
-                "WS0005": "al_monorail",
-                "WS0017": "al_monorail",
-                "WS0018": "al_monorail"
+                "WS0004": "loa_mono_railgun",
+                "WS0005": "loa_mono_railgun",
+                "WS0017": "loa_mono_railgun",
+                "WS0018": "loa_mono_railgun"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0002": "al_bongo",
-                "WS0003": "al_bongo",
-                "WS0009": "al_bongo",
-                "WS0010": "al_bongo",
-                "WS0011": "al_bongo",
-                "WS0012": "al_bongo",
+                "WS0002": "loa_bongo",
+                "WS0003": "loa_bongo",
+                "WS0009": "loa_bongo",
+                "WS0010": "loa_bongo",
+                "WS0011": "loa_bongo",
+                "WS0012": "loa_bongo",
                 "WS0014": "dualflak",
                 "WS0015": "dualflak"
             }

@@ -62,7 +62,7 @@
   ],
   "builtInWeapons": {
     "GLOW": "al_victoria_glow",
-    "WS0004": "loa_siegecannon_v",
+    "WS0004": "loa_siegecannon_victoria",
     "WS0005": "loa_blinker",
     "WS0012": "loa_blinker",
     "WS0013": "loa_blinker",

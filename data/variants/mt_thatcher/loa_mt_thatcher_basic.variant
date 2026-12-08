@@ -17,8 +17,8 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0004": "loa_heavyionpike",
-        "WS0007": "loa_heavyionpike"
+        "WS0004": "loa_ionpike_heavy",
+        "WS0007": "loa_ionpike_heavy"
       }
     },
     {

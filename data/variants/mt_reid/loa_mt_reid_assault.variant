@@ -34,7 +34,7 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0011": "loa_er"
+        "WS0011": "loa_electron_rifle"
       }
     }
   ],

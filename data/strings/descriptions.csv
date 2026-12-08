@@ -322,21 +322,21 @@ al_cauldron,WEAPON,"A rough and ready upscaling of the Pot type Spread Mortar, t
 
 While the Cauldron is functionally identical to its smaller siblings, the volumetric increase in gel to be fired was accompanied by a disproportionate increase in volatility, requiring a much longer run-up for the piston and making the weapon impractical for modular construction. The very same increase in volatility also made handling the gel before firing extremely dangerous, further restricting the weapon's use to ships with large enough autoforge vats to produce ammunition on the fly.",Close Support,,,,
 ,,,,,,,
-loa_siegecannon_l,WEAPON,"A low-energy coilgun that fires crude, prefabricated fission warheads. The warheads are equipped with limited guidance for minor course corrections at extreme range, as long as a target is locked before firing.",Strike,,,,
+loa_siegecannon_lyons,WEAPON,"A low-energy coilgun that fires crude, prefabricated fission warheads. The warheads are equipped with limited guidance for minor course corrections at extreme range, as long as a target is locked before firing.",Strike,,,,
 ,,,,,,,
-loa_siegecannon_v,WEAPON,"A low-energy coilgun that fires crude, prefabricated fission warheads. The warheads are equipped with limited guidance for minor course corrections at extreme range, as long as a target is locked before firing.",Strike,,,,
+loa_siegecannon_victoria,WEAPON,"A low-energy coilgun that fires crude, prefabricated fission warheads. The warheads are equipped with limited guidance for minor course corrections at extreme range, as long as a target is locked before firing.",Strike,,,,
 ,,,,,,,
-loa_siegecannon_w,WEAPON,"A low-energy coilgun that fires crude, prefabricated fission warheads. The warheads are equipped with limited guidance for minor course corrections at extreme range, as long as a target is locked before firing.",Strike,,,,
+loa_siegecannon_walsh,WEAPON,"A low-energy coilgun that fires crude, prefabricated fission warheads. The warheads are equipped with limited guidance for minor course corrections at extreme range, as long as a target is locked before firing.",Strike,,,,
 ,,,,,,,
-al_nuclearcannon,WEAPON,"A low-energy coilgun that fires crude, prefabricated fission warheads. The warheads are equipped with limited guidance for minor course corrections at extreme range, as long as a target is locked before firing.",Strike,,,,
+loa_siegecannon_hidden,WEAPON,"A low-energy coilgun that fires crude, prefabricated fission warheads. The warheads are equipped with limited guidance for minor course corrections at extreme range, as long as a target is locked before firing.",Strike,,,,
 ,,,,,,,
-al_nuclearlauncher,WEAPON,"A low-energy coilgun that fires crude, prefabricated fission warheads. The warheads are equipped with limited guidance for minor course corrections at extreme range, as long as a target is locked before firing. This version posesses limited ammo.",Strike,,,,
+loa_siegecannon_small_hidden,WEAPON,"A low-energy coilgun that fires crude, prefabricated fission warheads. The warheads are equipped with limited guidance for minor course corrections at extreme range, as long as a target is locked before firing. This version posesses limited ammo.",Strike,,,,
 ,,,,,,,
-al_nuclearburstcannon,WEAPON,"A low-energy coilgun that fires crude, prefabricated fission warheads. The warheads are equipped with limited guidance for minor course corrections at extreme range, as long as a target is locked before firing. This version has expanded ammunition capacity and larger ordinance fabricators to stock them.",Strike,,,,
+loa_siegecannon_burst,WEAPON,"A low-energy coilgun that fires crude, prefabricated fission warheads. The warheads are equipped with limited guidance for minor course corrections at extreme range, as long as a target is locked before firing. This version has expanded ammunition capacity and larger ordinance fabricators to stock them.",Strike,,,,
 ,,,,,,,
 #============= MISSILES ===================,,,,,,,
 ,,,,,,,
-al_rod,WEAPON,"This fully enclosed missile launcher programs its ammunition with a ballistic trajectory prior to launch, allowing it to fire otherwise un-guided ordinance in all directions.",Close Support,,,,
+loa_rod_miss,WEAPON,"This fully enclosed missile launcher programs its ammunition with a ballistic trajectory prior to launch, allowing it to fire otherwise un-guided ordinance in all directions.",Close Support,,,,
 ,,,,,,,
 loa_mosaic_torpedo,WEAPON,"Nicknamed for the intricate grid of tungsten blocks that sit just underneath its outer sheath. The Mosaic is a crude fission warhead rigged to detonate a ways distant from its target, showering it in atomic fire and molten fragments in equal measure. Though an uncommon occurance, the delicate mechanisms that make this weapon possible tend not to trigger properly when jostled by direct impacts.",Strike,,,,
 ,,,,,,,
@@ -344,7 +344,7 @@ al_sphere,WEAPON,"Little more than an armored gyroscope propelled by a tiny magn
 ,,,,,,,
 loa_can_launcher,WEAPON,"An anti-shield missile system consisting of a self-aiming disposable launcher and a set of inert-mass impactors. At a glance it seems a bit redundant but the first stage essentially serves to aim the actual missiles, which posess only corrective guidance.",Close Support,,,,
 ,,,,,,,
-al_string,WEAPON,"Named for the thread of nano-wire that trails behind it from the mothership, A swarm of string missiles is designed to seek out a target's engines and ram them, allowing a high-voltage surge of electricity to be sent from the mothership to the point of impact, disrupting the operation of any equipment local to the impact site in a manner similar to many Ion weapons.",Support,,,,
+loa_string_miss,WEAPON,"Named for the thread of nano-wire that trails behind it from the mothership, A swarm of string missiles is designed to seek out a target's engines and ram them, allowing a high-voltage surge of electricity to be sent from the mothership to the point of impact, disrupting the operation of any equipment local to the impact site in a manner similar to many Ion weapons.",Support,,,,
 ,,,,,,,
 loa_needle,WEAPON,"An unusual, low-cost, missile-based point defense weapon capable of intercepting hostile ordinance at long ranges, provided the missile's inconsistent tracking algorithms hold up.",Point Defense,,,,
 ,,,,,,,
@@ -360,21 +360,26 @@ loa_gigaton,WEAPON,"This monolith of a gun is a generously scaled-up example of 
 ,,,,,,,
 #============ PELLET GUNS =================,,,,,,,
 ,,,,,,,
-al_pelletdriver,WEAPON,"Essentially a miniaturized Pellet Gun, no small feat in its own right given the manufacturing requirements, for use on smaller weapon mounts. Lacking the capacitance of its cousins, the Micro Pellet Gun's primary selling point is accelerated firing cycle.
+loa_pelletdriver,WEAPON,"Essentially a miniaturized Pellet Gun, no small feat in its own right given the manufacturing requirements, for use on smaller weapon mounts. Lacking the capacitance of its cousins, the Micro Pellet Gun's primary selling point is accelerated firing cycle.
 
 Due to the absence of autoforge compliant production chips, the micro-coils that make up the bulk of this weapon can only be manufactured at the most advanced facilities, as a result, part canibbalization is standard practice, making these guns fairly uncommon.",Close Support,,,,
-al_pelletgun,WEAPON,"Operating under the basic principles of a coilgun, the Pellet Gun fires minimal mass at maximal velocity, producing sufficient magnetic shear to rip a 'pellet' into its constituent particles before exiting the barrel at a signifigant fraction of C. While this technically makes it a particle weapon, the resulting stream carries too little heat to be properly classified as an energy weapon, and it is much more effective against shields than anything else.
+loa_pelletgun,WEAPON,"Operating under the basic principles of a coilgun, the Pellet Gun fires minimal mass at maximal velocity, producing sufficient magnetic shear to rip a 'pellet' into its constituent particles before exiting the barrel at a signifigant fraction of C. While this technically makes it a particle weapon, the resulting stream carries too little heat to be properly classified as an energy weapon, and it is much more effective against shields than anything else.
 
 Due to the absence of autoforge compliant production chips, the micro-coils that make up the bulk of this weapon can only be manufactured at the most advanced facilities, as a result, part canibbalization is standard practice, making these guns fairly uncommon.",Close Support,,,,
-al_pelletcannon,WEAPON,"A massive, ultra-dense rail of magnetic coils allows the Pellet Cannon to apply the same levels of force wielded by its cousins, to a far heavier mass, resulting in a relativistic jet capable of dealing ruinous damage to shields. Despite these immense energies, this weapon is relatively lacking against armor compared to more standard forms of mass driver.
+loa_pelletcannon,WEAPON,"A massive, ultra-dense rail of magnetic coils allows the Pellet Cannon to apply the same levels of force wielded by its cousins, to a far heavier mass, resulting in a relativistic jet capable of dealing ruinous damage to shields. Despite these immense energies, this weapon is relatively lacking against armor compared to more standard forms of mass driver.
 
 Due to the absence of autoforge compliant production chips, the micro-coils that make up the bulk of this weapon can only be manufactured at the most advanced facilities, as a result, part canibbalization is standard practice, making these guns fairly uncommon.",Close Support,,,,
 ,,,,,,,
 #========= ELECTRON RIFLES ================,,,,,,,
 ,,,,,,,
-loa_er,WEAPON,"A free-electron blaster with generous engineering tolerances, notorious for slipping through cracks in armor, though not so much for making them. Integrated sensors and a robust servo assembly also allow this weapon to serve as viable point defense.",Multipurpose,,,,
+loa_electron_rifle,WEAPON,"A free-electron blaster with generous engineering tolerances, notorious for slipping through cracks in armor, though not so much for making them. Integrated sensors and a robust servo assembly also allow this weapon to serve as viable point defense.",Multipurpose,,,,
 ,,,,,,,
-loa_her,WEAPON,"An upscaled version of the Electron Rifle, though inefficient against shields and armor, its raw damage output is hard to ignore. Integrated sensors and a robust servo assembly also allow this weapon to serve as viable point defense.",Multipurpose,,,,
+loa_electron_rifle_heavy,WEAPON,"An upscaled version of the Electron Rifle, though inefficient against shields and armor, its raw damage output is hard to ignore. Integrated sensors and a robust servo assembly also allow this weapon to serve as viable point defense.",Multipurpose,,,,
+,,,,,,,
+#Fighter versions,,,,,,,
+loa_electron_repeater_f,WEAPON,Rapid fire free-electron blaster designed to saturate the target with a volley of low power charges. Ideal for limited capacity hulls of fighters.,,,,,
+loa_electron_rifle_f,WEAPON,"Miniaturized version of standard Electron Rifle optimised for work on fighter hulls.
+Still notorious for slipping through cracks in armor but operates on severely reduced range making fighter vulnerable to point defence weaponry.",,,,,
 ,,,,,,,
 #======== HYPERSPACE WEAPONS ==============,,,,,,,
 ,,,,,,,
@@ -392,42 +397,42 @@ loa_zapflak,WEAPON,"An unusual form of coilgun firing plasma coils as ammunition
 ,,,,,,,
 #============ BULLDOG GUNS ================,,,,,,,
 ,,,,,,,
-al_bullpup,WEAPON,"A reliable autocannon utilizing an unusual mid-bore loading action, the Bullpup scales down the success of the Bulldog into a more compact frame.
+loa_bullpup_ac,WEAPON,"A reliable autocannon utilizing an unusual mid-bore loading action, the Bullpup scales down the success of the Bulldog into a more compact frame.
 
 The origin of the Bulldog and by extension the Bullpup is a matter of some contention. They are typically constructed by otherwise unrelated standalone parts produced at an autoforge and assembled manually, leading many to believe they are an improvisation by the Anarakis Reparations Society. Scattered and infrequent scraps of evidence however, point to the posibility of these weapons seeing widespread use since the early days of the Domain. Due to the unreliable nature of salvaged datacores however, insufficient data exists to draw any real conclusions.",Close Support,,,,
-al_bulldog,WEAPON,"An autocannon utilizing an unusual, but robust mid-bore loading action, long barrels ensure decent accuracy within its engagement envelope and high explosive ammunition makes it most suited for steadily stripping armor off of a target.
+loa_bulldog_ac,WEAPON,"An autocannon utilizing an unusual, but robust mid-bore loading action, long barrels ensure decent accuracy within its engagement envelope and high explosive ammunition makes it most suited for steadily stripping armor off of a target.
 
 The origin of the Bulldog and by extension the Bullpup is a matter of some contention. They are typically constructed by otherwise unrelated standalone parts produced at an autoforge and assembled manually, leading many to believe they are an improvisation by the Anarakis Reparations Society. Scattered and infrequent scraps of evidence however, point to the posibility of these weapons seeing widespread use since the early days of the Domain. Due to the unreliable nature of salvaged datacores however, insufficient data exists to draw any real conclusions.",Close Support,,,,
 ,,,,,,,
 #============== BONGO GUNS ================,,,,,,,
 ,,,,,,,
-al_bongo,WEAPON,"Named for its compact, cyllindrical shape, the Bongo is a point defense weapon consisitng of a tightly packed cluster of small-calibre guns that quickly saturate a cone of space with gunfire. The small shells shred missiles and occasionally lodge themselves into the more delicate portions of external equipment like guns and engines.
+loa_bongo,WEAPON,"Named for its compact, cyllindrical shape, the Bongo is a point defense weapon consisitng of a tightly packed cluster of small-calibre guns that quickly saturate a cone of space with gunfire. The small shells shred missiles and occasionally lodge themselves into the more delicate portions of external equipment like guns and engines.
 
 Due to the simplicity of its construction and the undeniability of its efficacy against hostile missiles, the Bongo and its big brother the Bass Drum are some of the few weapons employed by the Reparations Society that have seen widespread use throughout the sector at large.",Point Defense,,,,
-al_bass,WEAPON,"A rather bluntly upscaled Bongo, the Bass Drum simply houses more guns in a bulkier frame, creating a veritable wall of gunfire that only the sturdiest of missiles can hope to survive. Effectiveness against small, armored targets like fighters remains marginal.
+loa_bass,WEAPON,"A rather bluntly upscaled Bongo, the Bass Drum simply houses more guns in a bulkier frame, creating a veritable wall of gunfire that only the sturdiest of missiles can hope to survive. Effectiveness against small, armored targets like fighters remains marginal.
 
 Due to the simplicity of its construction and the undeniability of its efficacy against hostile missiles, the Bass Drum and its little brother the Bongo are some of the few weapons employed by the Reparations Society that have seen widespread use throughout the sector at large.",Point Defense,,,,
 ,,,,,,,
 #======PLASMA DRIVER GUNS ==============,,,,,,,
 ,,,,,,,
-al_lightplasmadriver,WEAPON,"Operating under the same principles as a railgun with only a microscopic distance between its rails, the Light Plasma Driver accelerates a short stream of pre-heated plasma to near light speed, burning through light armor and other small targets at close to medium ranges.",Point Defense,,,,
+loa_plasmadriver_light,WEAPON,"Operating under the same principles as a railgun with only a microscopic distance between its rails, the Light Plasma Driver accelerates a short stream of pre-heated plasma to near light speed, burning through light armor and other small targets at close to medium ranges.",Point Defense,,,,
 ,,,,,,,
-al_plasmadriver,WEAPON,"With the addition of a second, longer barrel to distribute heat between, the Plasma driver provides notable increases to both range and rate of fire over its smaller cousin. The rigid construction of the housing does not allow the barrels to converge however, making this weapon useless for point defense.",Assault,,,,
+loa_plasmadriver,WEAPON,"With the addition of a second, longer barrel to distribute heat between, the Plasma driver provides notable increases to both range and rate of fire over its smaller cousin. The rigid construction of the housing does not allow the barrels to converge however, making this weapon useless for point defense.",Assault,,,,
 ,,,,,,,
-al_heavyplasmadriver,WEAPON,"Utilizing larger internal holding tanks for plasma, and heavier barrels to propel it, this version of the plasma driver is capable of quickly melting through medium to heavy armor at fair distances.",Assault,,,,
+loa_plasmadriver_heavy,WEAPON,"Utilizing larger internal holding tanks for plasma, and heavier barrels to propel it, this version of the plasma driver is capable of quickly melting through medium to heavy armor at fair distances.",Assault,,,,
 ,,,,,,,
-al_plasmabuster,WEAPON,"Feeding off of an integrated capacitor, the Plasma Buster is capable of processing vast ammounts of plasma over a very short period of time, burning through some of the heaviest armor available. Feeding the weapon requires more plasma than can be reasonably generated during combat, so it relies on a group of large holding tanks that must be refilled after the battle is over.",Strike,,,,
+loa_plasmabuster,WEAPON,"Feeding off of an integrated capacitor, the Plasma Buster is capable of processing vast ammounts of plasma over a very short period of time, burning through some of the heaviest armor available. Feeding the weapon requires more plasma than can be reasonably generated during combat, so it relies on a group of large holding tanks that must be refilled after the battle is over.",Strike,,,,
 ,,,,,,,
 #========= SHIELD PIKE WEAPONS ============,,,,,,,
 ,,,,,,,
 loa_ionpike,WEAPON,A suspiciously esoteric weapon by Society standards. The Shield Pike emits streams of unstable heavy ions which produce volatile interactions with shield systems.,Support,,,,
-loa_heavyionpike,WEAPON,"Effectively a scaled up Shield Pike, the Shield Lance boasts elevated effect against shields at dramatically improved ranges. Parts for these strange weapons are largely custom and hand-made, making examples infrequent at best.",Close Support,,,,
+loa_ionpike_heavy,WEAPON,"Effectively a scaled up Shield Pike, the Shield Lance boasts elevated effect against shields at dramatically improved ranges. Parts for these strange weapons are largely custom and hand-made, making examples infrequent at best.",Close Support,,,,
 ,,,,,,,
 #======== MONOGRAM WEAPONS =============,,,,,,,
 ,,,,,,,
-al_monorail,WEAPON,"Utilizing lightweight linear rails, this otherwise standard railgun accelerates a flurry of single-gram metalglass armatures over vast distances. The kinetic energy of each shell is mediocre, but the weapon's lax operating costs allow it to pepper targets from a safe distance without breaking the flux banks.",Close Support,,,,
+loa_mono_railgun,WEAPON,"Utilizing lightweight linear rails, this otherwise standard railgun accelerates a flurry of single-gram metalglass armatures over vast distances. The kinetic energy of each shell is mediocre, but the weapon's lax operating costs allow it to pepper targets from a safe distance without breaking the flux banks.",Close Support,,,,
 ,,,,,,,
-al_heavymonorail2,WEAPON,A long range combination assault/support weapon which dramatically upscales the principles of the Monogram Railgun to release an unrelenting barrage of lightweight projectiles at long range.,Multi Purpose,,,,
+loa_mono_railgun_heavy,WEAPON,A long range combination assault/support weapon which dramatically upscales the principles of the Monogram Railgun to release an unrelenting barrage of lightweight projectiles at long range.,Multi Purpose,,,,
 ,,,,,,,
 #========= INCENDIARY WEAPONS ===========,,,,,,,
 ,,,,,,,

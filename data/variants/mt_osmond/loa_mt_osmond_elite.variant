@@ -22,8 +22,8 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0004": "al_pelletdriver",
-                "WS0005": "al_pelletdriver",
+                "WS0004": "loa_pelletdriver",
+                "WS0005": "loa_pelletdriver",
                 "WS0006": "heavyac"
             }
         },

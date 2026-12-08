@@ -10,34 +10,34 @@
         {
             "autofire": false,
             "mode": "LINKED",
-            "weapons": {"WS0021": "loa_siegecannon_l"}
+            "weapons": {"WS0021": "loa_siegecannon_lyons"}
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0013": "al_plasmadriver",
-                "WS0014": "al_plasmadriver"
+                "WS0013": "loa_plasmadriver",
+                "WS0014": "loa_plasmadriver"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0011": "al_pelletgun",
-                "WS0012": "al_pelletgun",
-                "WS0019": "al_string",
-                "WS0020": "al_string"
+                "WS0011": "loa_pelletgun",
+                "WS0012": "loa_pelletgun",
+                "WS0019": "loa_string_miss",
+                "WS0020": "loa_string_miss"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0015": "al_bongo",
-                "WS0016": "al_bongo",
-                "WS0017": "al_bongo",
-                "WS0018": "loa_er"
+                "WS0015": "loa_bongo",
+                "WS0016": "loa_bongo",
+                "WS0017": "loa_bongo",
+                "WS0018": "loa_electron_rifle"
             }
         }
     ],

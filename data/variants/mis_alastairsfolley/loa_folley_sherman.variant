@@ -14,22 +14,22 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0008": "al_pelletdriver",
-                "WS0009": "al_pelletdriver"
+                "WS0008": "loa_pelletdriver",
+                "WS0009": "loa_pelletdriver"
             }
         },
         {
             "autofire": false,
             "mode": "ALTERNATING",
             "weapons": {
-                "WS0001": "al_rod",
-                "WS0002": "al_rod"
+                "WS0001": "loa_rod_miss",
+                "WS0002": "loa_rod_miss"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0007": "loa_er"}
+            "weapons": {"WS0007": "loa_electron_rifle"}
         }
     ]
 }

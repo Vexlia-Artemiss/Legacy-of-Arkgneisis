@@ -24,15 +24,15 @@
       "autofire": false,
       "mode": "ALTERNATING",
       "weapons": {
-        "WS0009": "al_rod",
-        "WS0010": "al_rod"
+        "WS0009": "loa_rod_miss",
+        "WS0010": "loa_rod_miss"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0007": "loa_her"
+        "WS0007": "loa_electron_rifle_heavy"
       }
     },
     {

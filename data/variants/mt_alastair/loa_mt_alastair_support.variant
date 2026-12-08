@@ -15,7 +15,7 @@
         {
             "autofire": false,
             "mode": "LINKED",
-            "weapons": {"WS0043": "al_nuclearburstcannon"}
+            "weapons": {"WS0043": "loa_siegecannon_burst"}
         },
         {
             "autofire": false,
@@ -33,8 +33,8 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "al_heavymonorail2",
-                "WS0002": "al_heavymonorail2"
+                "WS0001": "loa_mono_railgun_heavy",
+                "WS0002": "loa_mono_railgun_heavy"
             }
         },
         {
@@ -44,19 +44,19 @@
                 "WS0003": "heavymauler",
                 "WS0004": "heavymauler",
                 "WS0005": "heavymauler",
-                "WS0006": "al_monorail",
-                "WS0007": "al_monorail",
-                "WS0008": "al_monorail",
-                "WS0009": "al_monorail",
-                "WS0010": "al_monorail"
+                "WS0006": "loa_mono_railgun",
+                "WS0007": "loa_mono_railgun",
+                "WS0008": "loa_mono_railgun",
+                "WS0009": "loa_mono_railgun",
+                "WS0010": "loa_mono_railgun"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0011": "al_bass",
-                "WS0012": "al_bass"
+                "WS0011": "loa_bass",
+                "WS0012": "loa_bass"
             }
         }
     ],

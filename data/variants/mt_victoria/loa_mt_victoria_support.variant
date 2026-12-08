@@ -16,40 +16,40 @@
       "autofire": false,
       "mode": "LINKED",
       "weapons": {
-        "WS0004": "loa_siegecannon_v"
+        "WS0004": "loa_siegecannon_victoria"
       }
     },
     {
       "autofire": false,
       "mode": "ALTERNATING",
       "weapons": {
-        "WS0008": "al_string",
-        "WS0011": "al_string"
+        "WS0008": "loa_string_miss",
+        "WS0011": "loa_string_miss"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0001": "al_pelletgun"
+        "WS0001": "loa_pelletgun"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0002": "al_monorail",
-        "WS0003": "al_bullpup",
-        "WS0009": "al_monorail",
-        "WS0010": "al_bullpup"
+        "WS0002": "loa_mono_railgun",
+        "WS0003": "loa_bullpup_ac",
+        "WS0009": "loa_mono_railgun",
+        "WS0010": "loa_bullpup_ac"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0006": "al_bongo",
-        "WS0007": "al_bongo"
+        "WS0006": "loa_bongo",
+        "WS0007": "loa_bongo"
       }
     }
   ],

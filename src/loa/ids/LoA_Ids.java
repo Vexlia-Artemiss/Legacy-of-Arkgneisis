@@ -9,6 +9,7 @@ import java.util.Set;
 public class LoA_Ids {
 
     public static final String DESC = "_desc"; // Appended to an entity's ID get its descriptions.csv ID
+    public static final String MOD_ID = "loa";
 
     public static class LoA_Categories {
         public static final String CONDITION_ICONS = "loa_conditions";

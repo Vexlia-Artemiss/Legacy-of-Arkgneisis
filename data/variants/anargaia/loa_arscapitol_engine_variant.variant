@@ -21,34 +21,34 @@
             "weapons": {
                 "WS0001": "heavyneedler",
                 "WS0002": "heavyneedler",
-                "WS0009": "al_bulldog",
-                "WS0010": "al_bulldog"
+                "WS0009": "loa_bulldog_ac",
+                "WS0010": "loa_bulldog_ac"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0003": "loa_heavyionpike",
-                "WS0005": "loa_heavyionpike"
+                "WS0003": "loa_ionpike_heavy",
+                "WS0005": "loa_ionpike_heavy"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0013": "al_monorail",
-                "WS0014": "al_monorail"
+                "WS0013": "loa_mono_railgun",
+                "WS0014": "loa_mono_railgun"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0004": "al_bongo",
-                "WS0006": "al_bongo",
-                "WS0007": "al_bongo",
-                "WS0008": "al_bongo"
+                "WS0004": "loa_bongo",
+                "WS0006": "loa_bongo",
+                "WS0007": "loa_bongo",
+                "WS0008": "loa_bongo"
             }
         }
     ]

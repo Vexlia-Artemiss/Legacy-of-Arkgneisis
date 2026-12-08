@@ -16,7 +16,7 @@
       "autofire": false,
       "mode": "LINKED",
       "weapons": {
-        "WS0021": "loa_siegecannon_l"
+        "WS0021": "loa_siegecannon_lyons"
       }
     },
     {
@@ -25,26 +25,26 @@
       "weapons": {
         "WS0013": "heavyneedler",
         "WS0014": "heavyneedler",
-        "WS0019": "al_string",
-        "WS0020": "al_string"
+        "WS0019": "loa_string_miss",
+        "WS0020": "loa_string_miss"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0011": "al_bulldog",
-        "WS0012": "al_bulldog"
+        "WS0011": "loa_bulldog_ac",
+        "WS0012": "loa_bulldog_ac"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0015": "al_bongo",
+        "WS0015": "loa_bongo",
         "WS0016": "loa_flashlight",
         "WS0017": "loa_flashlight",
-        "WS0018": "al_lightplasmadriver"
+        "WS0018": "loa_plasmadriver_light"
       }
     }
   ],

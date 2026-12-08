@@ -11,7 +11,7 @@
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0001": "al_heavymonorail2"}
+            "weapons": {"WS0001": "loa_mono_railgun_heavy"}
         },
         {
             "autofire": false,

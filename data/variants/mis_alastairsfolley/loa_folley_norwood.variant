@@ -13,22 +13,22 @@
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0006": "al_pelletgun"}
+            "weapons": {"WS0006": "loa_pelletgun"}
         },
         {
             "autofire": false,
             "mode": "ALTERNATING",
             "weapons": {
-                "WS0001": "al_rod",
-                "WS0004": "al_rod"
+                "WS0001": "loa_rod_miss",
+                "WS0004": "loa_rod_miss"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0009": "al_string",
-                "WS0010": "al_string"
+                "WS0009": "loa_string_miss",
+                "WS0010": "loa_string_miss"
             }
         }
     ]

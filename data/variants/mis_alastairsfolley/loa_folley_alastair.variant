@@ -11,39 +11,39 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "al_pelletcannon",
-                "WS0002": "al_pelletcannon",
-                "WS0013": "al_cone",
-                "WS0014": "al_cone",
-                "WS0015": "al_cone",
-                "WS0016": "al_cone",
-                "WS0017": "al_cone",
-                "WS0018": "al_cone"
+                "WS0001": "loa_pelletcannon",
+                "WS0002": "loa_pelletcannon",
+                "WS0013": "loa_cone_miss",
+                "WS0014": "loa_cone_miss",
+                "WS0015": "loa_cone_miss",
+                "WS0016": "loa_cone_miss",
+                "WS0017": "loa_cone_miss",
+                "WS0018": "loa_cone_miss"
             }
         },
         {
             "autofire": false,
             "mode": "ALTERNATING",
-            "weapons": {"WS0043": "al_nuclearburstcannon"}
+            "weapons": {"WS0043": "loa_siegecannon_burst"}
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0003": "al_bulldog",
-                "WS0004": "al_bulldog",
-                "WS0005": "al_bulldog"
+                "WS0003": "loa_bulldog_ac",
+                "WS0004": "loa_bulldog_ac",
+                "WS0005": "loa_bulldog_ac"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0006": "al_bongo",
-                "WS0007": "al_lightplasmadriver",
-                "WS0008": "al_lightplasmadriver",
-                "WS0011": "al_bass",
-                "WS0012": "al_bass"
+                "WS0006": "loa_bongo",
+                "WS0007": "loa_plasmadriver_light",
+                "WS0008": "loa_plasmadriver_light",
+                "WS0011": "loa_bass",
+                "WS0012": "loa_bass"
             }
         }
     ],

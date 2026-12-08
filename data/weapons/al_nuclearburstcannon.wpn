@@ -1,5 +1,5 @@
 {
-	"id":"al_nuclearburstcannon",
+	"id":"loa_siegecannon_burst",
 	"specClass":"projectile",
 	"type":"MISSILE",
 	"size":"LARGE",

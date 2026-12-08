@@ -10,24 +10,24 @@
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0001": "al_heavyplasmadriver"}
+            "weapons": {"WS0001": "loa_plasmadriver_heavy"}
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0002": "al_pelletdriver",
-                "WS0003": "al_pelletdriver"
+                "WS0002": "loa_pelletdriver",
+                "WS0003": "loa_pelletdriver"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0004": "al_bongo",
-                "WS0005": "al_bongo",
-                "WS0009": "al_bongo",
-                "WS0010": "al_bongo"
+                "WS0004": "loa_bongo",
+                "WS0005": "loa_bongo",
+                "WS0009": "loa_bongo",
+                "WS0010": "loa_bongo"
             }
         }
     ]

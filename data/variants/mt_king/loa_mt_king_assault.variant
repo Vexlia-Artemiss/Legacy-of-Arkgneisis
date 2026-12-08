@@ -16,7 +16,7 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0007": "al_heavyplasmadriver"
+        "WS0007": "loa_plasmadriver_heavy"
       }
     },
     {

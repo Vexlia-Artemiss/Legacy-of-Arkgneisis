@@ -22,7 +22,7 @@ public class LoA_PelletWeaponSpecialBehavior_Plugin extends BaseEveryFrameCombat
     {
         DUMMY_PROJS.put("al_pellet_small_prime", new String[]
                 {
-                        "al_pelletdriver_1", "al_pelletdriver_2", "al_pelletdriver_3", "al_pelletdriver_4", "al_pelletdriver_5"
+                        "loa_pelletdriver_1", "loa_pelletdriver_2", "loa_pelletdriver_3", "loa_pelletdriver_4", "loa_pelletdriver_5"
                 });
         DUMMY_PROJS.put("al_pellet_medium_prime", new String[]
                 {
@@ -39,11 +39,11 @@ public class LoA_PelletWeaponSpecialBehavior_Plugin extends BaseEveryFrameCombat
     static
     {
         PROJ_SPEEDS.put("al_pellet_small_prime", 1000f);
-        PROJ_SPEEDS.put("al_pelletdriver_1", 1200f);
-        PROJ_SPEEDS.put("al_pelletdriver_2", 1100f);
-        PROJ_SPEEDS.put("al_pelletdriver_3", 1000f);
-        PROJ_SPEEDS.put("al_pelletdriver_4", 900f);
-        PROJ_SPEEDS.put("al_pelletdriver_5", 800f);
+        PROJ_SPEEDS.put("loa_pelletdriver_1", 1200f);
+        PROJ_SPEEDS.put("loa_pelletdriver_2", 1100f);
+        PROJ_SPEEDS.put("loa_pelletdriver_3", 1000f);
+        PROJ_SPEEDS.put("loa_pelletdriver_4", 900f);
+        PROJ_SPEEDS.put("loa_pelletdriver_5", 800f);
 
         PROJ_SPEEDS.put("al_pellet_medium_prime", 1000f);
         PROJ_SPEEDS.put("al_pelletgun_1", 1300f);

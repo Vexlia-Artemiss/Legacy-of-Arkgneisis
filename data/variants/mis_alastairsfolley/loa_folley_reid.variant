@@ -13,10 +13,10 @@
         "autofire": true,
         "mode": "LINKED",
         "weapons": {
-            "WS0004": "loa_her",
-            "WS0007": "loa_her",
-            "WS0009": "al_cone",
-            "WS0010": "al_cone"
+            "WS0004": "loa_electron_rifle_heavy",
+            "WS0007": "loa_electron_rifle_heavy",
+            "WS0009": "loa_cone_miss",
+            "WS0010": "loa_cone_miss"
         }
     }]
 }

@@ -28,16 +28,16 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "al_plasmadriver",
-                "WS0013": "al_plasmadriver",
-                "WS0014": "loa_heavyionpike",
-                "WS0015": "loa_heavyionpike"
+                "WS0001": "loa_plasmadriver",
+                "WS0013": "loa_plasmadriver",
+                "WS0014": "loa_ionpike_heavy",
+                "WS0015": "loa_ionpike_heavy"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0016": "al_plasmadriver"}
+            "weapons": {"WS0016": "loa_plasmadriver"}
         },
         {
             "autofire": true,

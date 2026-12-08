@@ -12,16 +12,16 @@
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0007": "al_pelletcannon"}
+            "weapons": {"WS0007": "loa_pelletcannon"}
         },
         {
             "autofire": false,
             "mode": "ALTERNATING",
             "weapons": {
-                "WS0008": "al_rod",
-                "WS0009": "al_rod",
-                "WS0010": "al_rod",
-                "WS0011": "al_rod"
+                "WS0008": "loa_rod_miss",
+                "WS0009": "loa_rod_miss",
+                "WS0010": "loa_rod_miss",
+                "WS0011": "loa_rod_miss"
             }
         },
         {
@@ -36,10 +36,10 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "al_bongo",
-                "WS0002": "al_bongo",
-                "WS0003": "al_bongo",
-                "WS0004": "al_bongo"
+                "WS0001": "loa_bongo",
+                "WS0002": "loa_bongo",
+                "WS0003": "loa_bongo",
+                "WS0004": "loa_bongo"
             }
         }
     ]

@@ -39,20 +39,20 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "al_bulldog",
-                "WS0002": "al_bulldog"
+                "WS0001": "loa_bulldog_ac",
+                "WS0002": "loa_bulldog_ac"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0003": "al_bass",
-                "WS0004": "al_bass",
-                "WS0005": "loa_er",
-                "WS0006": "loa_er",
-                "WS0007": "al_lightplasmadriver",
-                "WS0008": "al_lightplasmadriver"
+                "WS0003": "loa_bass",
+                "WS0004": "loa_bass",
+                "WS0005": "loa_electron_rifle",
+                "WS0006": "loa_electron_rifle",
+                "WS0007": "loa_plasmadriver_light",
+                "WS0008": "loa_plasmadriver_light"
             }
         }
     ]

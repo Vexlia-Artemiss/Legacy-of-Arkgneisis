@@ -14,10 +14,10 @@
       "mode": "LINKED",
       "weapons": {
         "WS0001": "tachyonlance",
-        "WS0002": "al_pelletdriver",
-        "WS0003": "al_pelletdriver",
-        "WS0004": "al_pelletdriver",
-        "WS0005": "al_pelletdriver"
+        "WS0002": "loa_pelletdriver",
+        "WS0003": "loa_pelletdriver",
+        "WS0004": "loa_pelletdriver",
+        "WS0005": "loa_pelletdriver"
       }
     }
   ],

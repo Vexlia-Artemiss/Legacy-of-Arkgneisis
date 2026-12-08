@@ -13,16 +13,16 @@
       "autofire": false,
       "mode": "LINKED",
       "weapons": {
-        "WS0003": "al_rod_f",
-        "WS0004": "al_rod_f"
+        "WS0003": "loa_rod_miss_f",
+        "WS0004": "loa_rod_miss_f"
       }
     },
     {
       "autofire": false,
       "mode": "LINKED",
       "weapons": {
-        "WS0001": "loa_er_f",
-        "WS0002": "loa_er_f"
+        "WS0001": "loa_electron_repeater_f",
+        "WS0002": "loa_electron_repeater_f"
       }
     }
   ],

@@ -21,23 +21,23 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0002": "al_pelletcannon",
-                "WS0003": "al_pelletcannon"
+                "WS0002": "loa_pelletcannon",
+                "WS0003": "loa_pelletcannon"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0007": "al_plasmadriver",
-                "WS0008": "al_bulldog",
-                "WS0009": "al_plasmadriver",
-                "WS0014": "al_pelletdriver",
-                "WS0016": "al_pelletdriver",
-                "WS0017": "al_pelletdriver",
-                "WS0018": "al_pelletdriver",
-                "WS0024": "al_bulldog",
-                "WS0025": "al_bulldog"
+                "WS0007": "loa_plasmadriver",
+                "WS0008": "loa_bulldog_ac",
+                "WS0009": "loa_plasmadriver",
+                "WS0014": "loa_pelletdriver",
+                "WS0016": "loa_pelletdriver",
+                "WS0017": "loa_pelletdriver",
+                "WS0018": "loa_pelletdriver",
+                "WS0024": "loa_bulldog_ac",
+                "WS0025": "loa_bulldog_ac"
             }
         },
         {
@@ -55,11 +55,11 @@
             "weapons": {
                 "WS0005": "dualflak",
                 "WS0006": "dualflak",
-                "WS0010": "loa_er",
-                "WS0011": "loa_er",
-                "WS0012": "al_bongo",
-                "WS0013": "al_bongo",
-                "WS0019": "al_bongo",
+                "WS0010": "loa_electron_rifle",
+                "WS0011": "loa_electron_rifle",
+                "WS0012": "loa_bongo",
+                "WS0013": "loa_bongo",
+                "WS0019": "loa_bongo",
                 "WS0026": "heavyburst"
             }
         }

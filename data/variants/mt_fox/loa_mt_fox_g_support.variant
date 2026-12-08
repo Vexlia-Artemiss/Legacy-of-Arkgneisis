@@ -20,7 +20,7 @@
         {
             "autofire": true,
             "mode": "LINKED",
-            "weapons": {"WS0005": "al_monorail"}
+            "weapons": {"WS0005": "loa_mono_railgun"}
         }
     ]
 }

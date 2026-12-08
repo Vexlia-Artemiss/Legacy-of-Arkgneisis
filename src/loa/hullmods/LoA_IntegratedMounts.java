@@ -14,8 +14,7 @@ public class LoA_IntegratedMounts extends BaseHullMod {
 
 	public void applyEffectsBeforeShipCreation(ShipAPI.HullSize hullSize, MutableShipStatsAPI stats, String id) {
 		stats.getDynamic().getMod(Stats.MEDIUM_BALLISTIC_MOD).modifyFlat(id, -COST_MOD);
-                stats.getDynamic().getMod(Stats.MEDIUM_ENERGY_MOD).modifyFlat(id, -COST_MOD);
-		
+		stats.getDynamic().getMod(Stats.MEDIUM_ENERGY_MOD).modifyFlat(id, -COST_MOD);
 	}
 
 	public String getDescriptionParam(int index, ShipAPI.HullSize hullSize) {

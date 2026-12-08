@@ -16,21 +16,21 @@
                 "WS0002": "heavymauler",
                 "WS0009": "loa_can_launcher",
                 "WS0010": "loa_can_launcher",
-                "WS0011": "al_string",
-                "WS0012": "al_string",
+                "WS0011": "loa_string_miss",
+                "WS0012": "loa_string_miss",
                 "WS0013": "loa_can_launcher",
                 "WS0014": "loa_can_launcher",
-                "WS0015": "al_string",
-                "WS0016": "al_string",
-                "WS0017": "al_pelletgun",
-                "WS0018": "al_pelletgun"
+                "WS0015": "loa_string_miss",
+                "WS0016": "loa_string_miss",
+                "WS0017": "loa_pelletgun",
+                "WS0018": "loa_pelletgun"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0003": "loa_heavyionpike",
+                "WS0003": "loa_ionpike_heavy",
                 "WS0004": "shredder"
             }
         },

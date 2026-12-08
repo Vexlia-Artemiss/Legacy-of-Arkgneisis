@@ -54,10 +54,10 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "al_bongo",
-                "WS0002": "al_bongo",
-                "WS0005": "al_bongo",
-                "WS0006": "al_bongo"
+                "WS0001": "loa_bongo",
+                "WS0002": "loa_bongo",
+                "WS0005": "loa_bongo",
+                "WS0006": "loa_bongo"
             }
         }
     ]

@@ -21,17 +21,17 @@
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0002": "al_bullpup",
-        "WS0014": "al_bullpup",
-        "WS0015": "al_bullpup",
-        "WS0016": "al_bullpup"
+        "WS0002": "loa_bullpup_ac",
+        "WS0014": "loa_bullpup_ac",
+        "WS0015": "loa_bullpup_ac",
+        "WS0016": "loa_bullpup_ac"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0011": "al_bongo"
+        "WS0011": "loa_bongo"
       }
     }
   ],

@@ -37,7 +37,7 @@ public class LoA_CanMissile_AI_AI extends LoA_BaseMissile_AI
     private static final float STAGE_ONE_FIRE_CYCLE_DELAY = 0.5f; // How long between each set of missiles
     private static final float STAGE_ONE_EXPIRATION_DELAY = 1f; // How long the missile will stick around after its done firing
     private static final String STAGE_TWO_SOUND_ID = "loa_cone_launch";
-    private static final String STAGE_TWO_WEAPON_ID = "al_cone";
+    private static final String STAGE_TWO_WEAPON_ID = "loa_cone_miss";
     private static final float VELOCITY_DAMPING_FACTOR = 0.15f;
     private static final Vector2f ZERO = new Vector2f();
     private float burnDelayTimer;
