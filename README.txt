@@ -1,12 +1,12 @@
-Legacy of Arkgneisis is Starsector mod.
+Legacy of Arkgneisis is a Starsector mod.
 
 Legacy of Arkgneisis requires LazyLib, GraphicsLib and MagicLib libraries to run.
 http://fractalsoftworks.com/forum/index.php?topic=5444.0
 http://fractalsoftworks.com/forum/index.php?topic=10982
 http://fractalsoftworks.com/forum/index.php?topic=13718.0
 
-Legacy of Arkgneisis uses a lot of different assets from many people. If you want to use assets for something do so only with explicit permission of author.
-Mod's assets CAN NOT be used for training of AI models of any kind.
+Legacy of Arkgneisis uses a lot of different assets from many people. If you want to use assets for something do so only with explicit permission of the author.
+Mod's assets CAN NOT be used for training AI models of any kind.
 
 Major Contributors
 
