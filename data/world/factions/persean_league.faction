@@ -17,6 +17,7 @@
 			"loa_arkg_bp":0.5,
 		},
 		"hulls":{
+			"loa_mt_fox_g":0.5, # Or else a lot of these show up due to their low cost.
 		},
 	},
 },	

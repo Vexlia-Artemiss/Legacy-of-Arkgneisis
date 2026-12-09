@@ -2,12 +2,13 @@
 	"masterVersionFile":"https://raw.githubusercontent.com/Vexlia-Artemiss/Legacy-of-Arkgneisis/refs/heads/main/legacyofarkgneisis.version",
 	"changelogURL": "https://raw.githubusercontent.com/Vexlia-Artemiss/Legacy-of-Arkgneisis/refs/heads/main/changelog.txt",
 	"directDownloadURL":"https://github.com/Vexlia-Artemiss/Legacy-of-Arkgneisis/releases/latest/download/LegacyOfArkgneisis.zip",
+	"modThreadId":36847,
 	"modName":"Legacy of Arkgneisis",
 	"modVersion":
 	{
 		"major":2,
 		"minor":0,
-		"patch":1
+		"patch":2
 	},
 	"starsectorVersion":"0.98.5a-RC8"
 }

@@ -193,3 +193,4 @@ nbdist/
 
 .idea/csv-editor.xml
 jars/al_arkleg.jar
+package_mod.bat
