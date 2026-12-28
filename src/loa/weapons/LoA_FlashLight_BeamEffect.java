@@ -6,7 +6,8 @@ import com.fs.starfarer.api.combat.*;
  * Causes a beam to fade out in size over its firing sequence, despite not reaching its chargeDown state
  * @author Nicke535
  */
-public class LoA_PoorMansBeam_BeamEffect implements BeamEffectPlugin {
+//LoA_FlashLight_BeamEffect
+public class LoA_FlashLight_BeamEffect implements BeamEffectPlugin {
     /**
      * How long should the beam wait before starting to fade in size?
      */

@@ -17,8 +17,8 @@
             "mode": "LINKED",
             "weapons": {
                 "WS0001": "loa_pelletgun",
-                "WS0008": "loa_cone_miss",
-                "WS0011": "loa_cone_miss"
+                "WS0008": "loa_can_launcher",
+                "WS0011": "loa_can_launcher"
             }
         },
         {

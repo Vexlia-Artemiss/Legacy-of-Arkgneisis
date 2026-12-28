@@ -1,6 +1,6 @@
 //By Nicke535, this script allows a beam weapon to fire from alternating barrels
 //NEW VERSION: also spawns muzzle flashes (originally by MesoTroniK, as far as i know) and supports multiple alternating beams, while removing some unecessary features
-package loa.weapons;
+package loa.weapons.old;
 
 import com.fs.starfarer.api.combat.*;
 import org.lazywizard.lazylib.VectorUtils;
@@ -11,17 +11,17 @@ import java.util.HashMap;
 import java.util.Map;
 
 @Deprecated
-public class al_heavyplasmadriveralternator implements EveryFrameWeaponEffectPlugin {
+public class LoA_PlasmaDriverAlternator implements EveryFrameWeaponEffectPlugin {
     //These two maps are for setting the "actual" offsets of the weapon: the position of the offsets in the .wpn file are ignored, only the amount of offsets matter
     private static final Map<Integer, Vector2f> HARDPOINT_OFFSETS = new HashMap<Integer, Vector2f>();
     static {
-        HARDPOINT_OFFSETS.put(0, new Vector2f(39f, -6.5f));
-        HARDPOINT_OFFSETS.put(1, new Vector2f(39f, 6.5f));
+        HARDPOINT_OFFSETS.put(0, new Vector2f(29f, -4.5f));
+        HARDPOINT_OFFSETS.put(1, new Vector2f(29f, 4.5f));
     }
     private static final Map<Integer, Vector2f> TURRET_OFFSETS = new HashMap<Integer, Vector2f>();
     static {
-        TURRET_OFFSETS.put(0, new Vector2f(32f, -6.5f));
-        TURRET_OFFSETS.put(1, new Vector2f(32f, 6.5f));
+        TURRET_OFFSETS.put(0, new Vector2f(25f, -4.5f));
+        TURRET_OFFSETS.put(1, new Vector2f(25f, 4.5f));
     }
 
     //Muzzle flash specifications go here

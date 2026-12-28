@@ -1,6 +1,6 @@
 //By Nicke535
 //Spawns "hyperspace holes" which are later tracked by NicToyHyperspaceShotTracker
-package loa.weapons;
+package loa.weapons.old;
 
 import com.fs.starfarer.api.combat.*;
 import com.fs.starfarer.api.combat.listeners.ApplyDamageResultAPI;

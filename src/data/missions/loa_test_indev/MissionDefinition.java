@@ -287,8 +287,10 @@ public class MissionDefinition implements MissionDefinitionPlugin {
             ShipVariantAPI var2 = m2.getVariant();
             boolean isRestricted1 = m1.getHullSpec().hasTag(Tags.RESTRICTED);
             boolean isRestricted2 = m2.getHullSpec().hasTag(Tags.RESTRICTED);
-            boolean isHideFromCodex1 = m1.getHullSpec().getHints().contains(ShipHullSpecAPI.ShipTypeHints.HIDE_IN_CODEX);
-            boolean isHideFromCodex2 = m2.getHullSpec().getHints().contains(ShipHullSpecAPI.ShipTypeHints.HIDE_IN_CODEX);
+            //boolean isHideFromCodex1 = m1.getHullSpec().getHints().contains(ShipHullSpecAPI.ShipTypeHints.HIDE_IN_CODEX);
+            boolean isHideFromCodex1 = false;
+            //boolean isHideFromCodex2 = m2.getHullSpec().getHints().contains(ShipHullSpecAPI.ShipTypeHints.HIDE_IN_CODEX);
+            boolean isHideFromCodex2 = false;
             boolean isGoalVariant1 = var1.isGoalVariant();
             boolean isGoalVariant2 = var2.isGoalVariant();
             boolean isDHull1 = isDamagedVersion(var1.getHullSpec());

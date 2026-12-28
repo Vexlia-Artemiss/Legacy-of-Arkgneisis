@@ -8,7 +8,7 @@ import com.fs.starfarer.api.util.IntervalUtil;
 import java.awt.Color;
 import org.lwjgl.util.vector.Vector2f;
 
-public class LoA_LightPlasmaDriver_Impact implements BeamEffectPlugin
+public class LoA_PlasmaDriverLight_Impact implements BeamEffectPlugin
 {
 
     private static final Vector2f ZERO = new Vector2f();

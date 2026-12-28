@@ -1,0 +1,18 @@
+fieldID,fieldName,fieldType,defaultValue,secondaryValue,fieldDescription,minValue,maxValue,tab
+loa_main_header,,Header,General Features Settings,,,,,
+,,,,,,,,
+loa_ars_no_abandon,Disable ARS abandonment mechanics,Boolean,false,,"If set to true, disables ARS ability to abandon markets. Non natural markets still get the special condition (Overseer Government), but can't be abandoned in any way.
+
+Doesn't affect how ARS unlock progression or station creation and upgrade mechanics works.
+
+Can be changed at any point.
+
+Default: [false]",,,
+,,,,,,,,
+#Experimental,,,,,,,,
+loa_anarakaad_header,,Header,Anarakaad Settings,,,,,Experimental
+loa_enable_anarakaad,Enable Anarakaad content,Boolean,false,,"Enables Colonial Factions or Anarakkad Constellation in whatever shape they exist including potentially bugs.
+
+[Requires new game] to take effect. Remains active per sector/save after being activated independent of settings.
+
+Default: [false]",,,Experimental

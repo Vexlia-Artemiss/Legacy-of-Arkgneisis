@@ -15,17 +15,15 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class LoA_Her_Flash implements EveryFrameWeaponEffectPlugin {
+public class LoA_ElectronRifle_Flash implements EveryFrameWeaponEffectPlugin {
 
     /*
-
         HOW TO USE:
         USED_IDS specifies which IDs to use for the rest of the script; any ID is valid EXCEPT the unique ID "default". Each ID should only be used once on the same weapon
         The script will spawn one particle "system" for each ID in this list, with the specific attributes of that ID.
 
         All the different Maps<> specify the attributes of each of the particle "systems"; they MUST have something defined as "default", and can have specific fields for specific IDs
         in the USED_IDS list; any field not filled in for a specific ID will revert to "default" instead.
-
     */
     private static final List<String> USED_IDS = new ArrayList<>();
     static {
@@ -75,16 +73,16 @@ public class LoA_Her_Flash implements EveryFrameWeaponEffectPlugin {
     //SPAWN_POINT_ANCHOR_ALTERNATION above], if the weapon is a turret (or HIDDEN)
     private static final Map<String, Vector2f> PARTICLE_SPAWN_POINT_TURRET = new HashMap<>();
     static {
-        PARTICLE_SPAWN_POINT_TURRET.put("default", new Vector2f(0f, 16f));
-        PARTICLE_SPAWN_POINT_TURRET.put("SPRAY", new Vector2f(0f, 16f));
+        PARTICLE_SPAWN_POINT_TURRET.put("default", new Vector2f(0f, 12f));
+        PARTICLE_SPAWN_POINT_TURRET.put("SPRAY", new Vector2f(0f, 12f));
     }
 
     //The position the particles are spawned (or at least where their arc originates when using offsets) compared to their weapon's center [or shot offset, see
     //SPAWN_POINT_ANCHOR_ALTERNATION above], if the weapon is a hardpoint
     private static final Map<String, Vector2f> PARTICLE_SPAWN_POINT_HARDPOINT = new HashMap<>();
     static {
-        PARTICLE_SPAWN_POINT_HARDPOINT.put("default", new Vector2f(0f, 22f));
-        PARTICLE_SPAWN_POINT_HARDPOINT.put("SPRAY", new Vector2f(0f, 22f));
+        PARTICLE_SPAWN_POINT_HARDPOINT.put("default", new Vector2f(0f, 20f));
+        PARTICLE_SPAWN_POINT_HARDPOINT.put("SPRAY", new Vector2f(0f, 20f));
     }
 
     //Which kind of particle is spawned (valid values are "SMOOTH", "BRIGHT" and "SMOKE")
@@ -104,15 +102,15 @@ public class LoA_Her_Flash implements EveryFrameWeaponEffectPlugin {
     //What's the smallest size the particles can have?
     private static final Map<String, Float> PARTICLE_SIZE_MIN = new HashMap<>();
     static {
-        PARTICLE_SIZE_MIN.put("default", 55f);
-        PARTICLE_SIZE_MIN.put("SPRAY", 8f);
+        PARTICLE_SIZE_MIN.put("default", 35f);
+        PARTICLE_SIZE_MIN.put("SPRAY", 3f);
     }
 
     //What's the largest size the particles can have?
     private static final Map<String, Float> PARTICLE_SIZE_MAX = new HashMap<>();
     static {
-        PARTICLE_SIZE_MAX.put("default", 65f);
-        PARTICLE_SIZE_MAX.put("SPRAY", 25f);
+        PARTICLE_SIZE_MAX.put("default", 45f);
+        PARTICLE_SIZE_MAX.put("SPRAY", 15f);
     }
 
     //What's the lowest velocity a particle can spawn with (can be negative)?

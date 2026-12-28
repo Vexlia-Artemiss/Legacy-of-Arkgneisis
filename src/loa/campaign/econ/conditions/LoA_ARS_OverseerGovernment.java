@@ -6,6 +6,7 @@ import com.fs.starfarer.api.impl.campaign.ids.Stats;
 import com.fs.starfarer.api.impl.campaign.intel.BaseIntelPlugin;
 import com.fs.starfarer.api.ui.TooltipMakerAPI;
 import com.fs.starfarer.api.util.Misc;
+import loa.ids.LoA_Ids;
 
 //Condition for non station markets ARS decided to keep
 public class LoA_ARS_OverseerGovernment extends BaseMarketConditionPlugin {
@@ -36,6 +37,16 @@ public class LoA_ARS_OverseerGovernment extends BaseMarketConditionPlugin {
         market.getStats().getDynamic().getMod(Stats.GROUND_DEFENSES_MOD).unmodify(id);
 
         market.getAccessibilityMod().unmodify(id);
+    }
+
+
+    @Override
+    public void advance(float amount) {
+        super.advance(amount);
+
+        if (!market.getFaction().getId().equals(LoA_Ids.LoA_Factions.ARS)) {
+            market.removeSpecificCondition(condition.getIdForPluginModifications());
+        }
     }
 
 

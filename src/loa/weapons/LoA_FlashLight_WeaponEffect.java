@@ -6,11 +6,11 @@ import com.fs.starfarer.api.combat.WeaponAPI;
 import org.lazywizard.lazylib.MathUtils;
 
 /**
- * Gives a beam weapon an inaccurate firing solution past the first shot. Also calls LoA_PoorMansBeam_MuzzleFlash so
+ * Gives a beam weapon an inaccurate firing solution past the first shot. Also calls LoA_FlashLight_MuzzleFlash so
  * that we can have custom muzzle flashes together with this effect without a configuration/code file 400 rows long.
  * @author Nicke535
  */
-public class LoA_PoorMansBeam_WeaponEffect implements EveryFrameWeaponEffectPlugin {
+public class LoA_FlashLight_WeaponEffect implements EveryFrameWeaponEffectPlugin {
 
     /**
      * How inaccurate the beam is after the first shot. Measured in degrees to each side
@@ -29,7 +29,7 @@ public class LoA_PoorMansBeam_WeaponEffect implements EveryFrameWeaponEffectPlug
     private static final float RETARGET_TIME = 5f;
 
     //Keeps an instance of our muzzle flash script so that we can call it
-    private LoA_PoorMansBeam_MuzzleFlash muzzleflashScript = null;
+    private LoA_FlashLight_MuzzleFlash muzzleflashScript = null;
 
     //Instantiates variables we will use later
     private float counter = 5f;
@@ -44,7 +44,7 @@ public class LoA_PoorMansBeam_WeaponEffect implements EveryFrameWeaponEffectPlug
 
         //Also run our muzzleflash!
         if (muzzleflashScript == null) {
-            muzzleflashScript = new LoA_PoorMansBeam_MuzzleFlash();
+            muzzleflashScript = new LoA_FlashLight_MuzzleFlash();
         }
         muzzleflashScript.advance(amount, engine, weapon);
 

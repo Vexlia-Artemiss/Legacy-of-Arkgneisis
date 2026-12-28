@@ -16,6 +16,7 @@ import com.fs.starfarer.api.impl.campaign.rulecmd.EndConversation;
 import com.fs.starfarer.api.impl.campaign.rulecmd.FireAll;
 import com.fs.starfarer.api.util.Misc;
 import com.fs.starfarer.api.util.Misc.Token;
+import loa.ids.LoA_Ids;
 import loa.ids.LoA_MemFlags;
 import loa.campaign.anarakaadIntroduction.LoA_ColonialFirstContactScript;
 import loa.campaign.anarakaadIntroduction.LoA_FirstContactNewsDelayer;
@@ -29,23 +30,8 @@ import java.util.*;
 public class LoA_FirstContactCMD extends BaseCommandPlugin {
     public static final String RESPONSE_TRIGGER = "LoA_CFCResponse";
     public static final String CSV_LOC = "data/config/loa/colonial_initial_relations.csv";
-    public static final String MASTER_MOD;
-    static {
-        if (Global.getSettings().getModManager().isModEnabled("ArkLeg_dev")) MASTER_MOD = "ArkLeg_dev";
-        else if (Global.getSettings().getModManager().isModEnabled("ArkLeg")) MASTER_MOD = "ArkLeg";
-        // For testing old versions by allowing them to have ArkLeg### IDs
-        else {
-            String modId = "ArkLeg";
-            for (ModSpecAPI mod : Global.getSettings().getModManager().getEnabledModsCopy()) {
-                if (mod.getId().startsWith("ArkLeg")) {
-                    modId = mod.getId();
-                    break;
-                }
-            }
+    public static final String MASTER_MOD = LoA_Ids.MOD_ID;
 
-            MASTER_MOD = modId;
-        }
-    }
 
 	protected InteractionDialogAPI dialog;
 	protected Map<String, MemoryAPI> memoryMap;

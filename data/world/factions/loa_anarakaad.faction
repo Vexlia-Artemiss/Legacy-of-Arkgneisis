@@ -2,9 +2,9 @@
 	id:"loa_anarakaad",
 	"color":[75,200,175,255],
 	"displayName":"Anarakaad",
-	"displayNameWithArticle":"The Colonial",
-	"displayNameLong":"Colony of Anarakaad",
-	"displayNameLongWithArticle":"The Colony of Anarakaad",
+	"displayNameWithArticle":"The Anarakaad",
+	"displayNameLong":"Anarakaad Colonial Authority",
+	"displayNameLongWithArticle":"The Anarakaad Colonial Authority",
 	"entityNamePrefix":"ACA",
 	"personNamePrefix":"Colonial",
 	"personNamePrefixAOrAn":"a",
@@ -16,7 +16,6 @@
 	"shipNameSources":{
 		"GENERAL":1,
 	},
-	"description":"No description yet.",
 	"names":{
 		"modern":1,
 	},

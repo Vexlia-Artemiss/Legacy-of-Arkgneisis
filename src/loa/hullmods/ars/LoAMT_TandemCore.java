@@ -1,4 +1,4 @@
-package loa.hullmods;
+package loa.hullmods.ars;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.combat.BaseHullMod;
@@ -13,7 +13,7 @@ import java.util.*;
  * Also has an additional overload chance when suffering a lot of flux in a short time
  * @author Nicke535
  */
-public class LoAMT_TandemCore extends BaseHullMod {
+public class LoAMT_TandemCore extends LoA_ArsHullmods {
     //How long we "remember" flux increases for the purpose of triggering overloads
     private static final float FLUX_REMEMBER_TIME = 3f;
 
@@ -30,6 +30,7 @@ public class LoAMT_TandemCore extends BaseHullMod {
 
     //Stat maps for cargo loss, flux dissipation and flux capacity, based on hullsize
     private static final Map<HullSize, Integer> CARGO_LOSS = new HashMap<>();
+
     static {
         CARGO_LOSS.put(HullSize.FIGHTER, 0);
         CARGO_LOSS.put(HullSize.FRIGATE, 25);
@@ -43,7 +44,7 @@ public class LoAMT_TandemCore extends BaseHullMod {
 
     //Multiplier for how effective flux capacitors are on the ship
     private static final float FLUX_CAPACITOR_MULT = 1f;
-    
+
     @Override
     public void applyEffectsBeforeShipCreation(HullSize hullSize, MutableShipStatsAPI stats, String id) {
         stats.getCargoMod().modifyFlat(id, -CARGO_LOSS.get(hullSize));
@@ -64,36 +65,35 @@ public class LoAMT_TandemCore extends BaseHullMod {
             return "Overloads";
         }
         if (index == 2) {
-            return ""+Math.round((FLUX_FRACTION_FOR_OVERLOAD)*100f)+"%";
+            return "" + Math.round((FLUX_FRACTION_FOR_OVERLOAD) * 100f) + "%";
         }
         if (index == 3) {
-            return ""+CARGO_LOSS.get(HullSize.FRIGATE);
+            return "" + CARGO_LOSS.get(HullSize.FRIGATE);
         }
         if (index == 4) {
-            return ""+CARGO_LOSS.get(HullSize.DESTROYER);
+            return "" + CARGO_LOSS.get(HullSize.DESTROYER);
         }
         if (index == 5) {
-            return ""+CARGO_LOSS.get(HullSize.CRUISER);
+            return "" + CARGO_LOSS.get(HullSize.CRUISER);
         }
         if (index == 6) {
-            return ""+CARGO_LOSS.get(HullSize.CAPITAL_SHIP);
+            return "" + CARGO_LOSS.get(HullSize.CAPITAL_SHIP);
         }
         return null;
     }
 
     @Override
     public String getUnapplicableReason(ShipAPI ship) {
-        if (!ship.getHullSpec().getHullId().startsWith("loamt_")) {
-            return "Only compatible with Exodus Initiative hulls.";
+        if (!super.isApplicableToShip(ship)) {
+            return super.getUnapplicableReason(ship);
         }
-        return "Needs "+Math.round(CARGO_LOSS.get(ship.getHullSize()))+" available cargo space";
+        return "Needs " + Math.round(CARGO_LOSS.get(ship.getHullSize())) + " available cargo space";
     }
 
     @Override
     public boolean isApplicableToShip(ShipAPI ship) {
-        // Allows any ship with a loamt hull id...
-        if (!ship.getHullSpec().getHullId().startsWith("loamt_")) {
-            return false;
+        if (!super.isApplicableToShip(ship)) {
+            return super.isApplicableToShip(ship);
         }
         // ...AS LONG AS their cargo capacity is enough
         return ship.getHullSpec().getCargo() >= CARGO_LOSS.get(ship.getHullSize());
@@ -129,8 +129,8 @@ public class LoAMT_TandemCore extends BaseHullMod {
             lowestFlux = Math.min(lowestFlux, point.flux);
         }
         boolean checkedForOverload = false;
-        float threshold = FLUX_FRACTION_FOR_OVERLOAD*ship.getMaxFlux();
-        while ((ship.getFluxTracker().getCurrFlux()-lowestFlux) > threshold
+        float threshold = FLUX_FRACTION_FOR_OVERLOAD * ship.getMaxFlux();
+        while ((ship.getFluxTracker().getCurrFlux() - lowestFlux) > threshold
                 && !ship.getFluxTracker().isOverloaded()) { //Addition: we don't overload for a shorter duration if already overloading
             checkedForOverload = true;
             if (Math.random() < OVERLOAD_CHANCE) {
@@ -149,12 +149,14 @@ public class LoAMT_TandemCore extends BaseHullMod {
     }
 
     //Internal classes for managing the flux data. Mostly for type-safety reasons
-    private static class FluxDataQueue extends LinkedList<FluxDataPoint> implements Queue<FluxDataPoint> {}
+    private static class FluxDataQueue extends LinkedList<FluxDataPoint> implements Queue<FluxDataPoint> {
+    }
+
     private static class FluxDataPoint {
         public float lifetime = FLUX_REMEMBER_TIME;
         public float flux;
 
-        private FluxDataPoint (float flux) {
+        private FluxDataPoint(float flux) {
             this.flux = flux;
         }
     }

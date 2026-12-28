@@ -21,6 +21,8 @@ import exerelin.campaign.SectorManager;
 import loa.campaign.LoA_UpgradingMarket_Handler;
 import loa.campaign.econ.conditions.LoA_RecentRaid;
 import loa.ids.LoA_Ids;
+import loa.ids.LoA_LunaSettings;
+import lunalib.lunaSettings.LunaSettings;
 import org.apache.log4j.Logger;
 import org.lazywizard.lazylib.MathUtils;
 
@@ -237,6 +239,7 @@ public class LoA_ARS_RandomMarkets_Manager implements EveryFrameScript {
             sinceLastMarketCheck = 0f;
             List<MarketAPI> factionMarkets = Misc.getFactionMarkets(Global.getSector().getFaction(OUR_FACTION));
             List<MarketAPI> toRemove = new ArrayList<>();
+
             for (MarketAPI market : factionMarkets) {
                 if (headquarters != market) {
                     boolean existing = false;
@@ -265,6 +268,12 @@ public class LoA_ARS_RandomMarkets_Manager implements EveryFrameScript {
                 if (headquarters != null
                         && !roomToUpgradeToTier(2, null)
                         && !roomToUpgradeToTier(3, null)) {
+                    keep_markets = true;
+                }
+            }
+
+            if(LoA_ModPlugin.isLunaLib){
+                if(LunaSettings.getBoolean(LoA_Ids.MOD_ID, LoA_LunaSettings.ARS_NO_ABANDON)){
                     keep_markets = true;
                 }
             }

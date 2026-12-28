@@ -1,19 +1,25 @@
-package loa.hullmods;
+package loa.hullmods.ars;
 
 import com.fs.starfarer.api.combat.BaseHullMod;
 import com.fs.starfarer.api.combat.MutableShipStatsAPI;
 import com.fs.starfarer.api.combat.ShipAPI;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
 
-public class LoAMT_ShieldCoreUpgrade extends BaseHullMod {
+public class LoAMT_ShieldCoreUpgrade extends LoA_ArsHullmods {
 
     public static final float EFFICIENCY_BONUS = -0.2f;
     public static final float UPKEEP = 0.25f;
-    
+    public static final float SMOD_ARC_BONUS = 30f;
+
     @Override
     public void applyEffectsBeforeShipCreation(HullSize hullSize, MutableShipStatsAPI stats, String id) {
         stats.getShieldDamageTakenMult().modifyFlat(id, EFFICIENCY_BONUS);
         stats.getShieldUpkeepMult().modifyFlat(id, UPKEEP);
+
+        boolean sMod = isSMod(stats);
+        if(sMod){
+            stats.getShieldArcBonus().modifyFlat(id, SMOD_ARC_BONUS);
+        }
     }
 
     @Override
@@ -27,14 +33,8 @@ public class LoAMT_ShieldCoreUpgrade extends BaseHullMod {
         return null;
     }
 
-    @Override
-    public String getUnapplicableReason(ShipAPI ship) {
-        return "Only compatible with Exodus Initiative hulls.";
-    }
-
-    @Override
-    public boolean isApplicableToShip(ShipAPI ship) {
-        // Allows any ship with a loamt hull id
-        return ship.getHullSpec().getHullId().startsWith("loamt_");
+    public String getSModDescriptionParam(int index, HullSize hullSize) {
+        if (index == 0) return "" + (int) Math.round(SMOD_ARC_BONUS) + "";
+        return null;
     }
 }

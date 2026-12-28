@@ -9,7 +9,10 @@ import com.fs.starfarer.api.combat.listeners.WeaponRangeModifier;
 import com.fs.starfarer.api.impl.campaign.ids.HullMods;
 import com.fs.starfarer.api.impl.campaign.ids.Stats;
 import com.fs.starfarer.api.loading.HullModSpecAPI;
+import com.fs.starfarer.api.ui.LabelAPI;
+import com.fs.starfarer.api.ui.TooltipMakerAPI;
 import com.fs.starfarer.api.util.Misc;
+import loa.utils.LoA_Utils;
 import org.lazywizard.lazylib.MathUtils;
 import org.magiclib.util.MagicIncompatibleHullmods;
 
@@ -121,6 +124,14 @@ public class LoA_SpatialLensing extends BaseHullMod {
         if (index == 1) return String.format("%.0f", ENERGY_BONUS_DAMAGE) + "%";
         if (index == 2) return String.format("%.0f", 100-ENERGY_MINUS_ROF*100f) + "%";
         return null;
+    }
+
+    @Override
+    public void addPostDescriptionSection(TooltipMakerAPI tooltip, ShipAPI.HullSize hullSize, ShipAPI ship, float width, boolean isForModSpec) {
+        super.addPostDescriptionSection(tooltip, hullSize, ship, width, isForModSpec);
+
+        tooltip.addSpacer(10);
+        LoA_Utils.AddIncompatibleHullmodsDesc(tooltip, BLOCKED_HULLMODS);
     }
 
 

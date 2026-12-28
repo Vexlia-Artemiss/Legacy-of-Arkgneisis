@@ -89,10 +89,15 @@ public class MissionDefinition implements MissionDefinitionPlugin {
         for (PlanetSpecAPI spec : Global.getSettings().getAllPlanetSpecs()) {
             PLANETS.add(spec.getPlanetType());
         }
+
+        if(Global.getSettings().isDevMode()){
+            return;
+        }
     }
 
     @Override
     public void defineMission(MissionDefinitionAPI api) {
+
         boolean refreshEnemy = false;
 
         if (first || Keyboard.isKeyDown(Keyboard.KEY_LCONTROL) || Keyboard.isKeyDown(Keyboard.KEY_RCONTROL)) {

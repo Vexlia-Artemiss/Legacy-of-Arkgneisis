@@ -1,5 +1,5 @@
 //By Tartiflette
-package loa.weapons;
+package loa.weapons.old;
 
 import com.fs.starfarer.api.AnimationAPI;
 import com.fs.starfarer.api.combat.CombatEngineAPI;

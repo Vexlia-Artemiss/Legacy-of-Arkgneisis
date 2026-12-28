@@ -182,10 +182,12 @@
 	"knownHullMods":{
 		"tags":["base_bp"],
 		"hullMods":[
+			"loamt_modulatedinjectors",
 			"loamt_tandemcore",
 			"loamt_suspendedmounts",
 			"loamt_shieldcoreupgrade",
 			"loamt_floodedinjectors",
+			
 			"advancedshieldemitter", # accelerated
 			"turretgyros",
 			"armoredweapons",

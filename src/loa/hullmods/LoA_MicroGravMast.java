@@ -10,6 +10,8 @@ import java.util.Set;
 import com.fs.starfarer.api.combat.BaseHullMod;
 import com.fs.starfarer.api.impl.campaign.ids.HullMods;
 import com.fs.starfarer.api.loading.HullModSpecAPI;
+import com.fs.starfarer.api.ui.TooltipMakerAPI;
+import loa.utils.LoA_Utils;
 import org.magiclib.util.MagicIncompatibleHullmods;
 
 public class LoA_MicroGravMast extends BaseHullMod {
@@ -44,6 +46,14 @@ public class LoA_MicroGravMast extends BaseHullMod {
         if (index == 0) return "" + (int) RANGE_BONUS + "%";
         if (index == 1) return "Half";
         return null;
+    }
+
+    @Override
+    public void addPostDescriptionSection(TooltipMakerAPI tooltip, HullSize hullSize, ShipAPI ship, float width, boolean isForModSpec) {
+        super.addPostDescriptionSection(tooltip, hullSize, ship, width, isForModSpec);
+
+        //tooltip.addSpacer(10);
+        LoA_Utils.AddIncompatibleHullmodsDesc(tooltip, BLOCKED_HULLMODS);
     }
 
     @Override

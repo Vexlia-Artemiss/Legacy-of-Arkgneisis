@@ -1,3 +1,28 @@
+## 2.0.3 (28.12.26)
+
+- Made Modulated Injector hullmod available to purchase and installation for ARS ships
+- Made ARS exclusive modular hullmods bit more "fancy".
+- Added s-mod effect to Up-Scaled Shield Core hullmod: Increases the shield's coverage by 30 degrees.
+- Added s-mod effect to Reinforced Mount Suspension hullmod: Increases durability of all weapons by 50% and increases turn rate of all turrets by 30%.
+- Reverted range and role changes to Monogram Railgun (range 600 => 1000) (no PD role) (thanks Dazs)
+- Reverted role changes to Monogram Shredder (no PD role) (honestly, just forgot how bad non AoE ballistics as PD)
+- Added Chaff launcher to Ace Interceptor wing
+- Added Modulated Injector as available hullmod for ARS and for player purchase
+- Changed Ike manufacturer from Anarakis Reparations Society to Exodus Initiative to be inline with all other ARS mainline ships.
+- Changed Ike and Buffalo (ARS) manufacturer from Anarakis Reparations Society to Exodus Initiative to be inline with all other ARS mainline ships.
+        With these changes only ARS export ships marked by ARS manufacturer, which should ease codex use
+- Hidden Anarakaad ships from Codex as most of them aren't available by normal means (there should be few which can spawn as wrecks, good luck) unless setting to enable Anarakaad set to true.
+
+- Added LunaSettings to prevent ARS from abandoning markets.
+- Added experimental LunaSettings to re-enable Anarakaad Constellation and related content. Highly untested!
+
+- Changed zip program to make zip is usable by Linux
+- Fixed Cone missiles (second stage of Can missiles) appearing on variant for King of the Hill and Alastair's Folly
+- Fixed ARS specific hullmods being unavailable to install
+- Fixed missing Casswell variant for Alastair's Folly
+- Fixed Big Mac missing the description (was just id mismatch)
+- Made sure that "Overseer Government" condition removed when faction controlling markets isn't ARS
+
 ## 2.0.2 (09.12.26)
 
 - Cleaned up extra unnesesarry files from mod's zip

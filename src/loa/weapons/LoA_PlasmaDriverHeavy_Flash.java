@@ -1,10 +1,9 @@
-// By Nicke535
-// Spawns particles from a weapon in different firing states, as determined by the user.
+//By Nicke535, this script allows a beam weapon to fire from alternating barrels
+//NEW VERSION: also spawns muzzle flashes (originally by MesoTroniK, as far as i know) and supports multiple alternating beams, while removing some unecessary features
+//NEW NEW VERSION: replaced MesoTroniK's old muzzle-flash system with Nicke535's newer, modular (and horribly long) version
 package loa.weapons;
 
-import com.fs.starfarer.api.combat.CombatEngineAPI;
-import com.fs.starfarer.api.combat.EveryFrameWeaponEffectPlugin;
-import com.fs.starfarer.api.combat.WeaponAPI;
+import com.fs.starfarer.api.combat.*;
 import org.lazywizard.lazylib.MathUtils;
 import org.lazywizard.lazylib.VectorUtils;
 import org.lwjgl.util.vector.Vector2f;
@@ -15,17 +14,32 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class LoA_Er_Flash implements EveryFrameWeaponEffectPlugin {
+public class LoA_PlasmaDriverHeavy_Flash implements EveryFrameWeaponEffectPlugin {
 
+    /*-----             -----ALTERNATOR SETTINGS-----               -----*/
+
+    //These two maps are for setting the "actual" offsets of the weapon: the position of the offsets in the .wpn file are ignored, only the amount of offsets matter
+    private static final Map<Integer, Vector2f> HARDPOINT_OFFSETS = new HashMap<Integer, Vector2f>();
+    static {
+        HARDPOINT_OFFSETS.put(0, new Vector2f(39f, -6.5f));
+        HARDPOINT_OFFSETS.put(1, new Vector2f(39f, 6.5f));
+    }
+    private static final Map<Integer, Vector2f> TURRET_OFFSETS = new HashMap<Integer, Vector2f>();
+    static {
+        TURRET_OFFSETS.put(0, new Vector2f(32f, -6.5f));
+        TURRET_OFFSETS.put(1, new Vector2f(32f, 6.5f));
+    }
+
+    /*-----             -----MUZZLE FLASH SETTINGS-----             -----*/
     /*
-
         HOW TO USE:
-        USED_IDS specifies which IDs to use for the rest of the script; any ID is valid EXCEPT the unique ID "default". Each ID should only be used once on the same weapon
-        The script will spawn one particle "system" for each ID in this list, with the specific attributes of that ID.
+        USED_IDS specifies which IDs to use for the rest of the script; any ID is valid EXCEPT the unique ID "default".
+        Each ID should only be used once on the same weapon. The script will spawn one particle "system" for each ID
+        in this list, with the specific attributes of that ID.
 
-        All the different Maps<> specify the attributes of each of the particle "systems"; they MUST have something defined as "default", and can have specific fields for specific IDs
-        in the USED_IDS list; any field not filled in for a specific ID will revert to "default" instead.
-
+        All the different Maps<> specify the attributes of each of the particle "systems"; they MUST have something
+        defined as "default", and can have specific fields for specific IDs in the USED_IDS list; any field not filled
+        in for a specific ID will revert to "default" instead.
     */
     private static final List<String> USED_IDS = new ArrayList<>();
     static {
@@ -38,22 +52,20 @@ public class LoA_Er_Flash implements EveryFrameWeaponEffectPlugin {
     //  -For beam weapons, this is when the beam has reached maximum brightness
     private static final Map<String, Integer> ON_SHOT_PARTICLE_COUNT = new HashMap<>();
     static {
-        ON_SHOT_PARTICLE_COUNT.put("default", 2);
-        ON_SHOT_PARTICLE_COUNT.put("SPRAY", 0);
+        ON_SHOT_PARTICLE_COUNT.put("default", 5);
+        ON_SHOT_PARTICLE_COUNT.put("SPRAY", 15);
     }
 
     //How many particles are spawned each second the weapon is firing, on average
     private static final Map<String, Float> PARTICLES_PER_SECOND = new HashMap<>();
     static {
         PARTICLES_PER_SECOND.put("default", 0f);
-        PARTICLES_PER_SECOND.put("SPRAY", 20f);
     }
 
     //Does the PARTICLES_PER_SECOND field get multiplied by the weapon's current chargeLevel?
     private static final Map<String, Boolean> AFFECTED_BY_CHARGELEVEL = new HashMap<>();
     static {
         AFFECTED_BY_CHARGELEVEL.put("default", false);
-        AFFECTED_BY_CHARGELEVEL.put("SPRAY", true);
     }
 
     //When are the particles spawned (only used for PARTICLES_PER_SECOND)? Valid values are "CHARGEUP", "FIRING", "CHARGEDOWN", "READY" (not on cooldown or firing) and "COOLDOWN".
@@ -61,30 +73,30 @@ public class LoA_Er_Flash implements EveryFrameWeaponEffectPlugin {
     private static final Map<String, String> PARTICLE_SPAWN_MOMENT = new HashMap<>();
     static {
         PARTICLE_SPAWN_MOMENT.put("default", "FIRING");
-        PARTICLE_SPAWN_MOMENT.put("SPRAY", "CHARGEDOWN");
+        PARTICLE_SPAWN_MOMENT.put("SPRAY", "FIRING");
     }
 
     //If this is set to true, the particles spawn with regard to *barrel*, not *center*. Only works for ALTERNATING barrel types on weapons: for LINKED barrels you
     //  should instead set up their coordinates manually with PARTICLE_SPAWN_POINT_TURRET and PARTICLE_SPAWN_POINT_HARDPOINT
     private static final Map<String, Boolean> SPAWN_POINT_ANCHOR_ALTERNATION = new HashMap<>();
     static {
-        SPAWN_POINT_ANCHOR_ALTERNATION.put("default", false);
+        SPAWN_POINT_ANCHOR_ALTERNATION.put("default", true);
     }
 
     //The position the particles are spawned (or at least where their arc originates when using offsets) compared to their weapon's center [or shot offset, see
     //SPAWN_POINT_ANCHOR_ALTERNATION above], if the weapon is a turret (or HIDDEN)
     private static final Map<String, Vector2f> PARTICLE_SPAWN_POINT_TURRET = new HashMap<>();
     static {
-        PARTICLE_SPAWN_POINT_TURRET.put("default", new Vector2f(0f, 12f));
-        PARTICLE_SPAWN_POINT_TURRET.put("SPRAY", new Vector2f(0f, 12f));
+        PARTICLE_SPAWN_POINT_TURRET.put("default", new Vector2f(0f, 0f));
+        PARTICLE_SPAWN_POINT_TURRET.put("SPRAY", new Vector2f(0f, 0f));
     }
 
     //The position the particles are spawned (or at least where their arc originates when using offsets) compared to their weapon's center [or shot offset, see
     //SPAWN_POINT_ANCHOR_ALTERNATION above], if the weapon is a hardpoint
     private static final Map<String, Vector2f> PARTICLE_SPAWN_POINT_HARDPOINT = new HashMap<>();
     static {
-        PARTICLE_SPAWN_POINT_HARDPOINT.put("default", new Vector2f(0f, 20f));
-        PARTICLE_SPAWN_POINT_HARDPOINT.put("SPRAY", new Vector2f(0f, 20f));
+        PARTICLE_SPAWN_POINT_HARDPOINT.put("default", new Vector2f(0f, 0f));
+        PARTICLE_SPAWN_POINT_HARDPOINT.put("SPRAY", new Vector2f(0f, 0f));
     }
 
     //Which kind of particle is spawned (valid values are "SMOOTH", "BRIGHT" and "SMOKE")
@@ -97,22 +109,22 @@ public class LoA_Er_Flash implements EveryFrameWeaponEffectPlugin {
     //What color does the particles have?
     private static final Map<String, Color> PARTICLE_COLOR = new HashMap<>();
     static {
-        PARTICLE_COLOR.put("default", new Color(255, 255, 0, 255));
-        PARTICLE_COLOR.put("SPRAY", new Color(255, 255, 100, 100));
+        PARTICLE_COLOR.put("default", new Color(150, 150, 255, 255));
+        PARTICLE_COLOR.put("SPRAY", new Color(50, 150, 255, 255));
     }
 
     //What's the smallest size the particles can have?
     private static final Map<String, Float> PARTICLE_SIZE_MIN = new HashMap<>();
     static {
-        PARTICLE_SIZE_MIN.put("default", 35f);
+        PARTICLE_SIZE_MIN.put("default", 20f);
         PARTICLE_SIZE_MIN.put("SPRAY", 3f);
     }
 
     //What's the largest size the particles can have?
     private static final Map<String, Float> PARTICLE_SIZE_MAX = new HashMap<>();
     static {
-        PARTICLE_SIZE_MAX.put("default", 45f);
-        PARTICLE_SIZE_MAX.put("SPRAY", 15f);
+        PARTICLE_SIZE_MAX.put("default", 30f);
+        PARTICLE_SIZE_MAX.put("SPRAY", 9f);
     }
 
     //What's the lowest velocity a particle can spawn with (can be negative)?
@@ -126,21 +138,21 @@ public class LoA_Er_Flash implements EveryFrameWeaponEffectPlugin {
     private static final Map<String, Float> PARTICLE_VELOCITY_MAX = new HashMap<>();
     static {
         PARTICLE_VELOCITY_MAX.put("default", 0f);
-        PARTICLE_VELOCITY_MAX.put("SPRAY", 0f);
+        PARTICLE_VELOCITY_MAX.put("SPRAY", 75f);
     }
 
     //The shortest duration a particle will last before completely fading away
     private static final Map<String, Float> PARTICLE_DURATION_MIN = new HashMap<>();
     static {
         PARTICLE_DURATION_MIN.put("default", 0.4f);
-        PARTICLE_DURATION_MIN.put("SPRAY", 0.75f);
+        PARTICLE_DURATION_MIN.put("SPRAY", 0.4f);
     }
 
     //The longest duration a particle will last before completely fading away
     private static final Map<String, Float> PARTICLE_DURATION_MAX = new HashMap<>();
     static {
         PARTICLE_DURATION_MAX.put("default", 0.4f);
-        PARTICLE_DURATION_MAX.put("SPRAY", 1f);
+        PARTICLE_DURATION_MAX.put("SPRAY", 0.4f);
     }
 
     //The shortest along their velocity vector any individual particle is allowed to spawn (can be negative to spawn behind their origin point)
@@ -159,7 +171,7 @@ public class LoA_Er_Flash implements EveryFrameWeaponEffectPlugin {
     private static final Map<String, Float> PARTICLE_ARC = new HashMap<>();
     static {
         PARTICLE_ARC.put("default", 0f);
-        PARTICLE_ARC.put("SPRAY", 0f);
+        PARTICLE_ARC.put("SPRAY", 270f);
     }
 
     //The offset of the "arc" the particles spawn in, compared to the weapon's forward facing.
@@ -170,17 +182,66 @@ public class LoA_Er_Flash implements EveryFrameWeaponEffectPlugin {
     }
 
 
-    //-----------------------------------------------------------You don't need to touch stuff beyond this point!------------------------------------------------------------
+    /*-----           -----SCRIPT-USED VARIABLES:DON'T TOUCH-----           -----*/
+    //These ones are for the alternator part
+    private int alternatorCounter = 0;
+    private boolean alternatorRunOnce = true;
 
-
-    //These ones are used in-script, so don't touch them!
+    //These ones are for the muzzle flash part
     private boolean hasFiredThisCharge = false;
     private int currentBarrel = 0;
     private boolean shouldOffsetBarrelExtra = false;
 
-
     @Override
     public void advance(float amount, CombatEngineAPI engine, WeaponAPI weapon) {
+        //Don't run if we are paused, or our if weapon is null
+        if (engine.isPaused() || weapon == null) {
+            return;
+        }
+
+        //Runs the muzzleFlash part of the code
+        muzzleFlashAdvance(amount, engine, weapon);
+
+        //When we are firing, reset our runOnce variable so we know we have started firing again
+        float chargeLevel = weapon.getChargeLevel();
+        if (chargeLevel > 0) {
+            alternatorRunOnce = true;
+        }
+
+        //Once we stop firing, switch our beams one step along our list of offsets
+        if (weapon.getChargeLevel() <= 0f && alternatorRunOnce) {
+            alternatorRunOnce = false;
+
+            //Here's where the magic happens: get our next fire position, and switch our beam over to that one.
+            //Runs once per offset in the original weapon file. Uses different fire positions depending on if we are a turret or hardpoint
+            alternatorCounter++;
+            for (int i = 0; i < weapon.getSpec().getHardpointFireOffsets().size(); i++) {
+                int tempI = alternatorCounter + i;
+                while (HARDPOINT_OFFSETS.get(tempI) == null) {
+                    tempI -= HARDPOINT_OFFSETS.size();
+                }
+                weapon.getSpec().getHardpointFireOffsets().set(i, HARDPOINT_OFFSETS.get(tempI));
+            }
+            for (int i = 0; i < weapon.getSpec().getTurretFireOffsets().size(); i++) {
+                int tempI = alternatorCounter + i;
+                while (TURRET_OFFSETS.get(tempI) == null) {
+                    tempI -= TURRET_OFFSETS.size();
+                }
+                weapon.getSpec().getTurretFireOffsets().set(i, TURRET_OFFSETS.get(tempI));
+            }
+            for (int i = 0; i < weapon.getSpec().getHiddenFireOffsets().size(); i++) {
+                int tempI = alternatorCounter + i;
+                while (TURRET_OFFSETS.get(tempI) == null) {
+                    tempI -= TURRET_OFFSETS.size();
+                }
+                weapon.getSpec().getHiddenFireOffsets().set(i, TURRET_OFFSETS.get(tempI));
+            }
+        }
+    }
+
+
+    //The advance function for the muzzle flash effects. Separated to avoid some clutter
+    private void muzzleFlashAdvance(float amount, CombatEngineAPI engine, WeaponAPI weapon) {
         //Don't run while paused, or without a weapon
         if (weapon == null || amount <= 0f) {return;}
 

@@ -15,7 +15,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class LoA_LightPlasmaDriver_F_Flash implements EveryFrameWeaponEffectPlugin {
+public class LoA_PlasmaDriverLight_Flash implements EveryFrameWeaponEffectPlugin {
 
     /*
 
@@ -73,16 +73,16 @@ public class LoA_LightPlasmaDriver_F_Flash implements EveryFrameWeaponEffectPlug
     //SPAWN_POINT_ANCHOR_ALTERNATION above], if the weapon is a turret (or HIDDEN)
     private static final Map<String, Vector2f> PARTICLE_SPAWN_POINT_TURRET = new HashMap<>();
     static {
-        PARTICLE_SPAWN_POINT_TURRET.put("default", new Vector2f(0f, 9f));
-        PARTICLE_SPAWN_POINT_TURRET.put("SPRAY", new Vector2f(0f, 9f));
+        PARTICLE_SPAWN_POINT_TURRET.put("default", new Vector2f(0f, 10f));
+        PARTICLE_SPAWN_POINT_TURRET.put("SPRAY", new Vector2f(0f, 10f));
     }
 
     //The position the particles are spawned (or at least where their arc originates when using offsets) compared to their weapon's center [or shot offset, see
     //SPAWN_POINT_ANCHOR_ALTERNATION above], if the weapon is a hardpoint
     private static final Map<String, Vector2f> PARTICLE_SPAWN_POINT_HARDPOINT = new HashMap<>();
     static {
-        PARTICLE_SPAWN_POINT_HARDPOINT.put("default", new Vector2f(0f, 19f));
-        PARTICLE_SPAWN_POINT_HARDPOINT.put("SPRAY", new Vector2f(0f, 19f));
+        PARTICLE_SPAWN_POINT_HARDPOINT.put("default", new Vector2f(0f, 15f));
+        PARTICLE_SPAWN_POINT_HARDPOINT.put("SPRAY", new Vector2f(0f, 15f));
     }
 
     //Which kind of particle is spawned (valid values are "SMOOTH", "BRIGHT" and "SMOKE")

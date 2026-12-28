@@ -5,7 +5,7 @@
 	"descriptionId":"buffalo",  # optional
 	"descriptionPrefix":"This ship has been dressed in the livery of the Anarakis Reparations Society. Systems modifications are otherwise superficial.",
 	"tags":["loa_ark1_bp"],
-	"tech":"Anarakis Reparations Society",
+	"tech":"Exodus Initiative",
 	"fleetPoints":5,
 	"spriteName":"graphics/arkleg/ships/loa_buffalo_ars.png",
 	"removeWeaponSlots":[], 		# ids

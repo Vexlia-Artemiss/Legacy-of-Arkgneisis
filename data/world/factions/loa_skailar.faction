@@ -2,7 +2,7 @@
 	id:"loa_skailar",
 	"color":[255,50,50,255],
 	"displayName":"Skailar",
-	"displayNameWithArticle":"The Cooperative",
+	"displayNameWithArticle":"The Skailar",
 	"displayNameLong":"Skailar Cooperative",
 	"displayNameLongWithArticle":"The Skailar Cooperative",
 	"entityNamePrefix":"Member",

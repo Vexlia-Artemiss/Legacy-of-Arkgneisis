@@ -8,7 +8,7 @@ import java.awt.Color;
 import org.lazywizard.lazylib.MathUtils;
 import org.lwjgl.util.vector.Vector2f;
  
-public class LoA_PelletGunMuzzleFlash implements EveryFrameWeaponEffectPlugin
+public class LoA_PelletGun_F_Flash implements EveryFrameWeaponEffectPlugin
 {
     private static final Color MUZZLE_FLASH_COLOR = new Color(155, 255, 255, 255);
     private static final float MUZZLE_FLASH_DURATION = 1.2f;

@@ -1,0 +1,33 @@
+{
+    "displayName": "Hunter",
+    "fluxCapacitors": 4,
+    "fluxVents": 10,
+    "goalVariant": false,
+    "hullId": "loa_mt_caswell",
+    "hullMods": [
+        "targetingunit"
+    ],
+    "quality": 0.0,
+    "variantId": "loa_folley_caswell",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0001": "loa_mono_railgun",
+                "WS0002": "loa_mono_railgun",
+                "WS0003": "loa_mono_railgun",
+                "WS0004": "loa_pelletdriver",
+                "WS0005": "loa_pelletdriver",
+                "WS0007": "loa_bongo",
+                "WS0006": "loa_bongo",
+                "WS0009": "loa_can_launcher",
+                "WS0008": "loa_can_launcher"
+            }
+        }
+    ],
+    "wings": [
+        "loa_mt_ace_wing",
+        "loa_mt_ace_wing"
+    ]
+}

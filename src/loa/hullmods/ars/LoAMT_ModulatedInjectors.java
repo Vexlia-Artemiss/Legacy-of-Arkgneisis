@@ -1,11 +1,11 @@
-package loa.hullmods;
+package loa.hullmods.ars;
 
 import com.fs.starfarer.api.combat.BaseHullMod;
 import com.fs.starfarer.api.combat.MutableShipStatsAPI;
 import com.fs.starfarer.api.combat.ShipAPI;
 import com.fs.starfarer.api.combat.ShipAPI.HullSize;
 
-public class LoAMT_ModulatedInjectors extends BaseHullMod {
+public class LoAMT_ModulatedInjectors extends LoA_ArsHullmods {
 
     public static final float SPEED_BONUS = 10f;
     public static final float ZEROFLUX_BONUS = 20f;
@@ -27,14 +27,4 @@ public class LoAMT_ModulatedInjectors extends BaseHullMod {
         return null;
     }
 
-    @Override
-    public String getUnapplicableReason(ShipAPI ship) {
-        return "Only compatible with Exodus Initiative hulls.";
-    }
-
-    @Override
-    public boolean isApplicableToShip(ShipAPI ship) {
-        // Allows any ship with a loamt hull id
-        return ship.getHullSpec().getHullId().startsWith("loamt_");
-    }
 }

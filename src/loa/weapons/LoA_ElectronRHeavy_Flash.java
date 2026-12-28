@@ -1,3 +1,5 @@
+// By Nicke535
+// Spawns particles from a weapon in different firing states, as determined by the user.
 package loa.weapons;
 
 import com.fs.starfarer.api.combat.CombatEngineAPI;
@@ -13,30 +15,20 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-/**
- * A specially-modified muzzleflash script that works *almost* like the normal implementation, but not quite...
- * namely, it ignores barrel offset angle, because that will be adjusted to create the "inaccurate beam" effect, and
- * we don't want the muzzle flash to adjust along with it!
- *
- *      DO NOT USE THIS SCRIPT AS A REFERENCE FOR OTHER MUZZLE FLASH SCRIPTS: use one that hasn't been modified.
- *
- * @author Nicke535
- */
-public class LoA_PoorMansBeam_MuzzleFlash implements EveryFrameWeaponEffectPlugin {
+public class LoA_ElectronRHeavy_Flash implements EveryFrameWeaponEffectPlugin {
 
     /*
-
         HOW TO USE:
         USED_IDS specifies which IDs to use for the rest of the script; any ID is valid EXCEPT the unique ID "default". Each ID should only be used once on the same weapon
         The script will spawn one particle "system" for each ID in this list, with the specific attributes of that ID.
 
         All the different Maps<> specify the attributes of each of the particle "systems"; they MUST have something defined as "default", and can have specific fields for specific IDs
         in the USED_IDS list; any field not filled in for a specific ID will revert to "default" instead.
-
     */
     private static final List<String> USED_IDS = new ArrayList<>();
     static {
-        USED_IDS.add("STEAM");
+        USED_IDS.add("POINT_GLOW");
+        USED_IDS.add("SPRAY");
     }
 
     //The amount of particles spawned immediately when the weapon reaches full charge level
@@ -44,19 +36,22 @@ public class LoA_PoorMansBeam_MuzzleFlash implements EveryFrameWeaponEffectPlugi
     //  -For beam weapons, this is when the beam has reached maximum brightness
     private static final Map<String, Integer> ON_SHOT_PARTICLE_COUNT = new HashMap<>();
     static {
-        ON_SHOT_PARTICLE_COUNT.put("default", 5);
+        ON_SHOT_PARTICLE_COUNT.put("default", 2);
+        ON_SHOT_PARTICLE_COUNT.put("SPRAY", 0);
     }
 
     //How many particles are spawned each second the weapon is firing, on average
     private static final Map<String, Float> PARTICLES_PER_SECOND = new HashMap<>();
     static {
         PARTICLES_PER_SECOND.put("default", 0f);
+        PARTICLES_PER_SECOND.put("SPRAY", 20f);
     }
 
     //Does the PARTICLES_PER_SECOND field get multiplied by the weapon's current chargeLevel?
     private static final Map<String, Boolean> AFFECTED_BY_CHARGELEVEL = new HashMap<>();
     static {
         AFFECTED_BY_CHARGELEVEL.put("default", false);
+        AFFECTED_BY_CHARGELEVEL.put("SPRAY", true);
     }
 
     //When are the particles spawned (only used for PARTICLES_PER_SECOND)? Valid values are "CHARGEUP", "FIRING", "CHARGEDOWN", "READY" (not on cooldown or firing) and "COOLDOWN".
@@ -64,6 +59,7 @@ public class LoA_PoorMansBeam_MuzzleFlash implements EveryFrameWeaponEffectPlugi
     private static final Map<String, String> PARTICLE_SPAWN_MOMENT = new HashMap<>();
     static {
         PARTICLE_SPAWN_MOMENT.put("default", "FIRING");
+        PARTICLE_SPAWN_MOMENT.put("SPRAY", "CHARGEDOWN");
     }
 
     //If this is set to true, the particles spawn with regard to *barrel*, not *center*. Only works for ALTERNATING barrel types on weapons: for LINKED barrels you
@@ -77,62 +73,72 @@ public class LoA_PoorMansBeam_MuzzleFlash implements EveryFrameWeaponEffectPlugi
     //SPAWN_POINT_ANCHOR_ALTERNATION above], if the weapon is a turret (or HIDDEN)
     private static final Map<String, Vector2f> PARTICLE_SPAWN_POINT_TURRET = new HashMap<>();
     static {
-        PARTICLE_SPAWN_POINT_TURRET.put("default", new Vector2f(0f, -4f));
+        PARTICLE_SPAWN_POINT_TURRET.put("default", new Vector2f(0f, 16f));
+        PARTICLE_SPAWN_POINT_TURRET.put("SPRAY", new Vector2f(0f, 16f));
     }
 
     //The position the particles are spawned (or at least where their arc originates when using offsets) compared to their weapon's center [or shot offset, see
     //SPAWN_POINT_ANCHOR_ALTERNATION above], if the weapon is a hardpoint
     private static final Map<String, Vector2f> PARTICLE_SPAWN_POINT_HARDPOINT = new HashMap<>();
     static {
-        PARTICLE_SPAWN_POINT_HARDPOINT.put("default", new Vector2f(0f, -4f));
+        PARTICLE_SPAWN_POINT_HARDPOINT.put("default", new Vector2f(0f, 22f));
+        PARTICLE_SPAWN_POINT_HARDPOINT.put("SPRAY", new Vector2f(0f, 22f));
     }
 
     //Which kind of particle is spawned (valid values are "SMOOTH", "BRIGHT" and "SMOKE")
     private static final Map<String, String> PARTICLE_TYPE = new HashMap<>();
     static {
-        PARTICLE_TYPE.put("default", "SMOKE");
+        PARTICLE_TYPE.put("default", "SMOOTH");
+        PARTICLE_TYPE.put("SPRAY", "SMOOTH");
     }
 
     //What color does the particles have?
     private static final Map<String, Color> PARTICLE_COLOR = new HashMap<>();
     static {
-        PARTICLE_COLOR.put("default", new Color(155, 155, 155, 255));
+        PARTICLE_COLOR.put("default", new Color(255, 255, 0, 255));
+        PARTICLE_COLOR.put("SPRAY", new Color(255, 255, 100, 100));
     }
 
     //What's the smallest size the particles can have?
     private static final Map<String, Float> PARTICLE_SIZE_MIN = new HashMap<>();
     static {
-        PARTICLE_SIZE_MIN.put("default", 7f);
+        PARTICLE_SIZE_MIN.put("default", 55f);
+        PARTICLE_SIZE_MIN.put("SPRAY", 8f);
     }
 
     //What's the largest size the particles can have?
     private static final Map<String, Float> PARTICLE_SIZE_MAX = new HashMap<>();
     static {
-        PARTICLE_SIZE_MAX.put("default", 15f);
+        PARTICLE_SIZE_MAX.put("default", 65f);
+        PARTICLE_SIZE_MAX.put("SPRAY", 25f);
     }
 
     //What's the lowest velocity a particle can spawn with (can be negative)?
     private static final Map<String, Float> PARTICLE_VELOCITY_MIN = new HashMap<>();
     static {
-        PARTICLE_VELOCITY_MIN.put("default", 2f);
+        PARTICLE_VELOCITY_MIN.put("default", 0f);
+        PARTICLE_VELOCITY_MIN.put("SPRAY", 0f);
     }
 
     //What's the highest velocity a particle can spawn with (can be negative)?
     private static final Map<String, Float> PARTICLE_VELOCITY_MAX = new HashMap<>();
     static {
-        PARTICLE_VELOCITY_MAX.put("default", 10f);
+        PARTICLE_VELOCITY_MAX.put("default", 0f);
+        PARTICLE_VELOCITY_MAX.put("SPRAY", 0f);
     }
 
     //The shortest duration a particle will last before completely fading away
     private static final Map<String, Float> PARTICLE_DURATION_MIN = new HashMap<>();
     static {
-        PARTICLE_DURATION_MIN.put("default", 0.3f);
+        PARTICLE_DURATION_MIN.put("default", 0.4f);
+        PARTICLE_DURATION_MIN.put("SPRAY", 0.75f);
     }
 
     //The longest duration a particle will last before completely fading away
     private static final Map<String, Float> PARTICLE_DURATION_MAX = new HashMap<>();
     static {
-        PARTICLE_DURATION_MAX.put("default", 0.7f);
+        PARTICLE_DURATION_MAX.put("default", 0.4f);
+        PARTICLE_DURATION_MAX.put("SPRAY", 1f);
     }
 
     //The shortest along their velocity vector any individual particle is allowed to spawn (can be negative to spawn behind their origin point)
@@ -150,7 +156,8 @@ public class LoA_PoorMansBeam_MuzzleFlash implements EveryFrameWeaponEffectPlugi
     //The width of the "arc" the particles spawn in; affects both offset and velocity. 360f = full circle, 0f = straight line
     private static final Map<String, Float> PARTICLE_ARC = new HashMap<>();
     static {
-        PARTICLE_ARC.put("default", 360f);
+        PARTICLE_ARC.put("default", 0f);
+        PARTICLE_ARC.put("SPRAY", 0f);
     }
 
     //The offset of the "arc" the particles spawn in, compared to the weapon's forward facing.
@@ -167,6 +174,7 @@ public class LoA_PoorMansBeam_MuzzleFlash implements EveryFrameWeaponEffectPlugi
     //These ones are used in-script, so don't touch them!
     private boolean hasFiredThisCharge = false;
     private int currentBarrel = 0;
+    private boolean shouldOffsetBarrelExtra = false;
 
 
     @Override
@@ -193,6 +201,9 @@ public class LoA_PoorMansBeam_MuzzleFlash implements EveryFrameWeaponEffectPlugi
         if (weapon.isBurstBeam() && sequenceState.contains("CHARGEDOWN")) {
             chargeLevel = Math.max(0f, Math.min(Math.abs(weapon.getCooldownRemaining()-weapon.getCooldown()) / weapon.getSpec().getDerivedStats().getBurstFireDuration(), 1f));
         }
+
+        //The sequenceStates "CHARGEDOWN" and "COOLDOWN" counts its barrel as 1 earlier than usual, due to code limitations
+        shouldOffsetBarrelExtra = sequenceState.contains("CHARGEDOWN") || sequenceState.contains("COOLDOWN");
 
         //We go through each of our particle systems and handle their particle spawning
         for (String ID : USED_IDS) {
@@ -311,16 +322,24 @@ public class LoA_PoorMansBeam_MuzzleFlash implements EveryFrameWeaponEffectPlugi
         //First, ensure we take barrel position into account if we use Anchor Alternation (note that the spawn location is actually rotated 90 degrees wrong, so we invert their x and y values)
         Vector2f trueCenterLocation = new Vector2f(spawnPoint.y, spawnPoint.x);
         float trueArcFacing = arcFacing;
+        int trueCurrentBarrel = currentBarrel;
+        if (currentBarrel > 0 && shouldOffsetBarrelExtra) { trueCurrentBarrel -= 1; }
         if (anchorAlternation) {
             if (weapon.getSlot().isHardpoint()) {
+                if (currentBarrel <= 0 && shouldOffsetBarrelExtra) { trueCurrentBarrel = weapon.getSpec().getHardpointAngleOffsets().size()-1; }
                 trueCenterLocation.x += weapon.getSpec().getHardpointFireOffsets().get(currentBarrel).x;
                 trueCenterLocation.y += weapon.getSpec().getHardpointFireOffsets().get(currentBarrel).y;
+                trueArcFacing += weapon.getSpec().getHardpointAngleOffsets().get(currentBarrel);
             } else if (weapon.getSlot().isTurret()) {
+                if (currentBarrel <= 0 && shouldOffsetBarrelExtra) { trueCurrentBarrel = weapon.getSpec().getTurretAngleOffsets().size()-1; }
                 trueCenterLocation.x += weapon.getSpec().getTurretFireOffsets().get(currentBarrel).x;
                 trueCenterLocation.y += weapon.getSpec().getTurretFireOffsets().get(currentBarrel).y;
+                trueArcFacing += weapon.getSpec().getTurretAngleOffsets().get(currentBarrel);
             } else {
+                if (currentBarrel <= 0 && shouldOffsetBarrelExtra) { trueCurrentBarrel = weapon.getSpec().getHiddenAngleOffsets().size()-1; }
                 trueCenterLocation.x += weapon.getSpec().getHiddenFireOffsets().get(currentBarrel).x;
                 trueCenterLocation.y += weapon.getSpec().getHiddenFireOffsets().get(currentBarrel).y;
+                trueArcFacing += weapon.getSpec().getHiddenAngleOffsets().get(currentBarrel);
             }
         }
 

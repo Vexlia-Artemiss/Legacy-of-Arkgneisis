@@ -1,47 +1,58 @@
 {
     "displayName": "Unknown",
-    "fluxCapacitors": 32,
+    "fluxCapacitors": 29,
     "fluxVents": 50,
+    "goalVariant": false,
     "hullId": "loa_mt_alastair",
-    "hullMods": ["targetingunit"],
-    "permaMods": [],
+    "hullMods": [
+        "targetingunit",
+        "loamt_suspendedmounts"
+    ],
     "variantId": "loa_folley_alastair",
     "weaponGroups": [
         {
-            "autofire": true,
-            "mode": "LINKED",
+            "autofire": false,
+            "mode": "ALTERNATING",
             "weapons": {
-                "WS0001": "loa_pelletcannon",
-                "WS0002": "loa_pelletcannon",
-                "WS0013": "loa_cone_miss",
-                "WS0014": "loa_cone_miss",
-                "WS0015": "loa_cone_miss",
-                "WS0016": "loa_cone_miss",
-                "WS0017": "loa_cone_miss",
-                "WS0018": "loa_cone_miss"
+                "WS0013": "loa_can_launcher",
+                "WS0014": "loa_can_launcher",
+                "WS0015": "loa_can_launcher",
+                "WS0016": "loa_can_launcher",
+                "WS0017": "loa_can_launcher",
+                "WS0018": "loa_can_launcher"
             }
         },
         {
             "autofire": false,
             "mode": "ALTERNATING",
-            "weapons": {"WS0043": "loa_siegecannon_burst"}
+            "weapons": {
+                "WS0043": "loa_siegecannon_burst"
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0002": "loa_pelletcannon",
+                "WS0001": "loa_pelletcannon"
+            }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
                 "WS0003": "loa_bulldog_ac",
-                "WS0004": "loa_bulldog_ac",
-                "WS0005": "loa_bulldog_ac"
+                "WS0005": "loa_bulldog_ac",
+                "WS0004": "loa_bulldog_ac"
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0006": "loa_bongo",
-                "WS0007": "loa_plasmadriver_light",
                 "WS0008": "loa_plasmadriver_light",
+                "WS0007": "loa_plasmadriver_light",
+                "WS0006": "loa_bongo",
                 "WS0011": "loa_bass",
                 "WS0012": "loa_bass"
             }

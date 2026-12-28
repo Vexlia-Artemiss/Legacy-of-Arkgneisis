@@ -8,11 +8,12 @@ import com.fs.starfarer.api.util.IntervalUtil;
 import java.awt.Color;
 import org.lwjgl.util.vector.Vector2f;
 
-public class LoA_HeavyPlasmaDriver_Impact implements BeamEffectPlugin
+//That for Ultralight Plasma Driver on Ace wing
+public class LoA_PlasmaDriverUltraLight_Impact implements BeamEffectPlugin
 {
 
     private static final Vector2f ZERO = new Vector2f();
-    private static final String SOUND_ID = "al_heavyplasmadriver_impact";
+    private static final String SOUND_ID = "al_ultralightplasmadriver_impact";
     private static final Color BEAMER_COLOR_EXPLOSION = new Color(255, 200, 150, 255);
     private static final float BEAMER_EXPLOSION_RADIUS = 5f;
     private static final float BEAMER_EXPLOSION_DURATION = 0.5f;

@@ -18,7 +18,7 @@ import com.fs.starfarer.api.combat.ShipAPI;
 /**
  * It's just a better ion cannon onhit, really
  */
-public class LoA_Pike_OnHitEffect implements OnHitEffectPlugin {
+public class LoA_IonPike_OnHitEffect implements OnHitEffectPlugin {
 
 	private static final float ARC_CHANCE = 0.25f;
 	private static final float MAX_SHIELD_PIERCE_CHANCE = 1f; //Scales linearly with shield flux, after hitting HIGH_FLUX_THRESHOLD

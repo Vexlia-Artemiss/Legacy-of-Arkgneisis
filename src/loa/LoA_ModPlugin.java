@@ -4,14 +4,13 @@ package loa;
 import com.fs.starfarer.api.BaseModPlugin;
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.PluginPick;
-import com.fs.starfarer.api.campaign.CampaignPlugin;
-import com.fs.starfarer.api.campaign.SectorAPI;
-import com.fs.starfarer.api.campaign.SectorEntityToken;
-import com.fs.starfarer.api.campaign.StarSystemAPI;
+import com.fs.starfarer.api.campaign.*;
 import com.fs.starfarer.api.campaign.econ.MarketAPI;
 import com.fs.starfarer.api.combat.MissileAIPlugin;
 import com.fs.starfarer.api.combat.MissileAPI;
 import com.fs.starfarer.api.combat.ShipAPI;
+import com.fs.starfarer.api.combat.ShipHullSpecAPI;
+import com.fs.starfarer.api.impl.campaign.ids.Factions;
 import com.fs.starfarer.api.impl.campaign.ids.Tags;
 import com.fs.starfarer.api.impl.campaign.intel.bar.events.BarEventManager;
 import com.fs.starfarer.api.impl.campaign.procgen.Constellation;
@@ -21,6 +20,8 @@ import loa.campaign.LoA_MarketReveal_Handler;
 import loa.campaign.missions.the_mysterious_lancer.LoA_ChampBlueprint_Script;
 import loa.ids.LoA_Ids;
 import loa.ids.LoA_Ids.LoA_Entities;
+import loa.ids.LoA_LunaSettings;
+import loa.ids.LoA_MemFlags;
 import loa.ids.LoA_People;
 import loa.weapons.missile_ai.LoA_SiegeMissile_AI;
 import loa.weapons.missile_ai.LoA_CanMissile_AI_AI;
@@ -49,6 +50,7 @@ import loa.world.anarakaad.LoA_AnarakaadFactionsRelations;
 import loa.world.LoA_Anargaia;
 import loa.world.procgen.LoA_GenerateJunkTeaser_Script;
 import loa.campaign.managers.LoA_ARS_RandomMarkets_Manager;
+import lunalib.lunaSettings.LunaSettings;
 import org.dark.shaders.light.LightData;
 import org.dark.shaders.util.ShaderLib;
 import org.dark.shaders.util.TextureData;
@@ -78,8 +80,8 @@ public class LoA_ModPlugin extends BaseModPlugin {
     public static final String MOSAIC_TORPEDO = "loa_mosaic_torpedo";
 
     //Set up change throught boolean for future posible testing
-    private boolean hide_anakaraad = true;
 
+    public static boolean isLunaLib = false;
 
     //Loads in if we have Nexerelin or not; this is important for some later script checking
     public static transient boolean isExerelin;
@@ -87,8 +89,23 @@ public class LoA_ModPlugin extends BaseModPlugin {
     @Override
     public void onApplicationLoad() {
         isExerelin = Global.getSettings().getModManager().isModEnabled("nexerelin");
+        isLunaLib = Global.getSettings().getModManager().isModEnabled("lunalib");
 
-        //Probably redundant? Remove at some point
+        //Anarakaad only available with Lunalib
+        if(LoA_ModPlugin.isLunaLib && LunaSettings.getBoolean(LoA_Ids.MOD_ID, LoA_LunaSettings.ENABLE_ANARAKAAD).booleanValue()) {
+            var hull_specs = Global.getSettings().getAllShipHullSpecs();
+            for (ShipHullSpecAPI spec : hull_specs) {
+                if (spec.getHullId().startsWith("loalt")) {
+                    spec.getHints().add(ShipHullSpecAPI.ShipTypeHints.HIDE_IN_CODEX);
+                }
+
+                if (spec.getHullId().equals("loa_mt_lyons_ps")) {
+                    spec.getHints().add(ShipHullSpecAPI.ShipTypeHints.HIDE_IN_CODEX);
+                }
+            }
+        }
+
+        //todo Probably redundant? Remove at some point
         boolean hasLazyLib = Global.getSettings().getModManager().isModEnabled("lw_lazylib");
         if (!hasLazyLib) {
             throw new RuntimeException("Legacy of Arkgneisis requires LazyLib!"
@@ -137,7 +154,11 @@ public class LoA_ModPlugin extends BaseModPlugin {
 
 
         //Change the value to false for Constellation testing
-        if(!hide_anakaraad) {
+
+        //Anarakaad only available with Lunalib
+        if(LoA_ModPlugin.isLunaLib && LunaSettings.getBoolean(LoA_Ids.MOD_ID, LoA_LunaSettings.ENABLE_ANARAKAAD).booleanValue()) {
+            Global.getSector().getMemoryWithoutUpdate().set(LoA_MemFlags.ANARAKAAD_ENABLED, true);
+
             // Place hand-made systems into a map to pass to the constellation generator
             Map<StarSystemAPI, LoA_SystemLoc> anarakaadSystems = new HashMap<>();
 
@@ -158,7 +179,7 @@ public class LoA_ModPlugin extends BaseModPlugin {
             anarakaadSystems.put(s, loc);
 
             Constellation constellar = LoA_AnarakaadConstellation.generate(sector, anarakaadSystems);
-            
+
             // Add the script that creates the first contact encounter
             List<String> systemIds = new ArrayList<>();
             for (StarSystemAPI system : constellar.getSystems()) systemIds.add(system.getId());
@@ -197,8 +218,35 @@ public class LoA_ModPlugin extends BaseModPlugin {
         //Also, add a transient script to handle our Close Air Support fighters
         sector.addTransientScript(new LoA_CloseAirSupport_Manager());
 
-        //Change the value to false for Constellation testing
-        if(!hide_anakaraad) {
+        //Anarakaad only available with Lunalib
+        if(LoA_ModPlugin.isLunaLib && LunaSettings.getBoolean(LoA_Ids.MOD_ID, LoA_LunaSettings.ENABLE_ANARAKAAD).booleanValue()) {
+            var hull_specs = Global.getSettings().getAllShipHullSpecs();
+            for (ShipHullSpecAPI spec : hull_specs) {
+                if (spec.getHullId().startsWith("loalt")) {
+                    spec.getHints().add(ShipHullSpecAPI.ShipTypeHints.HIDE_IN_CODEX);
+                }
+
+                if (spec.getHullId().equals("loa_mt_lyons_ps")) {
+                    spec.getHints().add(ShipHullSpecAPI.ShipTypeHints.HIDE_IN_CODEX);
+                }
+            }
+        }
+
+
+        //Memory set onNewGame and read after.
+        if(Global.getSector().getMemoryWithoutUpdate().getBoolean(LoA_MemFlags.ANARAKAAD_ENABLED)) {
+            //Unhide them from codex if loading in Anarakaad save
+            var hull_specs = Global.getSettings().getAllShipHullSpecs();
+            for (ShipHullSpecAPI spec : hull_specs) {
+                if (spec.getHullId().startsWith("loalt")) {
+                    spec.getHints().remove(ShipHullSpecAPI.ShipTypeHints.HIDE_IN_CODEX);
+                }
+
+                if (spec.getHullId().equals("loa_mt_lyons_ps")) {
+                    spec.getHints().remove(ShipHullSpecAPI.ShipTypeHints.HIDE_IN_CODEX);
+                }
+            }
+
             // For Xeno Work Environment hullmod
             sector.addTransientScript(new LoA_ColonialXenoFleet());
             sector.addTransientListener(new LoA_ColonialXenoDerelict());
@@ -207,6 +255,19 @@ public class LoA_ModPlugin extends BaseModPlugin {
 
             Map events = LoA_ColonialDevelopmentTracker.loadColonialDevelopmentEvents();
             sector.getMemoryWithoutUpdate().set(LoA_ColonialDevelopmentTracker.EVENTS_KEY, events);
+        }
+        else{
+            //Hide them from codex if loading not in Anarakaad save
+            var hull_specs = Global.getSettings().getAllShipHullSpecs();
+            for (ShipHullSpecAPI spec : hull_specs) {
+                if (spec.getHullId().startsWith("loalt")) {
+                    spec.getHints().add(ShipHullSpecAPI.ShipTypeHints.HIDE_IN_CODEX);
+                }
+
+                if (spec.getHullId().equals("loa_mt_lyons_ps")) {
+                    spec.getHints().add(ShipHullSpecAPI.ShipTypeHints.HIDE_IN_CODEX);
+                }
+            }
         }
     }
 

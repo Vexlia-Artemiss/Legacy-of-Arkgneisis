@@ -12,10 +12,10 @@
             "mode": "LINKED",
             "weapons": {
                 "WS0007": "loa_pelletcannon",
-                "WS0008": "loa_cone_miss",
-                "WS0009": "loa_cone_miss",
-                "WS0010": "loa_cone_miss",
-                "WS0011": "loa_cone_miss"
+                "WS0008": "loa_can_launcher",
+                "WS0009": "loa_can_launcher",
+                "WS0010": "loa_can_launcher",
+                "WS0011": "loa_can_launcher"
             }
         },
         {

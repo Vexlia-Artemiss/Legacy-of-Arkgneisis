@@ -15,17 +15,16 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class LoA_Ion_Flash implements EveryFrameWeaponEffectPlugin {
+//That for Ultralight Plasma Driver on Ace wing
+public class LoA_PlasmaDriverUltraLight_Flash implements EveryFrameWeaponEffectPlugin {
 
     /*
-
         HOW TO USE:
         USED_IDS specifies which IDs to use for the rest of the script; any ID is valid EXCEPT the unique ID "default". Each ID should only be used once on the same weapon
         The script will spawn one particle "system" for each ID in this list, with the specific attributes of that ID.
 
         All the different Maps<> specify the attributes of each of the particle "systems"; they MUST have something defined as "default", and can have specific fields for specific IDs
         in the USED_IDS list; any field not filled in for a specific ID will revert to "default" instead.
-
     */
     private static final List<String> USED_IDS = new ArrayList<>();
     static {
@@ -38,7 +37,7 @@ public class LoA_Ion_Flash implements EveryFrameWeaponEffectPlugin {
     //  -For beam weapons, this is when the beam has reached maximum brightness
     private static final Map<String, Integer> ON_SHOT_PARTICLE_COUNT = new HashMap<>();
     static {
-        ON_SHOT_PARTICLE_COUNT.put("default", 1);
+        ON_SHOT_PARTICLE_COUNT.put("default", 5);
         ON_SHOT_PARTICLE_COUNT.put("SPRAY", 15);
     }
 
@@ -73,16 +72,16 @@ public class LoA_Ion_Flash implements EveryFrameWeaponEffectPlugin {
     //SPAWN_POINT_ANCHOR_ALTERNATION above], if the weapon is a turret (or HIDDEN)
     private static final Map<String, Vector2f> PARTICLE_SPAWN_POINT_TURRET = new HashMap<>();
     static {
-        PARTICLE_SPAWN_POINT_TURRET.put("default", new Vector2f(0f, 6f));
-        PARTICLE_SPAWN_POINT_TURRET.put("SPRAY", new Vector2f(0f, 6f));
+        PARTICLE_SPAWN_POINT_TURRET.put("default", new Vector2f(0f, 9f));
+        PARTICLE_SPAWN_POINT_TURRET.put("SPRAY", new Vector2f(0f, 9f));
     }
 
     //The position the particles are spawned (or at least where their arc originates when using offsets) compared to their weapon's center [or shot offset, see
     //SPAWN_POINT_ANCHOR_ALTERNATION above], if the weapon is a hardpoint
     private static final Map<String, Vector2f> PARTICLE_SPAWN_POINT_HARDPOINT = new HashMap<>();
     static {
-        PARTICLE_SPAWN_POINT_HARDPOINT.put("default", new Vector2f(0f, 9f));
-        PARTICLE_SPAWN_POINT_HARDPOINT.put("SPRAY", new Vector2f(0f, 9f));
+        PARTICLE_SPAWN_POINT_HARDPOINT.put("default", new Vector2f(0f, 19f));
+        PARTICLE_SPAWN_POINT_HARDPOINT.put("SPRAY", new Vector2f(0f, 19f));
     }
 
     //Which kind of particle is spawned (valid values are "SMOOTH", "BRIGHT" and "SMOKE")
@@ -95,21 +94,21 @@ public class LoA_Ion_Flash implements EveryFrameWeaponEffectPlugin {
     //What color does the particles have?
     private static final Map<String, Color> PARTICLE_COLOR = new HashMap<>();
     static {
-        PARTICLE_COLOR.put("default", new Color(100, 225, 255, 255));
+        PARTICLE_COLOR.put("default", new Color(150, 150, 255, 255));
         PARTICLE_COLOR.put("SPRAY", new Color(50, 150, 255, 255));
     }
 
     //What's the smallest size the particles can have?
     private static final Map<String, Float> PARTICLE_SIZE_MIN = new HashMap<>();
     static {
-        PARTICLE_SIZE_MIN.put("default", 5f);
+        PARTICLE_SIZE_MIN.put("default", 17f);
         PARTICLE_SIZE_MIN.put("SPRAY", 3f);
     }
 
     //What's the largest size the particles can have?
     private static final Map<String, Float> PARTICLE_SIZE_MAX = new HashMap<>();
     static {
-        PARTICLE_SIZE_MAX.put("default", 35f);
+        PARTICLE_SIZE_MAX.put("default", 25f);
         PARTICLE_SIZE_MAX.put("SPRAY", 9f);
     }
 
@@ -157,7 +156,7 @@ public class LoA_Ion_Flash implements EveryFrameWeaponEffectPlugin {
     private static final Map<String, Float> PARTICLE_ARC = new HashMap<>();
     static {
         PARTICLE_ARC.put("default", 0f);
-        PARTICLE_ARC.put("SPRAY", 90f);
+        PARTICLE_ARC.put("SPRAY", 270f);
     }
 
     //The offset of the "arc" the particles spawn in, compared to the weapon's forward facing.

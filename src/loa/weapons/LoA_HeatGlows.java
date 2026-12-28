@@ -5,6 +5,7 @@ import com.fs.starfarer.api.combat.EveryFrameWeaponEffectPlugin;
 import com.fs.starfarer.api.combat.ShipAPI;
 import com.fs.starfarer.api.combat.WeaponAPI;
 
+//For deco glows on ARS ships
 public class LoA_HeatGlows implements EveryFrameWeaponEffectPlugin
 {
     private float factor = 0f;
