@@ -9,9 +9,9 @@
 - Added Chaff launcher to Ace Interceptor wing
 - Added Modulated Injector as available hullmod for ARS and for player purchase
 - Changed Ike manufacturer from Anarakis Reparations Society to Exodus Initiative to be inline with all other ARS mainline ships.
-- Changed Ike and Buffalo (ARS) manufacturer from Anarakis Reparations Society to Exodus Initiative to be inline with all other ARS mainline ships.
-        With these changes only ARS export ships marked by ARS manufacturer, which should ease codex use
-- Hidden Anarakaad ships from Codex as most of them aren't available by normal means (there should be few which can spawn as wrecks, good luck) unless setting to enable Anarakaad set to true.
+- Changed Ike and Buffalo (ARS) manufacturer from Anarakis Reparations Society to Exodus Initiative to be inline with all other ARS mainline ships. With these changes only ARS export ships marked by ARS manufacturer, which should ease codex use
+- Hidden Anarakaad ships from Codex as most of them aren't available by normal means (there should be few which can spawn as wrecks, good luck) unless setting to enable Anarakaad set to true
+- Added descriptions to Anarakaad factions (The Anarakaad Colonial Authority, The Colonial Pirates, The Skailar Cooperative, and The Sunrise Hammer Club)
 
 - Added LunaSettings to prevent ARS from abandoning markets.
 - Added experimental LunaSettings to re-enable Anarakaad Constellation and related content. Highly untested!
