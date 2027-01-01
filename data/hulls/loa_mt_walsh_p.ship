@@ -71,14 +71,14 @@
   ],
   "height": 120,
   "hullId": "loa_mt_walsh_p",
-  "hullName": "Walsh (SG)",
+  "hullName": "Walsh (P)",
   "hullSize": "FRIGATE",
   "shieldCenter": [
     0,
     -0
   ],
   "shieldRadius": 71.5,
-  "spriteName": "graphics/arkleg/ships/walsh/al_walsh_g.png",
+  "spriteName": "graphics/arkleg/ships/walsh/loa_walsh_p.png",
   "style": "ARKGNEISIS_MID",
   "viewOffset": 0,
   "weaponSlots": [

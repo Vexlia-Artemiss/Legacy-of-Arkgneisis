@@ -119,6 +119,7 @@ public class LoA_Anargaia {
     //Main generation function
     public MarketAPI generate(SectorAPI sector) {
         StarSystemAPI system = sector.createStarSystem("Anargaia");
+        system.setName("Anargaia Warp Bubble");
         system.getLocation().set(WAYPOINTS.get(0));
         LocationAPI hyper = Global.getSector().getHyperspace();
 

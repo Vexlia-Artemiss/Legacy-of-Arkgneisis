@@ -47,6 +47,7 @@
 		"loa_mt_fox_p_basic":3,
 		"loa_mt_walsh_basic":3,
 		"loa_mt_walsh_g_basic":3,
+		"loa_mt_walsh_p_basic":0.5,
 		"loa_mt_sherman_basic":3,
 		"loa_mt_reid_basic":3,
 	
@@ -63,6 +64,7 @@
 	"loa_mt_fox_p_assault":3,
 	"loa_mt_walsh_assault":3,
 	"loa_mt_walsh_g_assault":3,
+	"loa_mt_walsh_p_assault":0.5,
 	"loa_mt_sherman_assault":3,
 	"loa_mt_reid_assault":3,
 	

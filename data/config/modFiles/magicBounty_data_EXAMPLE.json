@@ -27,7 +27,7 @@
         #BOUNTY DESCRIPTION
 
         "job_name": "Hunt on the Hunter", # Default: "Unnamed job". Job name shown in the dialog pick list
-        "job_description": "Rylek, former ARS brass who seems to have decided that the Society's crusade against the Domain was far too sane for their liking, and have struck out on $hisHerTheir own with the declared intent of exterminating all humanity. Rylek took $hisHerTheir old flagship with $hisHerTheir (a unique Macnamara Heavy Cruiser) and have since accumulated a sizeable band of similarly insane pirates.",
+        "job_description": "Rylek, former ARS brass who seems to have decided that the Society's crusade against the Domain was far too sane for their liking, and have struck out on $hisHerTheir own with the declared intent of exterminating all humanity. Rylek took $hisHerTheir old flagship with $hisHerTheir, a unique Macnamara-class, and has since accumulated a sizeable band of similarly insane pirates.",
 		# Default: blank. The description shown upon selecting the job.
                                                                # \n creates a line break, for example "Line one.\nLine two."
 															   # \" adds quotation marks.
@@ -54,10 +54,10 @@
                                                                # $lastName The last name of the bounty commander.
                                                                # $constellation The constellation that the bounty fleet is in.
                                                                # $shipFleet base on either the target being a ship alone, or a fleet.
-        "job_comm_reply": "What's thath about, aye? Are we going to fight or you pissed yourself?", # Default: none. The text shown if the player opens comms with the bounty fleet,
+        "job_comm_reply": "\"What's thath about, aye? Are we going to fight or you pissed yourself?\"", # Default: none. The text shown if the player opens comms with the bounty fleet,
                                                              # If set as an empty string, displays "The other $shipOrFleet does not answer to your hails."
                                                              # If not set, defaults to the regular comm reply for the fleet's faction.
-        "job_intel_success": "Big Mac wasn't so big after all,", # Default: not shown. Short conclusion text shown in the intel object after the job has been COMPLETED SUCCESSFULLY.
+        "job_intel_success": "Seems. 'Big Mac' wasn't so big after all.", # Default: not shown. Short conclusion text shown in the intel object after the job has been COMPLETED SUCCESSFULLY.
         "job_intel_failure": "Short text displayed in the intel", # Default: not shown. Short conclusion text shown in the intel object after the job has been failed through FLAGSHIP RECOVERY.
         "job_intel_expired": "Short text displayed in the intel", # Default: not shown. Short conclusion text shown in the intel object after the job has EXPIRED.
         "job_forFaction": "faction_offering_the_job", # Default: no faction. Note that unless "job_reputation_reward" is set to 0, successfully completing a bounty will improve relations by 5 points.
